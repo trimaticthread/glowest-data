@@ -1,0 +1,392 @@
+[
+ {
+  "kimlik": "DsSaWJiocgVAvhfmnWpS",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "yeni": "Hippophae Rhamnoides Water, Niacinamide, Butylene Glycol, Glycerin, 1,2-Hexanediol, Hydrogenated Didecene, Water, Hydrogenated Polydecene, Coptis Japonica Root Extract, Pyrus Communis (Pear) Fruit Extract, Iris Florentina Root Extract, Cucumis Melo (Melon) Seed Extract, Hedera Helix (Ivy) Leaf/Stem Extract, Ulmus Davidiana Root Extract, Amaranthus Caudatus Seed Extract, Centella Asiatica Extract, Sodium Hyaluronate, Rosa Damascena Flower Water, Jojoba Esters, Isononyl Isononanoate, Polyglyceryl-3 Distearate, Ammonium Acryloyldimethyltaurate/VP Copolymer, Polyglyceryl-3 Methylglucose Distearate, 3-O-Ethyl Ascorbic Acid, Ascorbyl Tetraisopalmitate, Glyceryl Stearate, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Hydroxyacetophenone, Ethylhexylglycerin, Adenosine, Glyceryl Stearate Citrate, Disodium EDTA, Hydroxydecyl Ubiquinone, Cyamopsis Tetragonoloba (Guar) Gum, Agar, Glutathione, Arbutin, Beta-Glucan, Tocopherol, Xanthan Gum, Sodium DNA, Ferulic Acid, Tris(Tetramethylhydroxypiperidinol) Citrate, Amyris Balsamifera Bark Oil, Hydrolyzed Collagen, Arginine/Lysine Polypeptide, Bakuchiol",
+    "kaynak_url": "https://www.korendy.com.tr/products/rovectin-vita-double-toning-cream",
+    "not": "Fotoğraftaki tüpte 'Glutathione' yazıyor; rovectin.com (ABD) sayfasındaki liste glutatyonsuz eski formül. Korendy (resmi TR distribütörü) listesi glutatyon + Sodium DNA (PDRN) içeriyor ve fotoğrafla uyumlu; incidecoder (07/2025) listesi aynı formülün 42 maddelik kısa/farklı sıralı hâli.",
+    "eski": "Hippophae Rhamnoides Water(702,839.93ppm), Butylene Glycol, Niacinamide, Water, Propanediol, Glycerin, 1,2-Hexanediol, Dipropylene Glycol, Ethoxydiglycol, Methylpropanediol, Hippophae Rhamnoides Fruit Extract, 3-O-Ethyl Ascorbic Acid(1,000ppm), Arbutin, Melia Azadirachta Flower Extract, Ocimum Sanctum Leaf Extract, Melia Azadirachta Leaf Extract, Sodium Hyaluronate, Curcuma Longa (Turmeric) Root Extract, Corallina Officinalis Extract, Tocopherol, Ascorbic Acid, Biotin, Cyanocobalamin, Folic Acid, Pantothenic Acid, Pyridoxine, Thiamine HCl, Panthenol, Ferulic Acid, Adenosine, Camellia Sinensis Leaf Extract, Mentha Rotundifolia Leaf Extract, Thymus Vulgaris (Thyme) Leaf Extract, Sodium Polyacryloyldimethyl Taurate, Pentylene Glycol, Erythritol, 4-Butylresorcinol, Ethylhexylglycerin, Glyceryl Acrylate/Acrylic Acid Copolymer, Citric Acid, Dipotassium Glycyrrhizate, Sodium Phytate, Beta-Glucan, Arginine, Dextrin, Lecithin, Tromethamine, Linolenic Acid, Borago Officinalis Seed Oil, Carbomer"
+   },
+   {
+    "alan": "inci_url",
+    "yeni": "https://www.korendy.com.tr/products/rovectin-vita-double-toning-cream",
+    "kaynak_url": "https://www.korendy.com.tr/products/rovectin-vita-double-toning-cream",
+    "not": "",
+    "eski": "https://rovectin.com/products/vita-double-toning-cream"
+   }
+  ],
+  "aranan_yerler": "rovectin.com, korendy.com.tr, incidecoder",
+  "not": "Fotoğraf yeni (glutatyonlu) ambalaj; rovectin.com ABD sayfası hâlâ eski listeyi gösteriyor (meta açıklaması ise glutatyon+PDRN diyor). Korendy listesi alındı; incidecoder ile madde sırası kısmen farklı."
+ },
+ {
+  "kimlik": "ggPiePAFl7ZHbPYG1DOs",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "yeni": "Aqua, Niacinamide, Propanediol, Alpha Arbutin, Glycerin, Zinc PCA, Phenoxyethanol, Salix Alba Bark Extract, Polysorbate-20, Aloe Barbadensis Leaf Extract, Hydroxyethylcellulose, Potassium Sorbate, Ethylhexylglycerin, Propolis Extract, Hypericum Perforatum Extract, Calendula Officinalis Flower Extract, Allantoin, Salvia Officinalis Leaf Extract, Sodium Benzoate",
+    "kaynak_url": "https://www.dermoeczanem.com/she-vec-hi-girls-bye-pores-niacinamide-zinc-pca-30-ml",
+    "not": "Sayfada bitişik yazılan adlar (Niacinamide,Propanediol / ZincPCA / Salix Alba BarkExtract / Hypericum PerforatumExtract) yalnız boşlukla ayrıldı. incidecoder (2022) aynı 19 maddeyi veriyor.",
+    "eski": "Aqua, Niacinamide, Propanediol, Pentylene Glycol, Panthenol, Phenoxyethanol, Ethylhexylglycerin, Xanthan Gum, EDTA, Allantoin, Glycerin, Sodium PCA, Erythritol, Chondrus Crispus Powder, Zinc PCA, Polylysine, 1,2-Hexanediol, Caprylyl Glycol, Butylene Glycol, Glucose, Sodium Hyaluronate, Chondrus Crispus Extract, Hydroxypropyltrimonium Hyaluronate, Hydrolyzed Hyaluronic Acid, Sodium Acetylated Hyaluronate, Hyaluronic Acid, Sodium Hyaluronate Crosspolymer, Hydrolyzed Sodium Hyaluronate, Potassium Hyaluronate."
+   },
+   {
+    "alan": "inci_url",
+    "yeni": "https://www.dermoeczanem.com/she-vec-hi-girls-bye-pores-niacinamide-zinc-pca-30-ml",
+    "kaynak_url": "https://www.dermoeczanem.com/she-vec-hi-girls-bye-pores-niacinamide-zinc-pca-30-ml",
+    "not": "",
+    "eski": "https://shevec.com/products/hi-girls-bye-pores"
+   }
+  ],
+  "aranan_yerler": "shevec.com (sayfa + ürün görseli), dermoeczanem, incidecoder",
+  "not": "Katalog fotoğrafındaki şişe: '10% Niacinamide, 1% Zinc PCA, Alpha-Arbutin, Salvia Officinalis Leaf'. shevec.com'daki güncel ürün görseli farklı ('10% Niacinamide, 1% Zinc PCA, 1% Hyaluronic Acid') ve sitedeki liste (kayıttaki) arbutinsiz yeni formül; yani kayıttaki liste fotoğraftaki ürünün değil. Fotoğraftaki sürümün listesi alındı. Dikkat: marka bugün yalnız yeni formülü satıyor; dermoeczanem ilanı stoksuz — eski formülün TR'de hâlâ satışta olup olmadığı ve fiyat bu işte kontrol edilmedi."
+ },
+ {
+  "kimlik": "7wgKfSUNXH13qbGxCZpi",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "shevec.com (sayfa + ürün görseli), dermoeczanem, incidecoder",
+  "not": "Değişiklik yok: kayıttaki liste doğru. Katalog fotoğrafındaki etiket '5% Caffeine Solution, Vitamin C, Hyaluronic Acid, Adansonia Digitata and Gentiana Lutea Root Extract' — kayıttaki shevec.com listesinde Adansonia Digitata ve Gentiana Lutea var, uyumlu. Satıcılardaki (dermoeczanem 'Caffeine + Glutathione + HA', incidecoder 2022) 19 maddelik glutatyon/EGCG listesi baobabsız eski formül; fotoğraftaki ürüne ait değil. (Sitedeki güncel görselde '8D Hyaluronic Acid' yazıyor, fotoğrafta yalnız 'Hyaluronic Acid' — küçük etiket farkı.)"
+ },
+ {
+  "kimlik": "NaWJJ0Gmc9c709yHymyB",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "yeni": "Aqua, Propylene Glycol, Pentylene Glycol, Sodium Ascorbyl Phosphate, 3-0-Ethyl Ascorbic Acid, Niacinamide, Glycerin, Panthenol, Phenoxyethanol, Ferulic Acid, Hydroxyethylcellulose, Citrus Limon Peel Oil, Ethylhexylglycerin, Tocopheryl Acetate",
+    "kaynak_url": "https://www.dermoeczanem.com/she-vec-glow-me-like-you-do-vitamin-c-ferulic-acid-30-ml",
+    "not": "Sayfadaki 'Propylene Glycol,Pentylene', 'Citrus LimonPeel Oil' boşlukla ayrıldı; sayfada 'Ethylhexy|glycerin' (| karakteri) yazılı, Ethylhexylglycerin olarak yazıldı (incidecoder'da 'Ethylhexyl-Glycerin'). '3-0-Ethyl' sayfadaki ve incidecoder'daki yazım, aynen bırakıldı.",
+    "eski": "Aqua, Ethyl Ascorbic Acid, Pentylene Glycol, Propylene Glycol, Panthenol, Glycerin, Phenoxyethanol, Ethylhexylglycerin, EDTA, Xanthan Gum, Allantoin, Sodium PCA, Erythritol, Chondrus Crispus Powder, Benzoic Acid, Sorbic Acid, 1,2-Hexanediol, Caprylyl Glycol, Butylene Glycol, Glucose, Sodium Hyaluronate, Chondrus Crispus Extract, Hydroxypropyltrimonium Hyaluronate, Hydrolyzed Hyaluronic Acid, Sodium Acetylated Hyaluronate, Hyaluronic Acid, Sodium Hyaluronate Crosspolymer, Hydrolyzed Sodium Hyaluronate, Potassium Hyaluronate."
+   },
+   {
+    "alan": "inci_url",
+    "yeni": "https://www.dermoeczanem.com/she-vec-glow-me-like-you-do-vitamin-c-ferulic-acid-30-ml",
+    "kaynak_url": "https://www.dermoeczanem.com/she-vec-glow-me-like-you-do-vitamin-c-ferulic-acid-30-ml",
+    "not": "",
+    "eski": "https://shevec.com/products/glow-me-like-you-do"
+   }
+  ],
+  "aranan_yerler": "shevec.com (sayfa + ürün görseli), dermoeczanem (sayfa + görsel), incidecoder",
+  "not": "Katalog fotoğrafı '7% Vitamin C, 0.5% Ferulic Acid, Panthenol' — dermoeczanem ilan görseliyle birebir aynı. shevec.com'daki güncel ürün '7% Vitamin C, Panthenol, 8D Hyaluronic Acid' (feruliksiz yeni formül, kayıttaki liste). Fotoğraftaki sürümün listesi alındı (incidecoder 2022 ile aynı 14 madde). Dermoeczanem ilanı stoksuz; eski sürümün satışı/fiyatı bu işte kontrol edilmedi."
+ },
+ {
+  "kimlik": "7cJjLdFBatsJFoPXXieJ",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "beautyofjoseon.com, korendy.com.tr (ürün sayfası + .js verisi), incidecoder",
+  "not": "Değişiklik yok, kayıt doğru. INCI: beautyofjoseon.com 'Full Ingredient List' kayıttakiyle birebir; incidecoder'ın asıl toner sayfası (beauty-of-joseon-green-plum-refreshing-toner, 08/2024) aynı maddeler (yalnız birkaç madde sırası farklı). 'Çok farklı' görünen incidecoder kayıtları Green Plum Refreshing Cleanser'a ait. Fiyat: Korendy adresindeki 'bubble-toner' eski handle; ürünün bugünkü başlığı ve tek varyantı 'Beauty of Joseon - Green Plum Refreshing Toner: AHA + BHA (Meyve Asitli Nazik Peeling Toniği) 150ml', 1.138,00 TL, stokta — aynı ürün. Not: Korendy sayfasındaki görseller eski 'Bubble Toner' görselleri ve İÇERİK listesi eski formül (Phaseolus Radiatus, Ginseng, Rice Bran Water...)."
+ },
+ {
+  "kimlik": "gyuEStrw19gHQvaJbSnY",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "tiamglobal.com, korendy.com.tr, incidecoder",
+  "not": "Değişiklik yok: liste eksik değil, ürün tek maddeli. tiamglobal.com 'Ingredients: Pure Vitamin C (Ascorbic Acid) 100%' ve Korendy (TR) 'İÇERİK: Pure Vitamin C (Ascorbic Acid) 100%' — kayıtla aynı. incidecoder'daki 9 maddelik liste (Ascorbic Acid (50%), Zea Mays Starch, Dextrin, Silica...) 2019 tarihli eski formül; bugünkü resmi kaynaklarla çelişiyor. Fotoğraftaki kutuda yalnız 'Ascorbic Acid', 10 g yazıyor, oran yok (sürüm fotoğraftan ayırt edilemiyor). İstenirse INCI biçimi olarak yalnız 'Ascorbic Acid' yazılabilir."
+ },
+ {
+  "kimlik": "YENI-calliel-07",
+  "is": "duzelt:ad",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "yeni": "Calliel Moisture Effect 72 Saat Yoğun Nem Etkili Günlük Nemlendirici Krem SPF 20 90 ml",
+    "kaynak_url": "https://calliel.com.tr/products/72-saat-yogun-nemlendirme-etikili-4d-hyaluronic-acid-ve-cica-complex-bariyer-destekleyici-nemlendirici-90-ml",
+    "not": "Sitedeki başlık '72 Saat Yoğun Nem Etkili, Günlük Nemlendirici Krem 20 Spf 90 ML'; ad ambalajdaki 'MOISTURE EFFECT' seri adı ve sitedeki ilk görseldeki 'SPF 20 PA+++ / 90ML' rozeti ile düzgün biçime getirildi (yeni sözcük uydurulmadı).",
+    "eski": "72 Saat Yoğun Nem Etkili, Günlük Nemlendirici Krem 20 Spf 90 ML"
+   }
+  ],
+  "aranan_yerler": "calliel.com.tr (ürün .js verisi + ürün görseli), gratis.com (arama sonuç vermedi)",
+  "not": "Aynı ürün kanıtı: sitedeki ana görsel katalog fotoğrafıyla aynı mavi tüp (CALLIEL MOISTURE EFFECT 72H MOISTURE BOOST, with 4D Hyaluronic Acid Niacinamide and Cica Complex); site görselinde ayrıca 'SPF 20 PA+++' rozeti var, kayıttaki INCI'deki UV filtreleriyle uyumlu. Adres hâlâ 4d-hyaluronic-acid-ve-cica-complex. Fotoğraftaki tüpün üzerinde SPF yazmıyor; SPF bilgisi site görseli/başlığından."
+ },
+ {
+  "kimlik": "1pm4DBqym9sj6LiRcAQi",
+  "is": "duzelt:ad+icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "dermoeczanem (ürün sayfası + görsel), incidecoder, web araması (resmi Cantabria sayfası bulunamadı)",
+  "not": "Değişiklik yok; aynı ürün doğrulandı. Dermoeczanem 'Hafif Renkli Ultra 90 Koruyucu Güneş Kremi SPF 50 50 ml' ilanının görseli katalog fotoğrafıyla birebir aynı tüp (cantabria labs HELIOCARE ULTRA 90 Cream, SPF 50+, Fernblock); açıklamada 'Heliocare Ultra Protection Krem 90' ve 'hafif renkli formül' yazıyor (barkod 8470003935791). Yani 'hafif renkli' ayrı varyant değil, satıcının Ultra 90 Cream için kullandığı ad; incidecoder listesindeki CI 77492/77499/77491 demir oksitleri de bununla uyumlu. Kayıttaki INCI incidecoder sayfasıyla birebir (PEG-30 Dipolyhydroxystearate kaynakta da iki kez). Resmi marka sitesinde liste bulunamadı. Ufak not: ambalaj ve sayfa başlığı 'SPF 50+' diyor, guncel_ad'da 'SPF 50'."
+ },
+ {
+  "kimlik": "z4QFbo22cld6QN6HMhgr",
+  "is": "duzelt:ad+icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "resmi_url",
+    "yeni": "https://www.klairscosmetics.com/product/vitamin-pore-clay-mask-cleanser/",
+    "kaynak_url": "https://www.klairscosmetics.com/product/vitamin-pore-clay-mask-cleanser/",
+    "not": "Markanın resmi sitesindeki ürün sayfası (150 mL / 20 mL).",
+    "eski": ""
+   }
+  ],
+  "aranan_yerler": "korendy.com.tr (.js verisi + görsel), klairscosmetics.com (arama + ürün sayfası), wishtrend.com (eski Freshly Juiced adresi ana sayfaya yönleniyor), web araması",
+  "not": "Ad değişimi doğrulandı, guncel_ad ve INCI aynen kalabilir. Kanıt: (1) klairscosmetics.com 'Vitamin Pore Clay Mask Cleanser' sayfasındaki 51 maddelik liste kayıttaki (Korendy) listeyle birebir aynı; (2) yeni tüp 'Vita C VITAMIN PORE CLAY MASK CLEANSER with Gold Clay + PHA + Liposomal Glutathione, 150 mL', aynı şeffaf/turuncu kapak; katalog fotoğrafındaki eski tüpte 'Freshly Juiced Vitamin Mask Cleanser, 2-in-1 Mask & Cleanser, With Gold Clay & PHA, With Pure Vitamin C & Glutathione, 150 mL' — aynı içerik iddiaları; (3) Korendy aynı ilanın açıklamasında hâlâ eski adı kullanıyor (handle klairs-freshly-juiced-vitamin-mask-cleanser); (4) wishtrend'in eski Freshly Juiced adresi artık kaldırılmış. Markada açık 'eski ad → yeni ad' yazısı görülmedi; kanıt aynı INCI + aynı iddialar + aynı hacim/ambalaj formuna dayanıyor."
+ },
+ {
+  "kimlik": "YENI-mamonde-05",
+  "is": "duzelt:ad",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "korendy.com.tr (.js verisi + ürün görseli), int.mamonde.com (ürün yok), web araması (Beymen Beauty Studio, Holiholic)",
+  "not": "Değişiklik yok; aynı ürün doğrulandı. Korendy'nin 'Mamonde - Amazing Deep Mint Charcoal-ate Mask to Foam Cleanser ... 135g' ilanındaki ana görsel katalog fotoğrafıyla birebir aynı tüp (üzerinde 'MINT CHARCOAL-ATE PACK CLEANSER Infused With AHA+BHA+PHA, Amazing Deep, MAMONDE'). Yani 'Pack Cleanser' ambalajdaki ad, 'Mask to Foam Cleanser' TR satıcılarının (Korendy, Beymen Beauty Studio 135 g) kullandığı ad; ayrı ürün değil. Kayıttaki INCI Korendy listesiyle birebir. Mamonde uluslararası sitesinde bu ürün yok, markadan resmi ad doğrulaması yapılamadı."
+ },
+ {
+  "kimlik": "cWTIPP1nJ1nZU9bG57Bu",
+  "is": "duzelt:ad+icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "hacim",
+    "yeni": "30 ml",
+    "kaynak_url": "https://www.yvesrocher.com.tr/cilt-bakimi/urun-tipine-gore/cilt-bakim-serumu/gunduz-serumu-c-vitamini/p/81791",
+    "not": "Sayfada 'Şişe 30 ml'; ürün görselinde '30 ML' rozeti.",
+    "eski": ""
+   }
+  ],
+  "aranan_yerler": "yvesrocher.com.tr ürün sayfası (görsel + İçerikler sekmesi)",
+  "not": "Ad değişimi doğrulandı, guncel_ad ve INCI kalabilir. yvesrocher.com.tr 'Gündüz Serumu - C Vitamini' sayfası 'GLOW ENERGIE' serisi altında; sayfadaki ana ürün görseli katalog fotoğrafıyla aynı turuncu şişe (YVES ROCHER FRANCE, GLOW ENERGIE [C+], SÉRUM ACTIVATEUR ÉCLAT, GLOW ACTIVATING SERUM). İçerikler sekmesindeki liste (kod 11097v0) kayıttakiyle birebir. Fiyat 1795,00 TL liste (o an %40 indirimle 1077,00 TL)."
+ },
+ {
+  "kimlik": "wZfEQa0e7WZqtztyq13Z",
+  "is": "duzelt:ad+icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "hacim",
+    "yeni": "50 ml",
+    "kaynak_url": "https://www.yvesrocher.com.tr/cilt-bakimi/urun-tipine-gore/cilt-bakim-serumu/30-spf-emulsiyon-krem-e-vitamini/p/47757",
+    "not": "Sayfada 'Kavanoz 50 ml' (ambalaj aslında pompalı şişe); ürün görselinde '50 ML' rozeti.",
+    "eski": ""
+   }
+  ],
+  "aranan_yerler": "yvesrocher.com.tr ürün sayfası (görsel + İçerikler sekmesi)",
+  "not": "Ad değişimi doğrulandı, guncel_ad ve INCI kalabilir. yvesrocher.com.tr '30 SPF Emülsiyon Krem - E Vitamini' sayfası 'BRIGHT BOTANICAL - Lekeli Ciltler' serisi altında; ana görsel katalog fotoğrafıyla aynı pembe-beyaz pompalı şişe (BRIGHT BOTANICAL, ÉMULSION ÉCLAIRCISSANTE FPS30, INSTANT BRIGHTENING EMULSION SPF30) + '30 SPF UVA/UVB' rozeti; botanik aktif Beyaz Tagua Tohumu. İçerikler (kod 10604v1) kayıttakiyle birebir. 'E Vitamini' yalnız TR site adlandırması, ayrı ürün değil. Fiyat 1695,00 TL liste (o an 1017,00 TL)."
+ },
+ {
+  "kimlik": "0kWAqHOvRQBJSTmNbCNn",
+  "is": "duzelt:ad",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "incidecoder (la-mer-the-cleansing-lotion), beymen.com (ilan + görsel), cremedelamer.com/.ca/.co.uk (açılmadı: SSL hatası/engel), web araması",
+  "not": "Değişiklik yok; ad değişimi INCI ile doğrulandı. incidecoder'daki eski 'La Mer The Cleansing Lotion' (2019) listesi kayıttaki 'The Calming Lotion Cleanser' listesiyle aynı sırada aynı maddeler (Declustered Water, Caprylic/Capric Triglyceride, Glycerin, Butylene Glycol, Olive Oil, Phenyl Trimethicone, Tourmaline, Algae Extract ... Cholesterol, Oat, Caffeine, Sucrose Stearate ... Sodium Dehydroacetate); yeni listede yalnız eser mineral tuzları (Calcium Chloride, Sodium Sulfate, Magnesium Chloride, Potassium Nitrate, Potassium Phosphate) ve Citronellol eklenmiş. Beymen 'Calming Lotion Cleanser 200ml' ilanı: sütlü emülsiyon, göz makyajını çıkaran temizleyici, 200 ml — katalog ürünüyle aynı tip/hacim. Ambalaj yenilenmiş (yeni beyaz şişe 'The Calming Lotion Cleanser / Le Lait Nettoyant Apaisant'; katalog fotoğrafı eski krem rengi 'the cleansing lotion / la lotion nettoyant'). Markanın sitesinde açık 'eski ad' ifadesini kendim göremedim (La Mer siteleri açılmadı); web aramasında cremedelamer.ca sayfa metninin 'the Cleansing Lotion' ifadesini kullandığı belirtiliyor."
+ },
+ {
+  "kimlik": "0qDnpGQgQTbLNNOC5Qe8",
+  "is": "duzelt:ad",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "incidecoder (la-mer-the-mist), cremedelamer.com (açılmadı: SSL hatası)",
+  "not": "Değişiklik yok; ad değişimi INCI ile doğrulandı. incidecoder'daki eski 'La Mer The Mist' (2019) listesi kayıttaki 'The Revitalizing Mist' listesiyle aynı maddeler ve aynı sıra (Declustered Water, Butylene Glycol, Glycerin, Sucrose, Algae Extract ... Caffeine, Rosa Damascena Flower Water, Citric Acid, Benzophenone-4, Dipotassium Glycyrrhizate ... Red 33 (CI 17200), Ext. Violet 2 (CI 60730)); yenide yalnız eser mineral tuzları (Calcium Chloride, Sodium Sulfate, Magnesium Chloride, Potassium Nitrate, Potassium Phosphate) eklenmiş. Aynı pembe renklendiriciler (Red 33, Ext. Violet 2) katalog fotoğrafındaki pembe 'the mist / le brume d'éveil' şişesiyle uyumlu. Marka sitesi açılamadığı için 'eski ad → yeni ad' ifadesini resmi sayfada göremedim."
+ },
+ {
+  "kimlik": "i8gkFlGsij50clkMhMRI",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "yeni": "Purified Water, Glycerin, Butylene Glycol, Squalane, Polyglycerin-3, 1,2-Hexanediol, Betaine, Niacinamide, Dipentaerythrityl Hexa C5-9 Acid Esters, Camellia Flower Extract (10,100 ppm), Jojoba Seed Oil, Panthenol, Irish Moss Extract, Hydrogenated Lecithin, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Chlorella Vulgaris Extract, Glucose, Methylpropanediol, Sugarcane Extract, Tromethamine, Hydrolyzed Collagen (1,010 ppm), Fructooligosaccharides, Fructose, Inositol, Cocoa Extract, Beta-Glucan, Ceramide NP, Adenosine, Hydroxypinacolone Retinoate, Cyanocobalamin (Vitamin B12), Quercetin, Water-Soluble Collagen (1 ppm), Arginine, Tocopherol (Vitamin E), Polyacrylate Crosspolymer-6, Xanthan Gum, Sodium Dilauramidoglutamide Lysine, Ethylhexylglycerin, Caprylic/Capric Triglyceride, Diethylhexyl Syringylidenemalonate, Sodium Phytate, Dimethyl Isosorbide, Dextrin",
+    "kaynak_url": "https://roundlab.com/products/camellia-deep-collagen-firming-ampoule",
+    "not": "roundlab.com ürün açıklamasındaki 'Full Ingredients' (43 madde) aynen. incidecoder (02/2025) aynı 43 madde ('Camellia Japonica Flower Extract', 'Soluble Collagen' yazımıyla).",
+    "eski": "Water, Hydrolyzed Collagen, Propanediol, Glycerin, 1,2-Hexanediol, Beta-Glucan, Centella Asiatica Extract, Sodium Hyaluronate, Panthenol, Dipotassium Glycyrrhizate, Glyceryl Caprylate, Butylene Glycol, Adenosine, Carbomer, Xanthan Gum, Disodium EDTA"
+   },
+   {
+    "alan": "inci_url",
+    "yeni": "https://roundlab.com/products/camellia-deep-collagen-firming-ampoule",
+    "kaynak_url": "https://roundlab.com/products/camellia-deep-collagen-firming-ampoule",
+    "not": "Adres aynı kaldı.",
+    "eski": "https://roundlab.com/products/camellia-deep-collagen-firming-ampoule"
+   }
+  ],
+  "aranan_yerler": "roundlab.com ürün sayfası, incidecoder",
+  "not": "Kayıttaki 16 maddelik liste (Water, Hydrolyzed Collagen, Propanediol...) kamelya içermiyor ve roundlab.com sayfasında bugün yok; başka ürüne/şablona ait. Fotoğraftaki şişe '동백 딥 콜라겐 탄력 앰플' (Camellia Deep Collagen Firming Ampoule) — resmi listedeki Camellia Flower Extract + Hydrolyzed Collagen ile uyumlu. Not: roundlab.com listesi bazı maddeleri INCI yerine yaygın adla veriyor (Jojoba Seed Oil, Irish Moss Extract, Sugarcane Extract, Cocoa Extract), harf değiştirilmeden alındı."
+ },
+ {
+  "kimlik": "1gRp0MaZIe6WXgoHPgms",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "yeni": "AQUA/WATER/EAU, BUTYLENE GLYCOL, GLYCERIN, HEXYLDECANOL, HEXYLDECYL LAURATE, SQUALANE, TOCOPHERYL ACETATE, C20-22 ALKYL PHOSPHATE, PALMITOYL GRAPEVINE SHOOT EXTRACT, C20-22 ALCOHOLS, POLYACRYLATE CROSSPOLYMER-6, POTASSIUM CETYL PHOSPHATE, HELIANTHUS ANNUUS (SUNFLOWER) SEED OIL, PARFUM (FRAGRANCE), CAPRYLYL GLYCOL, PENTYLENE GLYCOL, SODIUM DEHYDROACETATE, HYDROLYZED HYALURONIC ACID, MALTODEXTRIN, VITIS VINIFERA (GRAPE) SEED EXTRACT, CELLULOSE GUM, ADENOSINE, ACETYL DIPEPTIDE-1 CETYL ESTER, LEVULINIC ACID, SODIUM PHYTATE, LINALYL ACETATE, SODIUM HYDROXIDE, TETRAMETHYL ACETYLOCTAHYDRONAPHTHALENES, LINALOOL, LAVANDULA OIL/EXTRACT, LIMONENE, HYDROLYZED SODIUM HYALURONATE, COUMARIN, CITRUS AURANTIUM PEEL OIL, TRIPEPTIDE-1, HEXAPEPTIDE-9.",
+    "kaynak_url": "https://tr.caudalie.com/p/570R1C/resveratrol-lift-aninda-sikilastirici-etkili-serum-570r1c.html",
+    "not": "Sayfanın ürün bölümündeki 'İçerik Listesi' (36 madde) aynen; sondaki formül kodu (420/004) alınmadı.",
+    "eski": "AQUA/WATER/EAU, GLYCERIN, ALCOHOL, PANTHENOL, CARRAGEENAN, BUTYLENE GLYCOL, AMORPHOPHALLUS KONJAC ROOT EXTRACT, SUCROSE, PALMITOYL GRAPEVINE SHOOT EXTRACT, PHENETHYL ALCOHOL, CAPRYLYL GLYCOL, HEDERA HELIX (IVY) LEAF/STEM EXTRACT, ESCULIN, SODIUM HYALURONATE, CITRIC ACID."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://tr.caudalie.com/p/570R1C/resveratrol-lift-aninda-sikilastirici-etkili-serum-570r1c.html",
+    "yeni": "https://tr.caudalie.com/p/570R1C/resveratrol-lift-aninda-sikilastirici-etkili-serum-570r1c.html",
+    "kaynak_url": "https://tr.caudalie.com/p/570R1C/resveratrol-lift-aninda-sikilastirici-etkili-serum-570r1c.html",
+    "not": "Adres aynı (serumun kendi listesi aynı sayfada)."
+   }
+  ],
+  "aranan_yerler": "tr.caudalie.com ürün sayfası",
+  "not": "Kayıttaki 15 maddelik liste (Carrageenan, Konjac...) sayfadaki kampanya hediyesi 'Resveratrol–Lift Göz Maskesi'ne ait (kod 197/002) — kesin yanlış üründü. Serumun kendi 'İçerik Listesi' (kod 420/004) alındı. Fotoğraf: Caudalie Resveratrol-Lift Sérum Liftant Fermeté / Instant Firming Serum, pembe pompalı şişe. inci_url aynı sayfa olduğu için değişmedi."
+ },
+ {
+  "kimlik": "Busl8ORApYNhRa2auZZc",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "korendy.com.tr (.js verisi), anua.com (Nano Retinol sayfası), kayıt dosyası (yalnız okundu)",
+  "not": "Değişiklik yok: kayıttaki INCI zaten tam. Kayıt/urun/Busl8ORApYNhRa2auZZc.json'daki liste 2110 karakter, 91 madde, 'Hexapeptide-9, Ceramide EOP' ile bitiyor; Korendy sayfasındaki İÇERİK listesiyle birebir aynı uzunlukta ve aynı. 'İlk 75 madde / Hydroxyethylcellulose, A' kesikliği artık kayıtta yok (daha önce düzeltilmiş görünüyor). Fotoğraftaki şişe eski ambalaj 'ANUA RETINOL 0.3 NIACIN RENEWING SERUM 30 ML' (Korendy görselleri de bu ambalaj). anua.com'daki 'Nano Retinol 0.3% + Niacin' sayfasının listesi farklı sırada ve sayfada kesik görünüyor (…Maltodextrin, Sacchar); bu yüzden kullanılmadı."
+ },
+ {
+  "kimlik": "07lgzNAGDzwKgWYp5sbJ",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "laroche-posay.com.tr ürün sayfası ('Tüm ürün içeriklerini görüntüle'), web araması (e.Leclerc vb. AB satıcıları)",
+  "not": "Değişiklik yok, kayıt doğru. La Roche-Posay Türkiye resmi sayfasındaki güncel liste: AQUA/ WATER • ALCOHOL DENAT. • GLYCERIN • SODIUM CITRATE • PROPYLENE GLYCOL • DISODIUM EDTA • CAPRYLOYL SALICYLIC ACID • CITRIC ACID • PARFUM/ FRAGRANCE — kayıtla birebir (9 madde). Fotoğraftaki şişe AB/Fransa ambalajı (EFFACLAR Lotion Astringente Micro-Exfoliante / Astringent Lotion Micro-Exfoliant, 200 ml) ve AB satıcılarındaki liste de aynı. PEG-60 Hydrogenated Castor Oil + Salicylic Acid içeren liste ABD pazarı sürümüne ait görünüyor; TR'de satılan sürüm değil."
+ },
+ {
+  "kimlik": "FB6640UUTfBZcnIcUM8v",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "yeni": "Water, Zinc Oxide (77.947), Propylheptyl Caprylate, Butyloctyl Salicylate, Isononyl Isononanoate, Pentylene Glycol, Ethylhexyl Methoxycrylene, Niacinamide, Glyceryl Stearate Citrate, Pinus Densiflora Leaf Extract, Citrus Aurantium Bergamia (Bergamot) Fruit Oil, Pinus Sylvestris Leaf Oil, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Rosmarinus Officinalis (Rosemary) Leaf Oil, Helianthus Annuus (Sunflower) Seed Oil, Sodium Hyaluronate, Pelargonium Graveolens Flower Oil, Ocimum Indicum Fruit Extract, Alpinia Oxyphylla Fruit Extract, Solanum Melongena (Eggplant) Fruit Extract, Curcuma Longa (Turmeric) Root Extract, Corallina Officinalis Extract, Moringa Oleifera Seed Oil, Centella Asiatica Extract, Cymbopogon Citratus Leaf Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Camellia Sinensis Leaf Extract, Centella Asiatica Leaf Extract, Cladosiphon Okamuranus Extract, Salix Alba (Willow) Bark Extract, Croton Lechleri (Dragon’s Blood) Extract, Citrus Aurantium Bergamia (Bergamot) Leaf Extract, Hyaluronic Acid, Hydrolyzed Hyaluronic Acid, Sodium Acetylated Hyaluronate, Asiaticoside, Asiatic Acid, Madecassic Acid, Polyglyceryl-6 Stearate, Polyglyceryl-6 Behenate, 1,2-Hexanediol, Potassium Cetyl Phosphate, Methyl Methacrylate Crosspolymer, Hydrogen Dimethicone, Hydroxyacetophenone, Dimethyl Isosorbide, Polyglyceryl-10 Stearate, Polyglyceryl-10 Myristate, Polyglyceryl-10 Laurate, Sodium Chloride, Dimethicone, Sodium Stearoyl Glutamate, Tocopherol, Adenosine, Caprylyl Glycol, Madecassoside, Asiaticoside, Limonene, Linalool",
+    "kaynak_url": "https://www.korendy.com.tr/products/round-lab-pine-calming-cica-mild-up-sunscreen",
+    "not": "Korendy İÇERİK listesi aynen (sondaki nokta alınmadı). 'Zinc Oxide (77.947)' ve sondaki ikinci 'Asiaticoside' kaynaktaki gibi; incidecoder (10/2025) aynı listeyi veriyor.",
+    "eski": "Water, Zinc Oxide, Propylheptyl Caprylate, Butyloctyl Salicylate, Isononyl Isononanoate, Pentylene Glycol, Ethylhexyl Methoxycrylene, Niacinamide, Glyceryl Stearate Citrate, Pinus Densiflora Leaf Extract, Citrus Aurantium Bergamia Fruit Oil, Pinus Sylvestris Leaf Oil, Melia Azadirachta Leaf Extract, Melia Azadirachta Flower Extract, Rosmarinus Officinalis Leaf Oil, Helianthus Annuus Seed Oil, Sodium Hyaluronate, Pelargonium Graveolens Flower Oil, Alpinia Oxyphylla Fruit Extract, Solanum Melongena Fruit Extract, Curcuma Longa Root Extract, Corallina Officinalis Extract, Moringa Oleifera Seed Oil, Centella Asiatica Extract, Cymbopogon Citratus Leaf Oil, Simmondsia Chinensis Seed Oil, Camellia Sinensis Leaf Extract, Centella Asiatica Leaf Extract, Cladosiphon Okamuranus Extract, Salix Alba Bark Extract, Citrus Aurantium Bergamia Leaf Extract, Hyaluronic Acid, Hydrolyzed Hyaluronic Acid, Sodium Acetylated Hyaluronate, Asiaticoside, Asiatic Acid, Madecassic Acid, Polyglyceryl-6 Stearate, Polyglyceryl-6 Behenate, 1,2-Hexanediol, Potassium Cetyl Phosphate, Methyl Methacrylate Crosspolymer, Hydrogen Dimethicone, Hydroxyacetophenone, Dimethyl Isosorbide, Polyglyceryl-10 Stearate, Polyglyceryl-10 Myristate, Polyglyceryl-10 Laurate, Sodium Chloride, Dimethicone, Sodium Stearoyl Glutamate, Tocopherol, Adenosine, Caprylyl Glycol, Madecassoside, Limonene, Linalool"
+   },
+   {
+    "alan": "inci_url",
+    "yeni": "https://www.korendy.com.tr/products/round-lab-pine-calming-cica-mild-up-sunscreen",
+    "kaynak_url": "https://www.korendy.com.tr/products/round-lab-pine-calming-cica-mild-up-sunscreen",
+    "not": "",
+    "eski": "https://skinsort.com/products/round-lab/pine-calming-cica-mild-up-sunscreen-spf-50"
+   },
+   {
+    "alan": "hacim",
+    "yeni": "40 ml",
+    "kaynak_url": "https://www.korendy.com.tr/products/round-lab-pine-calming-cica-mild-up-sunscreen",
+    "not": "Korendy başlığı '... Mineral Güneş Kremi) 40ml'.",
+    "eski": ""
+   }
+  ],
+  "aranan_yerler": "incidecoder, korendy.com.tr (arama + .js verisi)",
+  "not": "Kayıttaki skinsort listesinde Ocimum Indicum Fruit Extract ve Croton Lechleri (Dragon's Blood) Extract eksikti. Fotoğraf: 소나무 진정 시카 무기자차 선크림 / PINE CALMING CICA MILD-UP SUNSCREEN SPF 50+ PA++++. Korendy kendi sitesinde de satıyor (855,00 TL, stokta) — fiyat bu işin kapsamında değil, değiştirilmedi."
+ },
+ {
+  "kimlik": "Qt5FWYioBj246eFIOti2",
+  "is": "duzelt:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "watsons.com.tr (Ürün İçerik Bilgisi), incidecoder, web araması (skinsort, Watsons PH/MY blogları), watsons.com.my (açılmadı)",
+  "not": "Değişiklik yok; doğru ürünün resmi satıcı listesi zaten kayıtta. Watsons TR sayfası (Sadece Watsons'ta, barkod 4894819900424, adında 'S25') 'Ürün İçerik Bilgisi'ni yalnız Türkçe çeviriyle veriyor ve kayıttaki liste bununla birebir (Niasinamid iki kez, 'Aqua' liste ortasında — sayfadaki hâli). incidecoder (07/2023) ve skinsort'taki 29 maddelik İngilizce liste (Aqua, Glycerin, Butylene Glycol, Niacinamide...) şeftali suyu/traneksamik asit/B12/glutatyon içermiyor; eski (2023) formül, fotoğraftaki/TR'deki S25 sürümüne ait değil — kullanılmadı. S25 sürümü için İngilizce resmi INCI bulunamadı. Fotoğraf: PINK BY PURE BEAUTY GLOW ON PUDDING CREAM pembe kavanoz (formül sürümü fotoğraftan ayırt edilemiyor)."
+ },
+ {
+  "kimlik": "EVtlTaZgFCakj7dE1ScV",
+  "is": "duzelt:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "miaklinika.com (ürün verisi __NEXT_DATA__ 'ingredients' ve 'İçindekiler' alanları), trendyol (mia klinika resmi mağaza ilanı p-772110476: içerik listesi yok), watsons.com.tr (sonuç yok), incidecoder (ürün yok), skincarisma (WebFetch), web araması",
+  "not": "Değişiklik yapılmadı. Resmi sitedeki iki alan da aynı bozuk metni veriyor: 'Isopropyl Alcohol ,Aqua ,Calamine Calamine, Zinc Oxide Talc ,Glycerin, Salicylic Acid, Phenoxyethanol, Melaleuca Alternifolia Leaf Extract, Ethylhexyl Sulfur, Camphor Propylene GlycolPeg-40 Hydrogenated Castor OilBenzoic Acid Dehydroacetic Acid.' — yani 'Calamine' iki kez ve 'Ethylhexyl' kaynakta da böyle. Başka resmi kaynakta doğru tam liste bulunamadı. skincarisma'daki liste (14 madde: Isopropyl Alcohol, Water, Calamine, Zinc Oxide, Talc, Glycerin, Salicylic Acid, Phenoxyethanol, Melaleuca Alternifolia Leaf Extract, Camphor, Propylene Glycol, PEG-40 Hydrogenated Castor Oil, Benzoic Acid, Dehydroacetic Acid) Calamine'i tek veriyor ama Ethylhexyl… ve Sulfur'u hiç içermiyor; Sulfur'un formülde olup olmadığı belirsiz, bu yüzden kullanılmadı. Kayıttaki liste resmi sayfadakinin virgülle ayrılmış hâli olarak kalmalı. Fotoğraf: DRYING ACNE LOTION, Calamine • Zinc Oxide • Salicylic Acid • Tea Tree Extract, 30 ml."
+ },
+ {
+  "kimlik": "3dHzI1qGS8IuU84XJywQ",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "yeni": "Aqua, Lauryl Glucoside, Cocamidopropyl Betaine, Sodium C14-16 Olefin Sulfonate, Glycerin, PEG-120 Methyl Glucose Dioleate, Niacinamide, Panthenol, Cucumis Sativus Fruit Extract, Bellis Perennis Flower Extract, Camellia Sinensis Leaf Extract, Alpha-Glucan Oligosaccharide, Polymnia Sonchifolia Root Juice, Maltodextrin, Lactobacillus, Sodium PCA, Sodium Lactate, Arginine, Aspartic Acid, Pca, Glycine, Alanine, Serine, Valine, Proline, Threonine, Isoleucine, Histidine, Phenylalanine, Copper Gluconate, Phenoxyethanol, Ethylhexylglycerin, Benzoic Acid, Dehydroacetic Acid, Citric Acid",
+    "kaynak_url": "https://incidecoder.com/products/mia-klinika-sensitive-skin-cleansing-gel",
+    "not": "incidecoder 'mia klinika Sensitive Skin Cleansing Gel' (01/2025) listesi aynen: 'Polymnia Sonchifolia' doğru yazılmış ve liste 'Citric Acid' ile tam bitiyor. Madde sırası ve içerik resmi sitedekiyle ve kayıttakiyle aynı; fark yalnız bu iki düzeltme.",
+    "eski": "Aqua, Lauryl Glucoside, Cocamidopropyl Betaine, Sodium C14-16 Olefin Sulfonate, Glycerin, PEG-120 Methyl Glucose Dioleate, Niacinamide, Panthenol, Cucumis Sativus Fruit Extract, Bellis Perennis Flower Extract, Camellia Sinensis Leaf Extract, Alpha-Glucan Oligosaccharide, Polymnia Sochifolia Root Juice, Maltodextrin, Lactobacillus, Sodium PCA, Sodium Lactate, Arginine, Aspartic Acid, PCA, Glycine, Alanine, Serine, Valine, Proline, Threonine, Isoleucine, Histidine, Phenylalanine, Copper Gluconate, Phenoxyethanol, Ethylhexylglycerin, Benzoic Acid, Dehydroacetic Acid, Citric"
+   },
+   {
+    "alan": "inci_url",
+    "yeni": "https://incidecoder.com/products/mia-klinika-sensitive-skin-cleansing-gel",
+    "kaynak_url": "https://incidecoder.com/products/mia-klinika-sensitive-skin-cleansing-gel",
+    "not": "",
+    "eski": "https://miaklinika.com/hassas-ve-kuru-ciltler-icin-yuz-yikama-jeli"
+   }
+  ],
+  "aranan_yerler": "miaklinika.com (ürün verisi), incidecoder",
+  "not": "Resmi sitedeki liste bugün de 'Polymnia Sochifolia' ve sonda yarım 'Citric' ile yazılı; doğru yazılmış tam liste incidecoder'dan alındı (resmi başka kaynak bulunamadı)."
+ },
+ {
+  "kimlik": "iv0b5t8fFAv3MDId7jWB",
+  "is": "duzelt:icerik",
+  "durum": "KISMEN",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "yeni": "Aqua, Lauryl Glucoside, Cocamidopropyl Betaine, Sodium C14-16 Olefin Sulfonate, Glycerin, Niacinamide, PEG-120 Methyl Glucose Dioleate, Salicylic Acid, Zinc PCA, Melaleuca Alternifolia Leaf Extract, Arctium Lappa Root Extract, Nasturtium Officinale Flower/Leaf Extract, Juniperus Communis Fruit Extract, Lavandula Angustifolia Flower Extract, Achillea Millefolium Extract, Arnica Montana Flower Extract, Fucus Vesiculosus Extract, Panthenol, Sodium Benzoate, Potassium Sorbate, Citric Acid, Copper Gluconate, Phenoxyethanol, Ethylhexylglycerin, Benzoic Acid, Dehydroacetic Acid, Benzyl Alcohol, Sodium",
+    "kaynak_url": "https://www.skincarisma.com/products/mia-klinika/oily-skin-cleansing-gel/ingredient_list",
+    "not": "Yalnız 'Benzoate' → 'Sodium Benzoate' düzeltildi (skincarisma listesinde 'Sodium Benzoate'; incidecoder'da 'S.Benzoate'). Sondaki 'Sodium' resmi sitede, incidecoder'da ve skincarisma'da da yarım; tamamı hiçbir kaynakta yazılı değil, tahmin edilmedi ve olduğu gibi bırakıldı.",
+    "eski": "Aqua, Lauryl Glucoside, Cocamidopropyl Betaine, Sodium C14-16 Olefin Sulfonate, Glycerin, Niacinamide, PEG-120 Methyl Glucose Dioleate, Salicylic Acid, Zinc PCA, Melaleuca Alternifolia Leaf Extract, Arctium Lappa Root Extract, Nasturtium Officinale Flower/Leaf Extract, Juniperus Communis Fruit Extract, Lavandula Angustifolia Flower Extract, Achillea Millefolium Extract, Arnica Montana Flower Extract, Fucus Vesiculosus Extract, Panthenol, Benzoate, Potassium Sorbate, Citric Acid, Copper Gluconate, Phenoxyethanol, Ethylhexylglycerin, Benzoic Acid, Dehydroacetic Acid, Benzyl Alcohol, Sodium"
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://miaklinika.com/yagli-ciltler-icin-yuz-yikama-jeli",
+    "yeni": "https://miaklinika.com/yagli-ciltler-icin-yuz-yikama-jeli",
+    "kaynak_url": "https://miaklinika.com/yagli-ciltler-icin-yuz-yikama-jeli",
+    "not": "Asıl kaynak resmi sayfa kalır; Sodium Benzoate yazımı skincarisma ile teyit edildi."
+   }
+  ],
+  "aranan_yerler": "miaklinika.com (ürün verisi), incidecoder (mia-klinika-oily-skin-cleansing-gel), skincarisma (WebFetch)",
+  "not": "Son madde çözülemedi: tüm kaynaklar 'Benzyl Alcohol, Sodium' ile bitiyor (skincarisma veritabanı eşleştirmesi bunu 'Sodium DNA' sayıyor ama listede yazılı değil, kanıt sayılmadı). inci_url değişmedi (resmi sayfa). Fotoğraf: OILY SKIN CLEANSING GEL, Salicylic Acid / Niacinamide / Zinc / Seaweed / Tea Tree / Juniper Berry, 200 ml — listeyle uyumlu."
+ },
+ {
+  "kimlik": "GFgcujb5MVNoqHFfhU3K",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "yeni": "Aqua, Glycerin, Cetearyl Alcohol, Caprylic/Capric Triglyceride, Glyceryl Stearate, C12-15 Alkyl Benzoate, Niacinamide, Salicylic Acid, Oryza Sativa Powder, Zinc Pca, Melaleuca Alternifolia Leaf Extract, Polyglycerin-6, Azelaic Acid, Fucus Vesiculosus Extract, Salix Alba Bark Extract, Glycine, Potassium Cetyl Phosphate, Ceteareth-12, Cetyl Palmitate, Propylene Glycol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Ethylhexylglycerin, Tocopheryl Acetate, PEG-40 Hydrogenated Castor Oil, Ceteareth-20, Phenoxyethanol, Tetrasodium EDTA, Benzoic Acid, Dehydroacetic Acid, Sodium Hydroxide",
+    "kaynak_url": "https://incidecoder.com/products/mia-klinika-anti-acne-cream",
+    "not": "incidecoder 'mia klinika Anti-acne Cream' (12/2022) listesi aynen: resmi sitedeki 30 maddeyle aynı sıra, yalnız 'Dehydroacetic Acid' doğru yazılmış.",
+    "eski": "Aqua, Glycerin, Cetearyl Alcohol, Caprylic/Capric Triglyceride, Glyceryl Stearate, C12-15 Alkyl Benzoate, Niacinamide, Salicylic Acid, Oryza Sativa Powder, Zinc PCA, Melaleuca Alternifolia Leaf Extract, Polyglycerin-6, Azelaic Acid, Fucus Vesiculosus Extract, Salix Alba Bark Extract, Glycine, Potassium Cetyl Phosphate, Ceteareth-12, Cetyl Palmitate, Propylene Glycol, Acrylates/C10-30 Alkyl Acrylate Crosspolymer, Ethylhexylglycerin, Tocopheryl Acetate, PEG-40 Hydrogenated Castor Oil, Ceteareth-20, Phenoxyethanol, Tetrasodium EDTA, Benzoic Acid, Debhydroacetic Acid, Sodium Hydroxide."
+   },
+   {
+    "alan": "inci_url",
+    "yeni": "https://incidecoder.com/products/mia-klinika-anti-acne-cream",
+    "kaynak_url": "https://incidecoder.com/products/mia-klinika-anti-acne-cream",
+    "not": "",
+    "eski": "https://miaklinika.com/yagli-ciltler-icin-bariyer-guclendirici-nemlendirici-krem"
+   }
+  ],
+  "aranan_yerler": "miaklinika.com (ürün verisi), incidecoder",
+  "not": "Resmi sitede bugün de 'Debhydroacetic Acid' yazıyor; doğru yazım incidecoder'dan. (Not: resmi sayfanın 'ilgili ürünler' bölümünde Retinol ve Kolajen kremi listesi de geçiyor; o liste bu ürüne ait değil, karıştırılmamalı.)"
+ },
+ {
+  "kimlik": "CEjodwIVeXiQMEfCtQaR",
+  "is": "duzelt:ad",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "yeni": "mia klinika Aydınlatıcı Toz Enzim Peeling",
+    "kaynak_url": "https://miaklinika.com/glow-enzyme-powder-peeling",
+    "not": "miaklinika.com ürün verisinde ürün adı (name) 'mia klinika Aydınlatıcı Toz Enzim Peeling'; 'Arındırıcı ve Aydınlatıcı Enzim Peeling Toz Temizleyici' aynı sayfanın SEO başlığı (metaData.pageTitle).",
+    "eski": "Arındırıcı ve Aydınlatıcı Enzim Peeling Toz Temizleyici"
+   }
+  ],
+  "aranan_yerler": "miaklinika.com (ürün verisi __NEXT_DATA__), incidecoder (mia-klinika-glow-enzyme-powder-peeling)",
+  "not": "Karışma yok: 'Arındırıcı ve Aydınlatıcı Enzim Peeling Toz Temizleyici' başlığı gerçekten mia klinika'nın kendi sayfasının (slug glow-enzyme-powder-peeling) sayfa başlığı, The Purest Solutions'tan gelmemiş; ancak ürün adının kendisi değişmemiş ve katalog adıyla aynı, bu yüzden guncel_ad ürün adına çekildi (istenirse eski değer de mia klinika'ya ait olduğu için kalabilir). INCI resmi sitede ve incidecoder'da (01/2026) kayıttakiyle aynı."
+ },
+ {
+  "kimlik": "Ksq0mwG3pXhrAgg522AX",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [],
+  "aranan_yerler": "cosmed.com.tr ürün sayfası",
+  "not": "Değişiklik yok, kayıt doğru. Cosmed resmi sitesindeki güncel liste (31 madde, Aqua, Sodium Cocoyl Glycinate ... Kaolin ... Vinegar Extract ... Crocus Chrysanthus Bulb Extract) kayıttakiyle aynı (sitede noktasız ı harfleriyle yazılı; kayıtta i'ye çevrilmiş). Fotoğraftaki şişe 'hair guard BALANCING CLAY SHAMPOO, Sebum regulating shampoo combining Kaolin, Biotin, Niacinamide, Provitamin B5 and Crocus Chrysanthus, Sulfate-free, 400 ml' — Kaolin içeren resmi listeyle uyumlu. Dermoeczanem'deki Kaolin/Vinegar'sız, Citral'li liste fotoğraftaki ürünün iddiasıyla (Kaolin) çelişiyor; eski formül/satıcı hatası, kullanılmadı."
+ }
+]

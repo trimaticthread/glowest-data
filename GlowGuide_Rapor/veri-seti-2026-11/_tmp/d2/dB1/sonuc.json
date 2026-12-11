@@ -1,0 +1,217 @@
+[
+ {
+  "kimlik": "0LYbCRBBieHk9DP6lpys",
+  "is": "eksik:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "eski": "BULUNAMADI",
+    "yeni": "Water, Butylene Glycol, Bifida Ferment Lysate, Lactobacillus/Pumpkin Fruit Ferment Filtrate, Paeonia Albiflora Root Extract, 1,2-Hexanediol, Glycerin, Sodium Hyaluronate, Caprylyl Glycol, Adenosine, Illicium Verum (Anise) Fruit Extract, Scutellaria Baicalensis Root Extract, Glyceryl Caprylate, Methyl Gluceth-20, Allantoin, Algin, Epigallocatechin Gallate, Caffeine, Panthenol, Panax Ginseng Root Extract, Aureobasidium Pullulans Ferment, Acetyl Hexapeptide-8, Physalis Alkekengi Fruit Extract, Lactobacillus/Soybean Ferment Extract, Glycyrrhiza Glabra (Licorice) Root Extract, Phellinus Linteus Extract, Trametes Versicolor Extract, Forsythia Suspensa Fruit Extract, Dioscorea Opposita (Wild Yam) Root Extract, Camellia Sinensis Leaf Extract, Corthellus Shiitake (Mushroom) Extract, Copper Tripeptide-1, Palmitoyl Dipeptide-10, Palmitoyl Tripeptide-1",
+    "kaynak_url": "https://www.dermoeczanem.com/manyo-bifida-ampoule-mist-120-ml",
+    "not": "Dermoeczanem 'Ürün Bileşimi' tam liste (Palmitoyl Tripeptide-1 ile bitiyor); Korendy'deki güncel (Water ile başlayan, Paeonia Albiflora, 1,2-Hexanediol içeren) formülle aynı başlangıç. 'Corthellus Shiitake' sayfadaki yazımla aynen bırakıldı (doğrusu Cortinellus)."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "",
+    "yeni": "https://www.dermoeczanem.com/manyo-bifida-ampoule-mist-120-ml",
+    "kaynak_url": "https://www.dermoeczanem.com/manyo-bifida-ampoule-mist-120-ml",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "Dermoeczanem ürün sayfası, web araması (kbeautyworld, lyko, sentisenti çıktı)",
+  "not": "TR satıcısındaki tam liste; eski formül (Paeonia Lactiflora ile başlayan) değil."
+ },
+ {
+  "kimlik": "YENI-clasy-care-08",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "clasycare.com Shopify ürün JSON'u (body_html + tek görsel jel2.png), Dermoeczanem arama",
+  "not": "Resmi Shopify açıklamasında yalnız öne çıkan aktifler var, tam liste yok; tek görselde etiket yok."
+ },
+ {
+  "kimlik": "YENI-mizon-03",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (İngilizce + Korece '전성분'), Dermoeczanem Mizon araması (ürün yok)",
+  "not": "Yeni kaynak çıkmadı; Ksisters/whatsinmyjar çelişkisi sürüyor."
+ },
+ {
+  "kimlik": "YENI-nivea-42",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Dermoeczanem ürün sayfası (Ürün Bileşimi boş), Trendyol NIVEA araması, web araması",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "YENI-nivea-29",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Rossmann ürün sayfası ve 5 ürün görseli (hepsi tanıtım/ön yüz, arka etiket yok), Trendyol araması, web araması",
+  "not": "Rossmann görsellerinde içerik listesi yok; diğer ülke sürümleri barkod farkı nedeniyle kullanılmadı."
+ },
+ {
+  "kimlik": "YENI-the-ceel-20",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (The Ceel INCI/Inhaltsstoffe), shop-apotheke.at The Ceel ilanları, Gratis arama (SPA, liste yüklenmedi)",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "YENI-theceel-23",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (The Ceel INCI/Inhaltsstoffe), shop-apotheke.at The Ceel ilanları, Gratis arama (SPA, liste yüklenmedi)",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "YENI-the-ceel-15",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (The Ceel INCI/Inhaltsstoffe), shop-apotheke.at The Ceel ilanları, Gratis arama (SPA, liste yüklenmedi)",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "YENI-the-ceel-22",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (The Ceel INCI/Inhaltsstoffe), shop-apotheke.at The Ceel ilanları, Gratis arama (SPA, liste yüklenmedi)",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "YENI-the-ceel-16",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (The Ceel INCI/Inhaltsstoffe), shop-apotheke.at The Ceel ilanları, Gratis arama (SPA, liste yüklenmedi), shop-apotheke 'THE CEEL Feuchtigkeits Cica Creme' (yalnız 4 madde)",
+  "not": "shop-apotheke.at Cica Creme ilanı yalnız 4 içerik veriyor (Arnica, Centella, Natriumhyaluronat, Panthenol), tam liste değil, kullanılmadı."
+ },
+ {
+  "kimlik": "YENI-the-ceel-18",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (The Ceel INCI/Inhaltsstoffe), shop-apotheke.at The Ceel ilanları, Gratis arama (SPA, liste yüklenmedi)",
+  "not": "shop-apotheke.at Retinol Serum ilanında (https://www.shop-apotheke.at/beauty/upm2MTY4R/the-ceel-retinol-serum.htm) yalnız 'Retinol, Ascorbinsäure, Natriumhyaluronat, Stearinsäure' var - tam liste değil, kullanılmadı."
+ },
+ {
+  "kimlik": "YENI-the-ceel-12",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (The Ceel INCI/Inhaltsstoffe), shop-apotheke.at The Ceel ilanları, Gratis arama (SPA, liste yüklenmedi)",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "YENI-the-ceel-10",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (The Ceel INCI/Inhaltsstoffe), shop-apotheke.at The Ceel ilanları, Gratis arama (SPA, liste yüklenmedi)",
+  "not": "shop-apotheke.at (https://www.shop-apotheke.at/beauty/upmHHD7K3/the-ceel-vitamin-c-serum.htm, AB satıcısı GoodMarkt) 'Aqua, Ascorbic Acid, Panthenol, Ferulic Acid, Glycerin, Glutathione, Phenoxyethanol ve Ethylhexylglycerin' yazıyor; açıklamada Niacinamid geçtiği halde listede yok, kıvam vericiler yok -> eksik/güvenilmez, kullanılmadı. Koordinatör isterse değerlendirebilir."
+ },
+ {
+  "kimlik": "a1oyqpmXtjcE5eeYfeh4",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması, Dermoeczanem arama",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "mY18NESoGMeVQeNDlQFh",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması, Dermoeczanem arama",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "lPFbRg1vo5AVicL3yBZd",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması, Dermoeczanem arama",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "wWmFvqbpzv28SCCCIphq",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması, Dermoeczanem arama",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "m8QD1KsKHYBAEsFEcdzE",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması, Dermoeczanem arama",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "BZPsLVd0vhGJAnqBJov9",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması, Dermoeczanem arama",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "ykBB6tZjywJRlJbQKdTr",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Dermoeczanem ürün sayfası, web araması (skincarisma, gopicky çıktı)",
+  "not": "Dermoeczanem listesi yine Koreceden makine çevirisi ('Vpicopolymer', 'Sulfate Primrose Extract', 'Seaweed Dill Extract'); doğru İngilizce INCI'li onaylı kaynak çıkmadı (skincarisma Cloudflare engelli ve onaylı kaynak değil). Korece resmi liste notta duruyor; çeviri koordinatör kararı."
+ },
+ {
+  "kimlik": "vc2u79AIRS1JVmVhWNHY",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "incidecoder 'clinique-extra-mild-facial-bar' (inkeedecoder'a yönleniyor), skincarisma (Cloudflare engeli), web araması",
+  "not": "incidecoder 'Clinique Extra Mild Facial Bar' kaydındaki 29 maddelik liste ('Water Purified, Caprylic/Capric Triglyceride, Glycerin...' kafein, üre vb.) bir sabun formülü değil, yanlış/karışık kayıt - kullanılmadı. Arama özetinde skincarisma 'Clinique Facial Soap Extra Mild' için 'Sodium Palmate/Cocoate or Palm Kernelate, Water Purified, Sodium Cocoyl Isethionate, Petrolatum, Coconut Acid, Methyl Gluceth-20, Dimethicone, Glycerin, Sodium Chloride, Trisodium HEDTA, BHT, Titanium Dioxide' veriyor; sayfa tarayıcıda Cloudflare'e takıldı, kendi gözümle doğrulayamadım ve skincarisma onaylı kaynak listesinde yok - yazılmadı."
+ },
+ {
+  "kimlik": "NGOFXcb6dxolFWc62FJl",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (beaut.ie, britishbeautyblogger, makeupalley, incidecoder)",
+  "not": "Yalnız sonraki 'Smooths, Restores, Corrects' sürümünün listesi var; 2010 'Wrinkle & UV Damage Corrector' listesi bulunamadı."
+ },
+ {
+  "kimlik": "OIMR5yJJu8JJEmg2N6xC",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması (lookfantastic AU, whatsinmyjar, skinsort Superdefense ürünleri)",
+  "not": "SPF 20 Daily Defense Moisturizer'ın AB/TR sürümü için liste çıkmadı."
+ },
+ {
+  "kimlik": "sNm48UIvCXieg9KpntwV",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Web araması, Dermoeczanem arama",
+  "not": "Yeni kaynak çıkmadı."
+ },
+ {
+  "kimlik": "phkDarPf0WQzkTrvBM0C",
+  "is": "eksik:icerik",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Watsons Tayland ürün sayfası (Not Found) ve araması (ürün yok), Watsons blogları, web araması",
+  "not": "Watsons TH ilanı kaldırılmış; incidecoder'da yalnız Cica Soothe Cream var (farklı ürün)."
+ }
+]

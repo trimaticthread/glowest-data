@@ -1,0 +1,751 @@
+[
+ {
+  "kimlik": "9qqlUqxjZ0H9H9IVQkac",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "KISMEN",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "3995.00",
+    "yeni": "3995.00",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280376062",
+    "not": "medik8.com.tr Shopify varyant verisinde (products/crystal-retinal.js) bu gücün kendi fiyatı; ?variant= adresi sayfada aynı fiyatı gösteriyor. compare_at yok, indirimsiz liste fiyatı. Kayıttaki fiyat doğru, yalnız adres güce özel yapıldı. SKU P08836, barkod 818625024505."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "medik8.com.tr",
+    "yeni": "medik8.com.tr",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280376062",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://medik8.com.tr/products/crystal-retinal",
+    "yeni": "https://medik8.com.tr/products/crystal-retinal?variant=45915280376062",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280376062",
+    "not": "güce özel varyant adresi"
+   },
+   {
+    "alan": "inci",
+    "eski": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cetearyl Alcohol, PPG-12/SMDI Copolymer, Sorbitan Olivate, Tocopheryl Acetate, Titanium Dioxide, Eclipta Prostrata Extract, Cyclodextrin, Squalane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Phenoxyethanol, Melia Azadirachta Leaf Extract, Hydroxypropyl Methylcellulose, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Rubus Chamaemorus (Cloudberry) Seed Oil, Alumina, Isostearic Acid, Lecithin, Polyglyceryl-3 Polyricinoleate, Polyhydroxystearic Acid, Stearic Acid, Pentylene Glycol, Retinal, Moringa Oleifera Seed Oil, Sodium Polyaspartate, Climbazole, Disodium EDTA, Lonicera Japonica (Honeysuckle) Flower Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Daucus Carota Sativa (Carrot) Seed Oil, Ethylhexylglycerin, 3-O-Ethyl Ascorbic Acid, Dipteryx Odorata (Tonka) Bean Extract, Hydroxyacetophenone, Polysorbate 60, Sorbitan Isostearate, Vanilla Planifolia (Vanilla) Fruit Extract, Decylene Glycol, 1,2-Hexanediol, BHT, Coumarin.",
+    "yeni": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cetearyl Alcohol, PPG-12/Smdi Copolymer, Sorbitan Olivate, Tocopheryl Acetate, Titanium Dioxide, Squalane, Eclipta Prostrata Extract, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Phenoxyethanol, Cyclodextrin, Hydroxypropyl Methylcellulose, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Melia Azadirachta Leaf Extract, Alumina, Isostearic Acid, Lecithin, Polyglyceryl-3 Polyricinoleate, Disodium EDTA, Hydroxyacetophenone, Polyhydroxystearic Acid, Stearic Acid, Ethylhexylglycerin, 3-O-Ethyl Ascorbic Acid, Daucus Carota Sativa (Carrot) Seed Oil, Sodium Polyaspartate, Climbazole, Retinal, Dipteryx Odorata (Tonka) Bean Extract, Lonicera Japonica Flower (Honeysuckle) Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Rubus Chamaemorus (Cloudberry) Seed Oil, Moringa Oleifera Seed Oil, Polysorbate 60, Sorbitan Isostearate, Pentylene Glycol, Vanilla Planifolia (Vanilla) Fruit Extract, Decylene Glycol, BHT, 1,2-Hexanediol, Coumarin",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-1",
+    "not": "Not: medik8.com (global) ve medik8.com.tr tüm güçler için tek ortak liste veriyor (sayfada ?variant= ile değişmiyor); talimat kural 5 gereği güce özel kaynak olarak incidecoder'daki bu güce ait en yeni sayfa alındı. incidecoder yükleme tarihi 09.11.2021. CR1 sayfası resmi ortak listeyle aynı bileşenleri içeriyor, yalnız sıra farklı. Fiyat kesin; INCI 2021 kullanıcı yüklemesi, güncel ambalajla teyit edilemedi."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.medik8.com/products/crystal-retinal",
+    "yeni": "https://incidecoder.com/products/medik8-crystal-retinal-1",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-1",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "medik8.com.tr (ürün sayfası + .js varyant verisi), medik8.com (global ürün sayfası, ?variant= ile tüm güçler), incidecoder.com (tüm Crystal Retinal güç sayfaları)",
+  "not": "CR1 sayfası resmi ortak listeyle aynı bileşenleri içeriyor, yalnız sıra farklı. Fiyat kesin; INCI 2021 kullanıcı yüklemesi, güncel ambalajla teyit edilemedi."
+ },
+ {
+  "kimlik": "3AnywdUQAfD8yC57kwQF",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "KISMEN",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "4350.00",
+    "yeni": "4350.00",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280408830",
+    "not": "medik8.com.tr Shopify varyant verisinde (products/crystal-retinal.js) bu gücün kendi fiyatı; ?variant= adresi sayfada aynı fiyatı gösteriyor. compare_at yok, indirimsiz liste fiyatı. Kayıttaki fiyat doğru, yalnız adres güce özel yapıldı. SKU P08845, barkod 818625024529."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "medik8.com.tr",
+    "yeni": "medik8.com.tr",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280408830",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://medik8.com.tr/products/crystal-retinal",
+    "yeni": "https://medik8.com.tr/products/crystal-retinal?variant=45915280408830",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280408830",
+    "not": "güce özel varyant adresi"
+   },
+   {
+    "alan": "inci",
+    "eski": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cetearyl Alcohol, PPG-12/SMDI Copolymer, Sorbitan Olivate, Tocopheryl Acetate, Titanium Dioxide, Eclipta Prostrata Extract, Cyclodextrin, Squalane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Phenoxyethanol, Melia Azadirachta Leaf Extract, Hydroxypropyl Methylcellulose, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Rubus Chamaemorus (Cloudberry) Seed Oil, Alumina, Isostearic Acid, Lecithin, Polyglyceryl-3 Polyricinoleate, Polyhydroxystearic Acid, Stearic Acid, Pentylene Glycol, Retinal, Moringa Oleifera Seed Oil, Sodium Polyaspartate, Climbazole, Disodium EDTA, Lonicera Japonica (Honeysuckle) Flower Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Daucus Carota Sativa (Carrot) Seed Oil, Ethylhexylglycerin, 3-O-Ethyl Ascorbic Acid, Dipteryx Odorata (Tonka) Bean Extract, Hydroxyacetophenone, Polysorbate 60, Sorbitan Isostearate, Vanilla Planifolia (Vanilla) Fruit Extract, Decylene Glycol, 1,2-Hexanediol, BHT, Coumarin.",
+    "yeni": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cyclodextrin, Cetearyl Alcohol, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Sorbitan Olivate, Tocopheryl Acetate, Squalane, Sodium Hyaluronate, Retinal, Ethyl Ascorbic Acid, Daucus Carota Sativa (Carrot) Seed Oil, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Ethylhexylglycerin, Pentylene Glycol, Vanilla Planifolia (Vanilla) Fruit Extract, Hydroxypropyl Methylcellulose, Rubus Chamaemorus (Cloudberry) Seed Oil, Sodium Polyaspartate, Tetrahexyldecyl Ascorbate, Dipteryx Odorata (Tonka) Bean Extract, BHT, Polyhydroxystearic Acid, Disodium EDTA, Titanium Dioxide, Phenoxyethanol, Alumina, Lonicera Caprifolium (Honeysuckle) Flower Extract, Isostearic Acid, Lecithin, Lonicera Japonica (Honeysuckle) Flower Extract, Polyglyceryl-3 Polyricinoleate, Stearic Acid, Coumarin, Ci 14700 (Red 4)",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-3-2",
+    "not": "Not: medik8.com (global) ve medik8.com.tr tüm güçler için tek ortak liste veriyor (sayfada ?variant= ile değişmiyor); talimat kural 5 gereği güce özel kaynak olarak incidecoder'daki bu güce ait en yeni sayfa alındı. incidecoder yükleme tarihi 12.03.2025. incidecoder'da CR3 için 3 sayfa çelişiyor: -3 (2022, Red 4'lü eski formül), -3-serum (2023, resmi ortak listeyle birebir aynı), -3-2 (2025, en yeni; PPG-12, Polysorbate 60, Moringa, Eclipta, Melia, Climbazole yok, Ci 14700 var). En yeni olan yazıldı; emin değilim, -3-serum listesi de olası."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.medik8.com/products/crystal-retinal",
+    "yeni": "https://incidecoder.com/products/medik8-crystal-retinal-3-2",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-3-2",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "medik8.com.tr (ürün sayfası + .js varyant verisi), medik8.com (global ürün sayfası, ?variant= ile tüm güçler), incidecoder.com (tüm Crystal Retinal güç sayfaları)",
+  "not": "incidecoder'da CR3 için 3 sayfa çelişiyor: -3 (2022, Red 4'lü eski formül), -3-serum (2023, resmi ortak listeyle birebir aynı), -3-2 (2025, en yeni; PPG-12, Polysorbate 60, Moringa, Eclipta, Melia, Climbazole yok, Ci 14700 var). En yeni olan yazıldı; emin değilim, -3-serum listesi de olası."
+ },
+ {
+  "kimlik": "r4c7rhRYW8FXaXaP9MTS",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "KISMEN",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "6125.00",
+    "yeni": "6125.00",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280441598",
+    "not": "medik8.com.tr Shopify varyant verisinde (products/crystal-retinal.js) bu gücün kendi fiyatı; ?variant= adresi sayfada aynı fiyatı gösteriyor. compare_at yok, indirimsiz liste fiyatı. Kayıttaki fiyat doğru, yalnız adres güce özel yapıldı. SKU P08848, barkod 818625024536."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "medik8.com.tr",
+    "yeni": "medik8.com.tr",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280441598",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://medik8.com.tr/products/crystal-retinal",
+    "yeni": "https://medik8.com.tr/products/crystal-retinal?variant=45915280441598",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280441598",
+    "not": "güce özel varyant adresi"
+   },
+   {
+    "alan": "inci",
+    "eski": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cetearyl Alcohol, PPG-12/SMDI Copolymer, Sorbitan Olivate, Tocopheryl Acetate, Titanium Dioxide, Eclipta Prostrata Extract, Cyclodextrin, Squalane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Phenoxyethanol, Melia Azadirachta Leaf Extract, Hydroxypropyl Methylcellulose, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Rubus Chamaemorus (Cloudberry) Seed Oil, Alumina, Isostearic Acid, Lecithin, Polyglyceryl-3 Polyricinoleate, Polyhydroxystearic Acid, Stearic Acid, Pentylene Glycol, Retinal, Moringa Oleifera Seed Oil, Sodium Polyaspartate, Climbazole, Disodium EDTA, Lonicera Japonica (Honeysuckle) Flower Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Daucus Carota Sativa (Carrot) Seed Oil, Ethylhexylglycerin, 3-O-Ethyl Ascorbic Acid, Dipteryx Odorata (Tonka) Bean Extract, Hydroxyacetophenone, Polysorbate 60, Sorbitan Isostearate, Vanilla Planifolia (Vanilla) Fruit Extract, Decylene Glycol, 1,2-Hexanediol, BHT, Coumarin.",
+    "yeni": "Water, Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cyclodextrin, Cetearyl Alcohol, Sorbitan Olivate, Tocopheryl Acetate, Squalane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Hydroxyacetophenone, 3-O-Ethyl Ascorbic Acid, Phenoxyethanol, Hydroxypropyl Methylcellulose, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Rubus Chamaemorus Seed Oil, Pentylene Glycol, Daucus Carota Sativa (Carrot) Seed Oil, Retinal, Alumina, Isostearic Acid, Lecithin, Sodium Polyaspartate, Polyglyceryl-3 Polyricinoleate, Lonicera Japonica (Honeysuckle) Flower Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Polyhydroxystearic Acid, Disodium EDTA, Ethylhexylglycerin, Stearic Acid, Polysorbate 60, Sorbitan Isostearate, BHT, Vanilla Planifolia Fruit Extract, Dipteryx Odorata Bean Extract, Coumarin, Red 4, Titanium Dioxide/Ci 77891",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-6-3",
+    "not": "Not: medik8.com (global) ve medik8.com.tr tüm güçler için tek ortak liste veriyor (sayfada ?variant= ile değişmiyor); talimat kural 5 gereği güce özel kaynak olarak incidecoder'daki bu güce ait en yeni sayfa alındı. incidecoder yükleme tarihi 26.02.2022. CR6 için en yeni sayfa -6-3 (2022; -6 2020, -6-2 2021 daha eski). Liste Red 4 içeriyor ve resmi güncel ortak listedeki Eclipta/Melia/Climbazole/Moringa yok: eski formül olabilir, emin değilim."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.medik8.com/products/crystal-retinal",
+    "yeni": "https://incidecoder.com/products/medik8-crystal-retinal-6-3",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-6-3",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "medik8.com.tr (ürün sayfası + .js varyant verisi), medik8.com (global ürün sayfası, ?variant= ile tüm güçler), incidecoder.com (tüm Crystal Retinal güç sayfaları)",
+  "not": "CR6 için en yeni sayfa -6-3 (2022; -6 2020, -6-2 2021 daha eski). Liste Red 4 içeriyor ve resmi güncel ortak listedeki Eclipta/Melia/Climbazole/Moringa yok: eski formül olabilir, emin değilim."
+ },
+ {
+  "kimlik": "6VHZFybdMtJMFY9dujMH",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "KISMEN",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "7895.00",
+    "yeni": "7895.00",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280474366",
+    "not": "medik8.com.tr Shopify varyant verisinde (products/crystal-retinal.js) bu gücün kendi fiyatı; ?variant= adresi sayfada aynı fiyatı gösteriyor. compare_at yok, indirimsiz liste fiyatı. Kayıttaki fiyat doğru, yalnız adres güce özel yapıldı. SKU P08839, barkod 818625024512."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "medik8.com.tr",
+    "yeni": "medik8.com.tr",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280474366",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://medik8.com.tr/products/crystal-retinal",
+    "yeni": "https://medik8.com.tr/products/crystal-retinal?variant=45915280474366",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280474366",
+    "not": "güce özel varyant adresi"
+   },
+   {
+    "alan": "inci",
+    "eski": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cetearyl Alcohol, PPG-12/SMDI Copolymer, Sorbitan Olivate, Tocopheryl Acetate, Titanium Dioxide, Eclipta Prostrata Extract, Cyclodextrin, Squalane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Phenoxyethanol, Melia Azadirachta Leaf Extract, Hydroxypropyl Methylcellulose, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Rubus Chamaemorus (Cloudberry) Seed Oil, Alumina, Isostearic Acid, Lecithin, Polyglyceryl-3 Polyricinoleate, Polyhydroxystearic Acid, Stearic Acid, Pentylene Glycol, Retinal, Moringa Oleifera Seed Oil, Sodium Polyaspartate, Climbazole, Disodium EDTA, Lonicera Japonica (Honeysuckle) Flower Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Daucus Carota Sativa (Carrot) Seed Oil, Ethylhexylglycerin, 3-O-Ethyl Ascorbic Acid, Dipteryx Odorata (Tonka) Bean Extract, Hydroxyacetophenone, Polysorbate 60, Sorbitan Isostearate, Vanilla Planifolia (Vanilla) Fruit Extract, Decylene Glycol, 1,2-Hexanediol, BHT, Coumarin.",
+    "yeni": "Water, Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cyclodextrin, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cetearyl Alcohol, Sorbitan Olivate, Tocopheryl Acetate, Squalane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Hydroxyacetophenone, Rubus Chamaemorus Seed Oil, 3-O-Ethyl Ascorbic Acid, Phenoxyethanol, Hydroxypropyl Methylcellulose, Pentylene Glycol, Daucus Carota Sativa (Carrot) Seed Oil, Retinal, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Alumina, Isostearic Acid, Lecithin, Polyglyceryl-3 Polyricinoleate, Lonicera Japonica (Honeysuckle) Flower Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Polyhydroxystearic Acid, Disodium EDTA, Stearic Acid, Ethylhexylglycerin, Polysorbate 60, Sorbitan Isostearate, BHT, Vanilla Planifolia Fruit Extract, Sodium Polyaspartate, Dipteryx Odorata Bean Extract, Coumarin, Red 4, Titanium Dioxide/Ci 77891",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-10-serum",
+    "not": "Not: medik8.com (global) ve medik8.com.tr tüm güçler için tek ortak liste veriyor (sayfada ?variant= ile değişmiyor); talimat kural 5 gereği güce özel kaynak olarak incidecoder'daki bu güce ait en yeni sayfa alındı. incidecoder yükleme tarihi 19.03.2022. CR10 için en yeni sayfa -10-serum (2022; -10 2021). Red 4 içeriyor, resmi güncel ortak listeden farklı: eski formül olabilir, emin değilim."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.medik8.com/products/crystal-retinal",
+    "yeni": "https://incidecoder.com/products/medik8-crystal-retinal-10-serum",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-10-serum",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "medik8.com.tr (ürün sayfası + .js varyant verisi), medik8.com (global ürün sayfası, ?variant= ile tüm güçler), incidecoder.com (tüm Crystal Retinal güç sayfaları)",
+  "not": "CR10 için en yeni sayfa -10-serum (2022; -10 2021). Red 4 içeriyor, resmi güncel ortak listeden farklı: eski formül olabilir, emin değilim."
+ },
+ {
+  "kimlik": "GOK3g3PVqZTQoZC8bejA",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "KISMEN",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "8785.00",
+    "yeni": "8785.00",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280507134",
+    "not": "medik8.com.tr Shopify varyant verisinde (products/crystal-retinal.js) bu gücün kendi fiyatı; ?variant= adresi sayfada aynı fiyatı gösteriyor. compare_at yok, indirimsiz liste fiyatı. Kayıttaki fiyat doğru, yalnız adres güce özel yapıldı. SKU P08843, barkod 818625022754."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "medik8.com.tr",
+    "yeni": "medik8.com.tr",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280507134",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://medik8.com.tr/products/crystal-retinal",
+    "yeni": "https://medik8.com.tr/products/crystal-retinal?variant=45915280507134",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=45915280507134",
+    "not": "güce özel varyant adresi"
+   },
+   {
+    "alan": "inci",
+    "eski": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cetearyl Alcohol, PPG-12/SMDI Copolymer, Sorbitan Olivate, Tocopheryl Acetate, Titanium Dioxide, Eclipta Prostrata Extract, Cyclodextrin, Squalane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Phenoxyethanol, Melia Azadirachta Leaf Extract, Hydroxypropyl Methylcellulose, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Rubus Chamaemorus (Cloudberry) Seed Oil, Alumina, Isostearic Acid, Lecithin, Polyglyceryl-3 Polyricinoleate, Polyhydroxystearic Acid, Stearic Acid, Pentylene Glycol, Retinal, Moringa Oleifera Seed Oil, Sodium Polyaspartate, Climbazole, Disodium EDTA, Lonicera Japonica (Honeysuckle) Flower Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Daucus Carota Sativa (Carrot) Seed Oil, Ethylhexylglycerin, 3-O-Ethyl Ascorbic Acid, Dipteryx Odorata (Tonka) Bean Extract, Hydroxyacetophenone, Polysorbate 60, Sorbitan Isostearate, Vanilla Planifolia (Vanilla) Fruit Extract, Decylene Glycol, 1,2-Hexanediol, BHT, Coumarin.",
+    "yeni": "Aqua (Water), Caprylic/Capric Triglyceride, Glycerin, Isododecane, Cetearyl Olivate, Sodium Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Cetearyl Alcohol, PPG-12/SMDI Copolymer, Sorbitan Olivate, Tocopheryl Acetate, Phenoxyethanol, Titanium Dioxide, Squalane, Hydroxyethyl Acrylate/Sodium Acryloyldimethyl Taurate Copolymer, Disodium EDTA, Hydroxyacetophenone, Cyclodextrin, Ethylhexylglycerin, 3-O-Ethyl Ascorbic Acid, Dipteryx Odorata (Tonka) Bean Extract, Hydroxypropyl Methylcellulose, Sodium Hyaluronate, Tetrahexyldecyl Ascorbate, Coumarin, BHT, Alumina, Isostearic Acid, Lecithin, Polyglyceryl-3 Polyricinoleate, Polyhydroxystearic Acid, Stearic Acid, Citric Acid, Rubus Chamaemorus (Cloudberry) Seed Oil, Polysorbate 60, Sorbitan Isostearate, Pentylene Glycol, Retinal, Vanilla Planifolia Fruit (Vanilla) Extract, Daucus Carota Sativa (Carrot) Seed Oil, Lonicera Japonica (Honeysuckle) Flower Extract, Lonicera Caprifolium (Honeysuckle) Flower Extract, Sodium Polyaspartate, Ci 14700 (Red 4)",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-20-3",
+    "not": "Not: medik8.com (global) ve medik8.com.tr tüm güçler için tek ortak liste veriyor (sayfada ?variant= ile değişmiyor); talimat kural 5 gereği güce özel kaynak olarak incidecoder'daki bu güce ait en yeni sayfa alındı. incidecoder yükleme tarihi 05.10.2026. Kayıttaki 8785 TL doğru: .js varyant verisi ve ?variant= sayfası 8.785,00 TL; 6125 TL sayfanın varsayılan/başka güç (CR6) fiyatı. INCI: CR20 için en yeni sayfa -20-3 (05.10.2026, Ci 14700 içeriyor; -20-2 2024 ve -20 2022 farklı/eksik). medik8.com SSS rengin 'doğal ekstrelerden' geldiğini söylüyor; Ci 14700 ile çelişki var, emin değilim."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.medik8.com/products/crystal-retinal",
+    "yeni": "https://incidecoder.com/products/medik8-crystal-retinal-20-3",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-20-3",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "medik8.com.tr (ürün sayfası + .js varyant verisi), medik8.com (global ürün sayfası, ?variant= ile tüm güçler), incidecoder.com (tüm Crystal Retinal güç sayfaları)",
+  "not": "Kayıttaki 8785 TL doğru: .js varyant verisi ve ?variant= sayfası 8.785,00 TL; 6125 TL sayfanın varsayılan/başka güç (CR6) fiyatı. INCI: CR20 için en yeni sayfa -20-3 (05.10.2026, Ci 14700 içeriyor; -20-2 2024 ve -20 2022 farklı/eksik). medik8.com SSS rengin 'doğal ekstrelerden' geldiğini söylüyor; Ci 14700 ile çelişki var, emin değilim."
+ },
+ {
+  "kimlik": "bLYvoGyiNNnfwBbcxEiZ",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "9675.00",
+    "yeni": "9675.00",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=46116533141758",
+    "not": "medik8.com.tr Shopify varyant verisinde (products/crystal-retinal.js) bu gücün kendi fiyatı; ?variant= adresi sayfada aynı fiyatı gösteriyor. compare_at yok, indirimsiz liste fiyatı. Kayıttaki fiyat doğru, yalnız adres güce özel yapıldı. SKU P11582, barkod 818625026882."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "medik8.com.tr",
+    "yeni": "medik8.com.tr",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=46116533141758",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://medik8.com.tr/products/crystal-retinal",
+    "yeni": "https://medik8.com.tr/products/crystal-retinal?variant=46116533141758",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal?variant=46116533141758",
+    "not": "güce özel varyant adresi"
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.medik8.com/products/crystal-retinal",
+    "yeni": "https://incidecoder.com/products/medik8-crystal-retinal-24",
+    "kaynak_url": "https://incidecoder.com/products/medik8-crystal-retinal-24",
+    "not": "incidecoder güce özel sayfa (19.02.2025) kayıttaki listeyle birebir aynı; liste doğrulandı, inci değişmedi. CR24 güce özel listesi resmi ortak listeyle birebir aynı."
+   }
+  ],
+  "aranan_yerler": "medik8.com.tr (ürün sayfası + .js varyant verisi), medik8.com (global ürün sayfası, ?variant= ile tüm güçler), incidecoder.com (tüm Crystal Retinal güç sayfaları)",
+  "not": "CR24 güce özel listesi resmi ortak listeyle birebir aynı."
+ },
+ {
+  "kimlik": "VXM1q7OWd9Y8QPlGU1fG",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "3725.00",
+    "yeni": "3725.00",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298038014",
+    "not": "medik8.com.tr varyant verisinde 'Crystal Retinal Ceramide Eye 3' kendi fiyatı (barkod 818625026097); compare_at yok. Kayıttaki fiyat doğru, adres güce özel yapıldı."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "medik8.com.tr",
+    "yeni": "medik8.com.tr",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298038014",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye",
+    "yeni": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298038014",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298038014",
+    "not": "güce özel varyant adresi"
+   }
+  ],
+  "aranan_yerler": "medik8.com.tr (.js varyant verisi), medik8.com ceramide eye sayfası, incidecoder ceramide-eye-3/6/10",
+  "not": "INCI zaten güce özel: medik8.com sayfası 3/6/10 için ayrı listeler veriyor ve kayıttaki liste bu güce ait listeyle birebir aynı; değişiklik gerekmedi. Fiyat güce özel varyanttan doğrulandı."
+ },
+ {
+  "kimlik": "MYaPxuvgbPfb6YEy2tb6",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "4880.00",
+    "yeni": "4880.00",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298070782",
+    "not": "medik8.com.tr varyant verisinde 'Crystal Retinal Ceramide Eye 6' kendi fiyatı (barkod 818625026103); compare_at yok. Kayıttaki fiyat doğru, adres güce özel yapıldı."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "medik8.com.tr",
+    "yeni": "medik8.com.tr",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298070782",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye",
+    "yeni": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298070782",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298070782",
+    "not": "güce özel varyant adresi"
+   }
+  ],
+  "aranan_yerler": "medik8.com.tr (.js varyant verisi), medik8.com ceramide eye sayfası, incidecoder ceramide-eye-3/6/10",
+  "not": "INCI zaten güce özel: medik8.com sayfası 3/6/10 için ayrı listeler veriyor ve kayıttaki liste bu güce ait listeyle birebir aynı; değişiklik gerekmedi. Fiyat güce özel varyanttan doğrulandı."
+ },
+ {
+  "kimlik": "4BuWUJZb34FXxwshTwaR",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "6200.00",
+    "yeni": "6200.00",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298103550",
+    "not": "medik8.com.tr varyant verisinde 'Crystal Retinal Ceramide Eye 10' kendi fiyatı (barkod 818625026110); compare_at yok. Kayıttaki fiyat doğru, adres güce özel yapıldı."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "medik8.com.tr",
+    "yeni": "medik8.com.tr",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298103550",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye",
+    "yeni": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298103550",
+    "kaynak_url": "https://medik8.com.tr/products/crystal-retinal-ceramide-eye?variant=45915298103550",
+    "not": "güce özel varyant adresi"
+   }
+  ],
+  "aranan_yerler": "medik8.com.tr (.js varyant verisi), medik8.com ceramide eye sayfası, incidecoder ceramide-eye-3/6/10",
+  "not": "INCI zaten güce özel: medik8.com sayfası 3/6/10 için ayrı listeler veriyor ve kayıttaki liste bu güce ait listeyle birebir aynı; değişiklik gerekmedi. Fiyat güce özel varyanttan doğrulandı."
+ },
+ {
+  "kimlik": "B2tlAsaIFdPo3fYbKIws",
+  "is": "duzelt:ad",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "eski": "All About Clean™ Likit Yüz Temizleme Jeli",
+    "yeni": "All About Clean™ Likit Yüz Temizleme Jeli - Çok Kuru/Kuru",
+    "kaynak_url": "https://www.clinique.com.tr/product/23296/8279/cilt-bakimi/yuz-cilt-temizleyici/all-about-cleantm-likit-yuz-temizleme-jeli",
+    "not": "Fotoğraf: 'all about clean liquid facial soap extra-mild, very dry to dry, 200 ml'. clinique.com.tr tek ürün sayfasında varyant etiketi '200 ml - Çok Kuru/Kuru' (SKU 6G0R01, UPC 020714240158). Diğer varyantlar: Kuru/Karma (Mild), Karma/Yağlı (Oily)."
+   }
+  ],
+  "aranan_yerler": "clinique.com.tr ürün sayfası (page_data SKU verisi: boy, cilt tipi etiketi, fiyat, stok, UPC, ILN içerik listesi)",
+  "not": "Ad varyant etiketiyle ayrıştırıldı. DİKKAT: bu varyant (200 ml Çok Kuru/Kuru) clinique.com.tr'de 'Temporarily out of stock'; talimat kural 3'e göre stoksuz ilan fiyat sayılmaz — kayıttaki 1740 TL fiyatı ayrıca ele alınmalı (bu iş kapsamında değiştirilmedi). Kayıttaki INCI (zeytinyağı/salatalık/arpa içeren liste) sabun yapısına uymuyor gibi; bu iş kapsamında doğrulanmadı."
+ },
+ {
+  "kimlik": "JVhjULqCMCQTShSeY6Dv",
+  "is": "duzelt:ad",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "eski": "All About Clean™ Likit Yüz Temizleme Jeli",
+    "yeni": "All About Clean™ Likit Yüz Temizleme Jeli - Kuru/Karma",
+    "kaynak_url": "https://www.clinique.com.tr/product/23296/8279/cilt-bakimi/yuz-cilt-temizleyici/all-about-cleantm-likit-yuz-temizleme-jeli",
+    "not": "Fotoğraf: 'liquid facial soap mild, dry combination'. clinique.com.tr varyant etiketi '200 ml - Kuru/Karma' (SKU 6F3701, UPC 020714227661, Active, 1740 TL)."
+   }
+  ],
+  "aranan_yerler": "clinique.com.tr ürün sayfası (page_data SKU verisi: boy, cilt tipi etiketi, fiyat, stok, UPC, ILN içerik listesi)",
+  "not": "Ad varyant etiketiyle ayrıştırıldı; fiyat 1740 TL bu varyantın stoktaki liste fiyatı."
+ },
+ {
+  "kimlik": "mw9RkwOjS8XXsKuHV3dJ",
+  "is": "duzelt:ad+icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "eski": "All About Clean™ Likit Yüz Temizleme Jeli",
+    "yeni": "All About Clean™ Likit Yüz Temizleme Jeli - Karma/Yağlı",
+    "kaynak_url": "https://www.clinique.com.tr/product/23296/8279/cilt-bakimi/yuz-cilt-temizleyici/all-about-cleantm-likit-yuz-temizleme-jeli",
+    "not": "Fotoğraf: 'liquid facial soap oily skin formula, combination oily to oily'. clinique.com.tr varyant etiketi '200 ml - Karma/Yağlı' (SKU 6F3901, UPC 020714227685, Active, 1740 TL)."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.clinique.co.uk/products/all-about-clean-liquid-facial-soap-oily-skin-formula",
+    "yeni": "https://www.clinique.com.tr/product/23296/8279/cilt-bakimi/yuz-cilt-temizleyici/all-about-cleantm-likit-yuz-temizleme-jeli",
+    "kaynak_url": "https://www.clinique.com.tr/product/23296/8279/cilt-bakimi/yuz-cilt-temizleyici/all-about-cleantm-likit-yuz-temizleme-jeli",
+    "not": "clinique.com.tr aynı ürünün Karma/Yağlı varyantı (30 ml, SKU V4NJ01) için resmi ILN50308 listesi veriyor; kayıttaki liste bununla birebir aynı (SLS ve mentol YOK; Sodium Laureth Sulfate var). INCIDecoder'daki SLS+mentollü liste eski/başka bölge formülü; kayıttaki INCI doğru, değiştirilmedi."
+   }
+  ],
+  "aranan_yerler": "clinique.com.tr ürün sayfası (page_data SKU verisi: boy, cilt tipi etiketi, fiyat, stok, UPC, ILN içerik listesi)",
+  "not": "Ad ayrıştırıldı; INCI resmi TR listesiyle doğrulandı (değişmedi), kaynak adresi TR resmi sayfa yapıldı."
+ },
+ {
+  "kimlik": "PGKJRJUyL3azi1BBpkjf",
+  "is": "duzelt:ad",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "eski": "Superdefense Gece Kremi",
+    "yeni": "Superdefense Gece Kremi - Çok Kuru/Kuru Cilt",
+    "kaynak_url": "https://www.clinique.com.tr/product/13563/39811/yeni-yil-butigi/yeni-yil-cilt-bakimi/superdefense-gece-kremi",
+    "not": "Fotoğraf: 'superdefense night recovery moisturizer, very dry to dry combination'. clinique.com.tr sayfasında iki 50 ml SKU: ZHAM01 (UPC 020714763275, cilt tipi verisi very_dry + dry) ve ZJ4X01 (UPC 020714770020, combination + oily). Sayfada görünen etiket yok; cilt tipi SKU verisinden. clinique.co.uk 'For Dry Skin' sayfası aynı UPC 020714763275'i taşıyor ve ILN41467 listesi kayıttaki INCI ile birebir aynı."
+   },
+   {
+    "alan": "barkod",
+    "eski": "(listede yok; notta 'ilk varyant')",
+    "yeni": "020714763275",
+    "kaynak_url": "https://www.clinique.com.tr/product/13563/39811/yeni-yil-butigi/yeni-yil-cilt-bakimi/superdefense-gece-kremi",
+    "not": "ZHAM01 = kuru cilt varyantı; ilk varyant olduğu için kayıttaki barkod büyük olasılıkla zaten bu."
+   }
+  ],
+  "aranan_yerler": "clinique.com.tr (page_data SKU verisi), clinique.co.uk For Dry Skin sayfası (UPC + ILN)",
+  "not": "Fiyat 4790 TL bu varyantın kendi fiyatı (iki varyant da 4790 TL, Active)."
+ },
+ {
+  "kimlik": "L5q0kf0fCoXdI1CkJ1Xo",
+  "is": "duzelt:ad+icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "eski": "Superdefense Gece Kremi",
+    "yeni": "Superdefense Gece Kremi - Karma/Yağlı Cilt",
+    "kaynak_url": "https://www.clinique.com.tr/product/13563/39811/yeni-yil-butigi/yeni-yil-cilt-bakimi/superdefense-gece-kremi",
+    "not": "Fotoğraf: 'superdefense night recovery moisturizer, combination oily to oily'. clinique.com.tr SKU ZJ4X01 (UPC 020714770020, cilt tipi verisi combination + oily, 50 ml, 4790 TL, Active)."
+   },
+   {
+    "alan": "barkod",
+    "eski": "(listede yok; notta 'ilk varyant')",
+    "yeni": "020714770020",
+    "kaynak_url": "https://www.clinique.com.tr/product/13563/39811/yeni-yil-butigi/yeni-yil-cilt-bakimi/superdefense-gece-kremi",
+    "not": "Kayıttaki barkod 'ilk varyant' (ZHAM01 kuru cilt, 020714763275) idi; bu ürünün barkodu ZJ4X01'inki."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.clinique.co.uk/products/superdefense-night-recovery-moisturizer-for-oily-skin",
+    "yeni": "https://www.clinique.co.uk/products/superdefense-night-recovery-moisturizer-for-oily-skin",
+    "kaynak_url": "https://www.clinique.co.uk/products/superdefense-night-recovery-moisturizer-for-oily-skin",
+    "not": "İçerik doğrulandı: clinique.co.uk 'For Oily Skin' sayfası TR ZJ4X01 ile aynı UPC 020714770020'yi taşıyor; ILN41468 listesi kayıttaki INCI ile birebir aynı. INCI değişmedi."
+   }
+  ],
+  "aranan_yerler": "clinique.com.tr (page_data SKU verisi), clinique.co.uk For Oily Skin sayfası (UPC + ILN)",
+  "not": "Fiyat 4790 TL iki varyantta aynı, bu varyant için de geçerli."
+ },
+ {
+  "kimlik": "CHFUKKqO38MDzb2Es9uu",
+  "is": "duzelt:karar",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "karar",
+    "eski": "",
+    "yeni": "Kanıta göre AYRI ürünler (aynı formül, farklı ürün/ambalaj/hacim)",
+    "kaynak_url": "https://incidecoder.com/products/clinique-spf-30-mineral-sunscreen-lotion-for-body",
+    "not": "Karşılaştırılan kayıt: 0C4EXuAsLOiyF289o12u 'Clinique Broad Spectrum Spf 30 Mineral Sunscreen Fluid For Face'. 1) Fotoğraflar: bu kayıt 'mineral sunscreen lotion for body, sensitive skin formula, SPF/FPS 30, invisible shield technology' (geniş beyaz şişe, flip kapak); diğer kayıt 'mineral sunscreen fluid for face, sensitive skin formula, SPF 30' (dar şişe). 2) Hacim: gövde losyonu 125 ml (Sevil başlığı '...Vücut Kremi 125ML', SKU VV-ZIPR01A000XX, sayfa açık, 'Stokta yok', fiyat yok: https://www.sevil.com.tr/clinique-spf-30-mineral-suncreen-lotion-vucut-kremi-125ml.html); yüz fluidi 30 ml (Sevil 'Clinique Spf 30 Güneş Korumalı 30ML Güneş Kremi Yüz'). 3) SPF ikisinde 30, aktifler ikisinde Titanium Dioxide %3,2 + Zinc Oxide %2,0. 4) INCI: incidecoder 'clinique-spf-30-mineral-sunscreen-lotion-for-body' (2019) ve 'clinique-broad-spectrum-spf-30-mineral-sunscreen-fluid-for-face' (2020) listeleri bileşen ve sıra olarak birebir aynı (yalnız yazım: 'Water\\Aqua\\Eau' / 'Water/Aqua/Eau', 'Pvp' / 'PVP'). Sonuç: formül ortak ama biri vücut losyonu 125 ml, diğeri yüz fluidi 30 ml — ayrı ürün görünüyor. Karar kullanıcının."
+   }
+  ],
+  "aranan_yerler": "iki ürün fotoğrafı, incidecoder (iki sayfa), sevil.com.tr ürün sayfası, kayit/urun/0C4EXuAsLOiyF289o12u.json (salt okuma)",
+  "not": "Değişiklik önerilmedi; yalnız kanıt. Not: gövde losyonu Sevil'de stoksuz/fiyatsız."
+ },
+ {
+  "kimlik": "cGSdU81YI7ttyq6W4uQS",
+  "is": "duzelt:icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci_url",
+    "eski": "https://www.clinique.co.uk/products/even-better-clinical-dark-spot-clearing-serum",
+    "yeni": "https://www.clinique.com.tr/product/1667/131503/cilt-bakimi/even-bettertm-koyu-leke-gorunumu-serumu",
+    "kaynak_url": "https://www.clinique.com.tr/product/1667/131503/cilt-bakimi/even-bettertm-koyu-leke-gorunumu-serumu",
+    "not": "Fotoğraftaki ürün zaten 'even better clinical dark spot clearing serum (UP302 + VIT C + NIACINAMIDE)' — yani Even Better Clinical ile AYNI ürün, ayrı ürün değil. clinique.com.tr 'Even Better™ Koyu Leke Görünümü Serumu' 30 ml (SKU V8C501, UPC 192333166925, 4950 TL) ve 50 ml (V8C601) için resmi ILN52877 listesi kayıttaki INCI ile birebir aynı (UP302 = Dimethoxytolyl Propylresorcinol listede). INCI değişmedi; kaynak TR resmi sayfa yapıldı."
+   }
+  ],
+  "aranan_yerler": "ürün fotoğrafı, clinique.com.tr (page_data SKU + ILN)",
+  "not": "Sorun tanımındaki 'ayrı ürün' varsayımı fotoğrafla çelişiyor; kayıt doğru."
+ },
+ {
+  "kimlik": "U3pvaTBzJzrXovjqpXHu",
+  "is": "duzelt:icerik+fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "eski": "AQUA / WATER, DIMETHICONE, HYDROGENATED POLYISOBUTENE, GLYCERIN, CETYL ALCOHOL, GLYCERYL STEARATE, POLYMETHYL METHACRYLATE, PEG-40 STEARATE, CERA ALBA / BEESWAX, POTASSIUM CETYL PHOSPHATE, STEARIC ACID, STEARYL ALCOHOL, SORBITAN TRISTEARATE, TRIETHANOLAMINE, CAFFEINE, METHYLPARABEN, SILICA, SODIUM BENZOATE, SODIUM DEXTRAN SULFATE, MYRISTYL ALCOHOL, ESCIN, PALMITIC ACID, RHAMNOSE, PHENOXYETHANOL, ADENOSINE, MAGNESIUM ASCORBYL PHOSPHATE, TOCOPHERYL ACETATE, POLOXAMER 338, ASCORBYL GLUCOSIDE, HYDROLYZED RICE PROTEIN, PENTYLENE GLYCOL",
+    "yeni": "Aqua/Water/Eau, Dimethicone, Hydrogenated Polyisobutene, Glycerin, Rhamnose, Cetyl Alcohol, Glyceryl Stearate, Zea Mays Starch / Corn Starch, PEG-40 Stearate, Cera Alba, Beeswax, Pentylene Glycol, Adenosine, Caffeine, Hydrolyzed Hyaluronic Acid, Hydroxyacetophenone, Lauroyl Lysine, Sodium Hyaluronate, Triethanolamine, Vitreoscilla Ferment, Ascorbyl Glucoside, Panthenol, Tocopherol, Dipotassium Glycyrrhizate, Ammonium Polyacryloyldimethyl Taurate, Caprylyl Glycol, Citric Acid, Myristic Acid, Palmitic Acid, Poloxamer 338, Sorbitan Tristearate, Stearic Acid",
+    "kaynak_url": "https://incidecoder.com/products/vichy-liftactiv-hyaluronic-acid-antiwrinkle-firming-eye-cream",
+    "not": "Kayıttaki liste eski Liftactiv Supreme göz formülüne ait (methylparaben, escin, sodium dextran sulfate) — yanlış ürün. vichy.com.tr H.A. göz kremi sayfasının gizli 'İçerik' sekmesinde liste VAR (önceki 'liste yok' notu yanlış) ama tire ile bölünmüş/bitişik yazımlı ('CETYL - ALCOHOL', 'HYDROXYACETOPHENONELAUROYL', 'TAURATECAPRYLYLGLYCOLCITRIC'...). Aynı bileşenler aynı sırayla incidecoder'da düzgün yazılmış (yükleme 09.03.2025), o alındı. Tek fark: TR sayfası 'Cera Alba / Beeswax' tek madde yazıyor, incidecoder 'Cera Alba, Beeswax' diye ayırmış."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.dermoeczanem.com/vichy-liftactiv-supreme-kirisiklik-karsiti-goz-cevresi-kremi-15ml",
+    "yeni": "https://incidecoder.com/products/vichy-liftactiv-hyaluronic-acid-antiwrinkle-firming-eye-cream",
+    "kaynak_url": "https://incidecoder.com/products/vichy-liftactiv-hyaluronic-acid-antiwrinkle-firming-eye-cream",
+    "not": "Liste resmi TR sayfası ile karşılaştırılarak doğrulandı: https://www.vichy.com.tr/yuz-bakimi/h-a-anti-wrinkle-dolgunlastirici-ve-sikilastirici-goz-cevresi-kremi-yaslanma-kars%c4%b1t%c4%b1-s%c4%b1k%c4%b1l%c4%b1k-s%c4%b1k%c4%b1lasma-anti-age-cizgiler/p48524.aspx"
+   },
+   {
+    "alan": "fiyat_tl",
+    "eski": "2849.90",
+    "yeni": "1808",
+    "kaynak_url": "https://www.trendyol.com/vichy/liftactiv-supreme-hyaluronik-asit-iceren-kirisiklik-karsiti-goz-cevresi-bakim-kremi-15-ml-p-84850",
+    "not": "vichy.com.tr sayfasında fiyat/e-satış yok. Trendyol ilanı (satıcı EliteSepet, sepete eklenebilir) indirimsiz 1.808 TL, indirimli 1.622,62 TL. İlan barkodu 3337871323332 = vichy.com.tr H.A. göz kremi sayfasının ürün kodu; ilan görseli gümüş tüp/beyaz kapak LIFTACTIV, 15 ml. Dermoeczanem ilanı da aynı barkodla ama eski 'Liftactiv Supreme' adı ve eski INCI ile; bu yüzden bırakıldı."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "Dermoeczanem",
+    "yeni": "Trendyol (EliteSepet)",
+    "kaynak_url": "https://www.trendyol.com/vichy/liftactiv-supreme-hyaluronik-asit-iceren-kirisiklik-karsiti-goz-cevresi-bakim-kremi-15-ml-p-84850",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://www.dermoeczanem.com/vichy-liftactiv-supreme-kirisiklik-karsiti-goz-cevresi-kremi-15ml",
+    "yeni": "https://www.trendyol.com/vichy/liftactiv-supreme-hyaluronik-asit-iceren-kirisiklik-karsiti-goz-cevresi-bakim-kremi-15-ml-p-84850",
+    "kaynak_url": "https://www.trendyol.com/vichy/liftactiv-supreme-hyaluronik-asit-iceren-kirisiklik-karsiti-goz-cevresi-bakim-kremi-15-ml-p-84850",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "ürün fotoğrafı, vichy.com.tr H.A. göz sayfası (HTML içerik sekmesi + barkod), incidecoder, Dermoeczanem, Trendyol arama (2 sorgu) ve ürün sayfası",
+  "not": "Fotoğraf 'LIFTACTIV H.A. ANTI-WRINKLE FIRMING EYE CARE' tüpü; vichy.com.tr ürün kodu 3337871323332 eski Supreme göz kremiyle aynı barkod (Vichy aynı barkodu yeni formülde sürdürmüş görünüyor). Trendyol ilan adı hâlâ 'Liftactiv Supreme Hyalüronik Asit İçeren...'; görsel düşük çözünürlükte H.A. tüpüne benziyor ama yazısı okunamadı — küçük belirsizlik."
+ },
+ {
+  "kimlik": "pvi8UfF7nCURNpGCKs0I",
+  "is": "duzelt:hepsi",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "eski": "Relief Sun : Rice + Niacinamide (SPF50+ PA++++)",
+    "yeni": "Relief Sun: Rice + Probiotics SPF50+ PA++++ (%30 Pirinç Özlü Su Bazlı Güneş Kremi) 50ml",
+    "kaynak_url": "https://www.korendy.com.tr/products/beauty-of-joseon-relief-sun-rice-probiotics-spf50-pa",
+    "not": "Fotoğraftaki tüp 'Relief Sun : Rice + Probiotics SPF50+ PA++++'. TR resmi distribütörü Korendy bugün bu adla satıyor (barkod 8809782555508). Markanın products.json'unda aynı ürün tanıtıcısı (relief-sun-rice-probiotics, oluşturma 2021-10-18) artık 'Relief Sun : Rice + Niacinamide (SPF50+ PA++++)' başlığı taşıyor — yani AYNI ürünün global yeni adı; TR rafındaki ad fotoğrafla birebir olduğu için o yazıldı."
+   },
+   {
+    "alan": "durum",
+    "eski": "ADI_DEGISTI",
+    "yeni": "SATISTA",
+    "kaynak_url": "https://www.korendy.com.tr/products/beauty-of-joseon-relief-sun-rice-probiotics-spf50-pa",
+    "not": "TR rafında fotoğraftaki adla satışta; ad değişikliği yalnız markanın global sitesinde (Rice + Niacinamide). Koordinatör ADI_DEGISTI tutmak isterse yeni global ad: 'Relief Sun : Rice + Niacinamide (SPF50+ PA++++)'."
+   },
+   {
+    "alan": "iddialar",
+    "eski": "- SPF50+ PA++++ UV koruması\n- Cildi nemli tutar, sağlıklı ışıltı verir\n- Hafif, su bazlı doku",
+    "yeni": "- SPF50+ PA++++ UVA/UVB koruması (yalnız kimyasal filtre, formülün %8,6'sı)\n- %30 pirinç özü ve tahıl probiyotik kompleksi ile cildi nemli tutar ve ışıltı verir\n- Nemli, kremsi ve hafif doku; beyazlık bırakmaz\n- EWG yeşil sınıf içerikler",
+    "kaynak_url": "https://www.korendy.com.tr/products/beauty-of-joseon-relief-sun-rice-probiotics-spf50-pa",
+    "not": "Korendy ürün açıklamasından."
+   },
+   {
+    "alan": "kullanim",
+    "eski": "- Uygun miktar yüz ve boyna sürülür\n- 2-3 saatte bir yenilenir",
+    "yeni": "- Uygun miktarda ürünü yüz ve boyun bölgesine uygulayın\n- Her 2-3 saatte bir yenileyin",
+    "kaynak_url": "https://www.korendy.com.tr/products/beauty-of-joseon-relief-sun-rice-probiotics-spf50-pa",
+    "not": "Korendy 'KULLANIM' bölümü."
+   },
+   {
+    "alan": "ana_icerikler",
+    "eski": "%30 pirinç özü, probiyotik fermentler, niasinamid",
+    "yeni": "%30 pirinç özü, tahıl probiyotik kompleksi (fermente pirinç/soya/bal kabağı özleri), niasinamid; filtreler: DHHB %3, Ethylhexyl Triazone %2,4, MBBT %2, Diethylhexyl Butamido Triazone %1,2",
+    "kaynak_url": "https://www.korendy.com.tr/products/beauty-of-joseon-relief-sun-rice-probiotics-spf50-pa",
+    "not": "Korendy İÇERİK bölümünden filtre oranları eklendi."
+   }
+  ],
+  "aranan_yerler": "ürün fotoğrafı, korendy.com.tr (.js ürün verisi: ad, fiyat, barkod, açıklama, INCI), beautyofjoseon.com (products.json; ürün sayfası 404), incidecoder (6 Relief Sun sayfası)",
+  "not": "Doğrulanan ve DEĞİŞMEYEN alanlar: hacim 50 ml; INCI Korendy listesiyle aynı (kayıttaki tek fark '1,2-Hexanediol,Sodium' boşluk düzeltmesi), inci_url aynı; fiyat 990 TL Korendy (compare_at yok, stokta) aynı; resmi_url markanın aynı ürün tanıtıcısı (sayfa bu oturumda 404 verdi, ürün products.json'da mevcut)."
+ },
+ {
+  "kimlik": "rbG8ne4xulYrPOtCqbJ8",
+  "is": "duzelt:hepsi",
+  "durum": "KISMEN",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "eski": "Yaş Uzmanı 50+ Kırışıklık Karşıtı Yenileyici Krem",
+    "yeni": "Yaş Uzmanı 55+ Kırışıklık Karşıtı Yenileyici Gündüz Kremi 50 ml",
+    "kaynak_url": "https://www.trendyol.com/l-oreal-paris/l-oreal-paris-yas-uzmani-55-kirisiklik-karsiti-yenileyici-gunduz-kremi-50-ml-p-978786470",
+    "not": "Fotoğraftaki kavanoz 'YAŞ UZMANI 55+ GÜNDÜZ PEPTİTLER'. Bugün bu ambalajla satışta: Trendyol (satıcı Milyoo, 525 TL, görsel fotoğraftaki kavanozun aynısı) bu adla; Gratis 'Yaş Uzmanı 55+ Kırışıklık Karşıtı Yenileyici Krem 50 ml' adıyla, görseli '55+ Peptitler + Kamelya Yağı, Gündüz' kutusu. lorealparis.com.tr aynı barkodu (3600523996933) '50+' adıyla gösteriyor; raf adı fotoğrafla uyumlu olan 55+ ad yazıldı."
+   },
+   {
+    "alan": "durum",
+    "eski": "ADI_DEGISTI",
+    "yeni": "SATISTA",
+    "kaynak_url": "https://www.gratis.com/yuz-bakim-kremleri/loreal-paris-yas-uzmani-55-kirisiklik-karsiti-yenileyici-krem-50-ml-p-10169035",
+    "not": "Gratis'te 55+ adıyla ve 55+ Peptitler kutusu görseliyle stokta (InStock, 474 TL). Koordinatör marka sitesindeki 50+ adını esas alacaksa ADI_DEGISTI kalabilir."
+   },
+   {
+    "alan": "ana_icerikler",
+    "eski": "Opuntia çiçeği özü, yağ özleri, peptitler, kamelya yağı",
+    "yeni": "Peptitler ve kamelya yağı (ambalaj); resmi INCI'de öne çıkanlar: Calcium PCA, Adenosine, Capryloyl Salicylic Acid",
+    "kaynak_url": "https://api.gratis.retter.io/1oakekr4e/CALL/Image/getImage/10169035-NouJcrT2fE-01_1024x1024.jpg",
+    "not": "Ambalaj (Gratis görseli) 'Peptitler + Kamelya Yağı' diyor; resmi TR INCI (F.I.L. B178329/2) listesinde peptit ve kamelya yağı adı geçmiyor — çelişki, aşağıdaki nota bakın. 'Opuntia çiçeği özü' yalnız 50+ sayfa metninde geçiyor, INCI'de yok; çıkarıldı."
+   },
+   {
+    "alan": "iddialar",
+    "eski": "- Kırışıklık görünümünü azaltmaya yönelik\n- Cilt esnekliğini ve yüz hatlarını desteklemeye yönelik\n- 50'li yaşlardaki kuru cildi besleyip nemlendirir",
+    "yeni": "- Kırışıklık görünümünü azaltır\n- Cildi sıkılaştırır\n- Yüz hatlarını şekillendirir\n- Cildi besler ve nemlendirir",
+    "kaynak_url": "https://api.gratis.retter.io/1oakekr4e/CALL/Image/getImage/10169035-NouJcrT2fE-01_1024x1024.jpg",
+    "not": "İlk üç madde kutu üzerindeki '[Üçlü] Etki' yazısı, dördüncüsü Gratis/resmi sayfa açıklaması."
+   }
+  ],
+  "aranan_yerler": "ürün fotoğrafı, lorealparis.com.tr (sayfa + JSON-LD INCI/barkod/kullanım), gratis.com (sayfa + ürün görseli), Trendyol arama 'yaş uzmanı 55+ gündüz' + ilan, incidecoder ('age specialist 55': yalnız ABD ürünleri, farklı formül)",
+  "not": "Doğrulanan ve değişmeyen alanlar: hacim 50 ml; fiyat 474 TL Gratis indirimsiz liste fiyatı (stokta), fiyat_satici/url aynı; kullanim resmi sayfayla aynı ('Her gün iyice temizlenmiş yüz ve boyun bölgesine dairesel hareketlerle uygulayın'); resmi_url aynı. EMİN OLMADIĞIM: INCI. Kayıttaki liste lorealparis.com.tr'deki aynı barkodun (3600523996933) resmi listesi, ama sayfa artık '50+' adını taşıyor ve listede peptit/kamelya yağı yok; Trendyol ilanı özellik olarak 'Niacinamide' yazıyor (listede yok). 55+ Peptitler ambalajının kendi INCI'si hiçbir kaynakta bulunamadı. Liste aynı barkoda ait olduğu için kesin yanlış sayılmadı, değiştirilmedi."
+ },
+ {
+  "kimlik": "NoHy9WtF8pDC71dvPlMn",
+  "is": "duzelt:hepsi",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "eski": "Red Velvet Face %22 AHA + %1,5 BHA Peeling Serum 30 ml",
+    "yeni": "S'he Vec Red Velvet 30% Aha + 2% Bha Yüz Peeling Serumu 30ML",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": "Fotoğraf: 'Red Velvet Face AHA & BHA Peeling Lotion, 30% AHA, 2% BHA, Niacinamide, Panthenol and Hyaluronic Acid'. Kayıttaki ad yeni formüle (%22 AHA + %1,5 BHA, niasinamidsiz) ait — farklı formül, aynı ürün sayılmadı. Hepsiburada ilanı fotoğraftaki %30/%2 sürümü bugün satıyor."
+   },
+   {
+    "alan": "inci",
+    "eski": "Aqua, Glycolic Acid, Propylene Glycol, Ethoxydiglycol, Lactic Acid, Daucus Carota Sativa Extract, Panthenol, Tasmannia Lanceolata Leaf Extract, Salicylic Acid, Xylitylglucoside, Anhydroxylitol, Xylitol, Phenethyl Alcohol, Caprylyl Glycol, Xanthan Gum, Allantoin, Citric Acid, EDTA, 1,2-Hexanediol, Butylene Glycol, Glucose, Sodium Hyaluronate, Chondrus Crispus Extract, Hydroxypropyltrimonium Hyaluronate, Hydrolyzed Hyaluronic Acid, Sodium Acetylated Hyaluronate, Hyaluronic Acid, Sodium Hyaluronate Crosspolymer, Hydrolyzed Sodium Hyaluronate, Potassium Hyaluronate.",
+    "yeni": "Aqua, Sodium Lactate, Glycerin, Citric Acid, Sodium PCA, Malic Acid, Glycolic Acid, Lactic Acid, Pyruvic Acid, Tartaric Acid, Propanediol, Salicylic Acid, Peg-7 Glyceryl Cocoate, Niacinamide, Daucus Carota Sativa Root Extract, Panthenol, C12-13 Pareth-9, 1,2-Hexanediol, Caprylyl Glycol, Hydroxyethylcellulose, Tasmannia Lanceolata Fruit/Leaf Extract, Sodium Hyaluronate, Potassium Sorbate",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": "Hepsiburada ilan açıklamasındaki 'İÇİNDEKİLER' (%30 AHA/%2 BHA sürümü; Niacinamide, Panthenol, Sodium Hyaluronate ambalajdaki yazıyla uyumlu). Kayıttaki liste %22/%1,5 yeni formülün (shevec.com) listesiydi. Marka sitesinde ve incidecoder'da bu sürümün listesi yok."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://shevec.com/products/red-velvet-face",
+    "yeni": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": ""
+   },
+   {
+    "alan": "ana_icerikler",
+    "eski": "glikolik asit, laktik asit, salisilik asit, panthenol, havuç ekstresi",
+    "yeni": "glikolik asit, laktik asit, malik asit, pirüvik asit, tartarik asit (%30 AHA), salisilik asit (%2 BHA), niasinamid, panthenol (B5), siyah havuç kökü özü, sodyum hyalüronat",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": "İlan açıklaması ve INCI."
+   },
+   {
+    "alan": "iddialar",
+    "eski": "- Yüzey yenileme ve ışıltı hedefleyen ileri seviye peeling\n- Gözenek ve ton eşitsizliği görünümüne destek",
+    "yeni": "- %30 AHA ve %2 BHA ile derin eksfoliasyon sağlar\n- Cilt yüzeyini pürüzsüzleştirir, daha parlak ve canlı görünüm verir\n- Cilt kusurlarını ve koyu leke görünümünü azaltır\n- Gözenek görünümüne yardımcı olur\n- B5 vitamini tahrişi azaltmaya, siyah havuç antioksidan desteğe yardımcı olur",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": "İlan açıklamasındaki 'ETKİLERİ' ve 'BİLİMSEL FORMÜL'."
+   },
+   {
+    "alan": "kullanim",
+    "eski": "- Önce küçük bir alanda tolerans testi yapılır\n- Haftada tek akşam ince tabaka uygulanıp kısa süre bekletilir ve bol suyla durulanır",
+    "yeni": "- Nemli ve gözenekleri açık cilde uygulamayın\n- Cilt temizliğinin ardından göz çevresi hariç kurulanmış cilde nazikçe uygulayın\n- 5-10 dakika bekletip bol suyla durulayın\n- Uygulamalar arasında en az 3 gün ara ile haftada 2 kez, akşam rutininde kullanın",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": "İlan 'NASIL KULLANILIR?' bölümü."
+   },
+   {
+    "alan": "uyarilar",
+    "eski": "- Cildin güneşe duyarlılığını artırabilir; kullanım döneminde her sabah güneş koruyucu sürülmeli\n- Aynı akşam retinol ya da başka asitli ürünle kullanılmamalı\n- Göz çevresine ve tahriş olmuş cilde uygulanmamalı\n- Markaya göre yalnız profesyonel kullanım içindir; hassas/kuru ciltler için önerilmez",
+    "yeni": "- Yalnız harici kullanım içindir\n- Cildi güneşe karşı hassaslaştırabilir; kullanım boyunca güneş koruyucu kullanın\n- Kullanmadan önce bilek içinde deneyin; tahrişte kullanımı bırakıp dermatoloğa başvurun\n- Göz ve göz çevresine temas ettirmeyin; temas halinde bol suyla durulayın\n- Çok hassas, tahriş olmuş, egzamalı ve rozalı ciltlerde kullanmayın\n- İlk haftalarda akne artışı görülebilir",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": "İlan 'UYARILAR' bölümü."
+   },
+   {
+    "alan": "cilt_tipi",
+    "eski": "asitli bakıma alışmış normal ve yağlı ciltler",
+    "yeni": "Çok hassas, egzamalı ve rozalı ciltler dışında tüm cilt tipleri",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": "İlan 'HANGİ CİLT TİPLERİ İÇİN UYGUNDUR?'"
+   },
+   {
+    "alan": "fiyat_tl",
+    "eski": "779.90",
+    "yeni": "775.03",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": "Hepsiburada ilanında tek fiyat 775,03 TL (üstü çizili fiyat yok), satıcı KayaLand Peak Store, 'Sepete ekle' aktif, stok '5 adetten az'."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "shevec.com",
+    "yeni": "Hepsiburada (KayaLand Peak Store)",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://shevec.com/products/red-velvet-face",
+    "yeni": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "kaynak_url": "https://www.hepsiburada.com/s-he-vec-red-velvet-30-aha-2-bha-yuz-peeling-serumu-30ml-pm-HBC00006VEFT6",
+    "not": ""
+   },
+   {
+    "alan": "resmi_url",
+    "eski": "https://shevec.com/products/red-velvet-face",
+    "yeni": "BULUNAMADI",
+    "kaynak_url": "https://shevec.com/products/red-velvet-face",
+    "not": "shevec.com/products/red-velvet-face artık yalnız %22 AHA + %1,5 BHA yeni formülü gösteriyor (products.json'da Red Velvet'in tek sürümü); %30/%2 sürümünün resmi sayfası yok."
+   }
+  ],
+  "aranan_yerler": "ürün fotoğrafı, shevec.com (ürün sayfası + products.json), Trendyol (2 arama: yalnız %22 sürümü), Hepsiburada arama + ilan, incidecoder (sonuç yok), DuckDuckGo (bot engeli)",
+  "not": "Hacim 30 ml değişmedi. Marka %30/%2 sürümünü sitesinden kaldırıp %22/%1,5 yeni formüle geçmiş; fotoğraftaki sürüm yalnız Hepsiburada'da tek satıcıda, az stokla satılıyor (eski stok olabilir). Koordinatör 'üretimden kalkan' sayarsa kapsam kuralına göre çıkarılabilir. Kayıttaki kategori/alt_tur ('durulanan peeling') bu sürümle de uyumlu, değiştirilmedi."
+ },
+ {
+  "kimlik": "h84GYHz4vxUNlgFkDVTl",
+  "is": "duzelt:hepsi",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "guncel_ad",
+    "eski": "Yves Rocher Gece Serumu - Niasinamid & Hyaluronik Asit",
+    "yeni": "Gece Serumu-Niasinamid&Hyaluronik Asit",
+    "kaynak_url": "https://www.yvesrocher.com.tr/cilt-bakimi/urun-tipine-gore/cilt-bakim-serumu/gece-serumu-niasinamidethyaluronik-asit/p/99206",
+    "not": "Sayfadaki adın birebir yazımı. Ürün DOĞRU: sayfa üst başlığı 'ANTI-AGE GLOBAL', açıklama 'Çift fazlı, ipeksi gece serumu', damlalıklı şişe 30 ml; sayfanın ürün görseli (99206-01) fotoğraftaki şişenin aynısı ('ANTI-ÂGE GLOBAL, Le Concentré Bi-Phase Récupérateur de Nuit / The Bi-Phased Night Recovery Concentrate'). Önceki 'emin değilim' notu giderildi."
+   },
+   {
+    "alan": "hacim",
+    "eski": "",
+    "yeni": "30 ml",
+    "kaynak_url": "https://www.yvesrocher.com.tr/cilt-bakimi/urun-tipine-gore/cilt-bakim-serumu/gece-serumu-niasinamidethyaluronik-asit/p/99206",
+    "not": "Sayfada 'Damlacılıklı Şişe 30 ml'; ürün görselinde '30 ML'."
+   },
+   {
+    "alan": "ana_icerikler",
+    "eski": "Niasinamid, Hyaluronik Asit, bitki hücresi özleri",
+    "yeni": "Altın civanperçemi / altın akilya (Achillea Maritima Callus Lysate, bitki kök hücre), niasinamid, sodyum hyalüronat, jojoba yağı, skualan, üzüm çekirdeği yağı",
+    "kaynak_url": "https://www.yvesrocher.com.tr/cilt-bakimi/urun-tipine-gore/cilt-bakim-serumu/gece-serumu-niasinamidethyaluronik-asit/p/99206",
+    "not": "Sayfa 'İçeriği Nedir?' ve 'Botanik Aktif' bölümleri + INCI."
+   },
+   {
+    "alan": "iddialar",
+    "eski": "- Gece boyunca cildi yenilemeye yardımcı serum",
+    "yeni": "- Çift fazlı, ipeksi dokusuyla cildi gece boyunca besler, nemlendirir; onarmaya ve yenilemeye yardımcı olur\n- Daha sıkı, dolgun, yenilenmiş ve onarılmış bir cilt görünümü sağlar\n- Cildi besler, güçlendirir, pürüzsüzleştirir ve daha canlı gösterir\n- Hücre yenilenmesini destekleyerek yaşlanma karşıtı bakım sağlar",
+    "kaynak_url": "https://www.yvesrocher.com.tr/cilt-bakimi/urun-tipine-gore/cilt-bakim-serumu/gece-serumu-niasinamidethyaluronik-asit/p/99206",
+    "not": "Sayfa 'Nedir?' ve 'Ne İşe Yarar?' bölümleri."
+   },
+   {
+    "alan": "cilt_tipi",
+    "eski": "",
+    "yeni": "Tüm ciltler",
+    "kaynak_url": "https://www.yvesrocher.com.tr/cilt-bakimi/urun-tipine-gore/cilt-bakim-serumu/gece-serumu-niasinamidethyaluronik-asit/p/99206",
+    "not": "Sayfa Kim İçin: Tüm Ciltler İçin."
+   }
+  ],
+  "aranan_yerler": "ürün fotoğrafı, yvesrocher.com.tr ürün 99206 sayfası (metin, JSON-LD fiyat, ürün görseli), yvesrocher.com.tr arama 'anti-age global' (ilgisiz sonuçlar)",
+  "not": "Doğrulanan ve DEĞİŞMEYEN alanlar: INCI (sayfadaki ' • ' ayırıcılı liste ile aynı; sondaki '11155v0' formül kodu liste dışı bırakılmış), inci_url, fiyat 2495 TL (sayfada indirimsiz 2495,00 TL, indirimli 1497,00 TL, stokta), fiyat_satici/url, resmi_url, kullanim ('Her akşam kremden önce 1-2 damla...' sayfayla aynı). durum ADI_DEGISTI doğru (katalog adı 'Gece Serumu — Hücre Yenileyici', bugünkü TR adı farklı, ürün aynı)."
+ }
+]

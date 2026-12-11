@@ -1,0 +1,11 @@
+{
+ "marka": "The Ordinary",
+ "vegan": "TUM_URUNLER",
+ "vegan_kaynak": "https://theordinary.com/en-us/faq.html",
+ "hayvan_deneyi": "YOK_SERTIFIKALI",
+ "hayvan_deneyi_kaynak": "https://crueltyfree.peta.org/company/the-ordinary/ | https://theordinary.com/en-us/faq.html | https://www.leapingbunny.org/Web/Shopping-Guide/Brands.aspx | https://www.crueltyfreeinternational.org/approved-brands/",
+ "cin_satis": "EVET",
+ "cin_kaynak": "https://theordinary.com/en-us/faq.html",
+ "erisim_tarihi": "2026-10-31",
+ "not": "PETA: 'The Ordinary' cruelty-free listesinde (web: deciem.com). Resmi SSS: DECIEM hayvan testi yapmıyor/yaptırmıyor ve Leaping Bunny onaylı olduğunu yazıyor (Leaping Bunny arama API'sinde 'Ordinary'/'Deciem' sonucu çıkmadı); The Ordinary'nin PETA tarafından vegan sertifikalı olduğu belirtiliyor. Çin: SSS 'şu an Çin'e gönderim yapmıyoruz, Çin'den alışveriş için TMall' diyerek deciem.tmall.hk (Tmall Global, sınır ötesi) mağazasına yönlendiriyor. [2. tur 2026-10-31] Leaping Bunny yöntemi düzeltildi: ABD listesi leapingbunny.org/api/Query 'List of Brands' ile tam çekildi (2.309 şirket) ve uluslararası liste crueltyfreeinternational.org/approved-brands 21 sayfa tarandı (417 marka); ikisinde de The Ordinary / DECIEM yok (SSS'deki Leaping Bunny beyanı listelerde doğrulanamadı). YOK_SERTIFIKALI PETA kaydına ('All products are vegan' rozetli) dayanıyor. Çin: SSS hâlâ Çin'den alışveriş için TMall'a yönlendiriyor ama bağlantıdaki deciem.tmall.hk açıldığında Taobao 'mağaza bulunamadı' (noshop) sayfasına düşüyor; EVET yalnız marka beyanına dayanıyor (zayıf)."
+}

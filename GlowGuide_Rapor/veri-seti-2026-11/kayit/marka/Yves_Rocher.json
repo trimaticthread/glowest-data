@@ -1,0 +1,11 @@
+{
+ "marka": "Yves Rocher",
+ "vegan": "BAZI_URUNLER",
+ "vegan_kaynak": "https://www.yvesrocher.com.tr/",
+ "hayvan_deneyi": "BULUNAMADI",
+ "hayvan_deneyi_kaynak": "https://crueltyfree.peta.org/company/yves-rocher/ | https://www.leapingbunny.org/Web/Shopping-Guide/Brands.aspx",
+ "cin_satis": "BULUNAMADI",
+ "cin_kaynak": "",
+ "erisim_tarihi": "2026-10-31",
+ "not": "yvesrocher.com.tr ana sayfasında birçok ürün adında/URL'sinde 'vegan' geçiyor (ör. prebiyotik şampuan, Lip & Cheek allık, Laque Botanique oje) → BAZI_URUNLER. PETA: 'Yves Rocher may not be cruelty-free' (listede değil); Leaping Bunny'de yok. TR sitesinde hayvan deneyi ve Çin beyanı bulunamadı."
+}

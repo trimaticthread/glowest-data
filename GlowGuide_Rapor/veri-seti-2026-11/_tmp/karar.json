@@ -1,0 +1,219 @@
+[
+ [
+  "kopya",
+  "C1I8f7Dh1Oz4zjjXYgPJ",
+  "YHYh7trZUHwC3Vdo1hh1",
+  "La Roche Posay Effaclar A.Z. Gel / Effaclar A.Z. aynı ürün",
+  "Çıkarılacaklar listesine alındı (kopya kuralı)"
+ ],
+ [
+  "kopya",
+  "sdzCn50BBJ02GD1FuMHw",
+  "4WXiEQEiu7UfH8XOJK1T",
+  "L'Oréal Age Perfect Kolajen temizleyici iki kez",
+  "Çıkarılacaklar listesine alındı (kopya kuralı)"
+ ],
+ [
+  "kopya",
+  "tuQe3Ce1Z9qSE0g65KNC",
+  "0hWB0BXpGdELArvhrbG4",
+  "Cosmed / Skinologist AHA & BHA Foaming Wash aynı ürün",
+  "Çıkarılacaklar listesine alındı (kopya kuralı)"
+ ],
+ [
+  "kopya",
+  "Bioderma Sensibio AR",
+  "Sensibio AR+ Cream",
+  "Sensibio AR yeni adıyla AR+; katalogda AR+ ayrıca var",
+  "Çıkarılacaklar listesine alındı (kopya kuralı)"
+ ],
+ [
+  "kopya",
+  "Bioderma Sensibio Eye Contour Gel",
+  "Sensibio Eye+",
+  "Eye Contour Gel yeni adıyla Eye+; katalogda Eye+ ayrıca var",
+  "Çıkarılacaklar listesine alındı (kopya kuralı)"
+ ],
+ [
+  "kapsam",
+  "LkgUUwkcCXAe8pL9v0Bt",
+  "",
+  "Mia Klinika saç/vücut parfümü (stokta yok)",
+  "Kullanıcı: kaldır"
+ ],
+ [
+  "kapsam",
+  "KTLa2mzhA4fm8I8OMoCJ",
+  "",
+  "I'm From Mugwort Feminine Wash — genital bölge temizleyicisi",
+  "Kullanıcı: kaldır"
+ ],
+ [
+  "kapsam",
+  "dcZpLl571R2hLAisO7xI",
+  "",
+  "Mia Klinika iki kremlik set",
+  "Kullanıcı: kalır (TR'de satılıyor, veri tam)"
+ ],
+ [
+  "fotograf",
+  "PDZFBk7y7NhR1U1yGfav",
+  "",
+  "Medicube Red Succinic Acid Serum: fotoğraf Succinic Acid Peel gösteriyor",
+  "Doğru fotoğraf bulunacak"
+ ],
+ [
+  "durum",
+  "Isntree / Round Lab",
+  "",
+  "Yalnız resmi olmayan satıcıda (Korendy/pazaryeri) bulunan bazı ürünler SATISTA, fiyat not'ta; diğer markalarda aynı durum TURKIYEDE_YOK yazıldı — tutarlılık kararı",
+  "Kullanıcı: TR'de herhangi bir satıcıda (Trendyol, pazaryeri, Korendy vb.) satılıyorsa SATISTA. Türkiye'de yok/bulunamadı denen 90 ürün yeniden araştırılıyor"
+ ],
+ [
+  "marka",
+  "PETA ile marka beyanı çelişkisi",
+  "",
+  "L'Oréal grubu, ELC, Nivea, Neutrogena, Caudalie: PETA 'test yapıyor' -> VAR yazıldı; marka 'yapmıyoruz' diyor (notlarda). Garnier: Leaping Bunny var, PETA yok.",
+  "Kullanıcı: veri not olarak dursun, uygulamaya eklenmeyecek"
+ ],
+ [
+  "inci_esleme",
+  "KqQF8SyLNxKEDBeTolXT, NIFoX7JkwQns8KgRo07H, OsHVk54nEHh89uZXTY4d, YENI-clasy-care-11, g7ivYMRIp5IFNigrBHDa, jCGTm482rpx2f4RNVDlE, jofVvXCeDqzVoUhSby47, xazd0sHiWjoRNPdN6R07",
+  "",
+  "Kaynakta bitişik/OCR'li tek INCI adları (BisBenzotriazolyl, CocoCaprylate, ChokeBerry, EthylhexylGlycerin, PolydimethyIsiloxyethyl, XylityIglucoside, BeesWax, Methy|propanediol). Kural gereği harf değiştirilmedi; uygulama eşleştiremeyebilir — eşleştirmede normalize edilmesi önerilir.",
+  "Kullanıcı: kaynaktaki gibi kalsın"
+ ],
+ [
+  "inci_esleme",
+  "SxcXxV3Sltmy2DTJjuJv",
+  "",
+  "I'm From Mugwort Essence: 'Artemisia Princeps Extract 100%' — '100%' eki eşleşmeyi bozabilir.",
+  "Kullanıcı: kaynaktaki gibi kalsın"
+ ],
+ [
+  "inci_esleme",
+  "YENI-cream-co-04",
+  "",
+  "Cream Co Everyday Pink SPF: resmi kaynakta 'Gliserin' (Türkçe); standart liste bulunamadı.",
+  "Kullanıcı: kaynaktaki gibi kalsın"
+ ],
+ [
+  "inci_eksik",
+  "3dHzI1qGS8IuU84XJywQ, iv0b5t8fFAv3MDId7jWB",
+  "",
+  "Mia Klinika: resmi sitedeki liste yarım bitiyor (kaynak hatası).",
+  "Kaynak hatası; olduğu gibi"
+ ],
+ [
+  "inci_esleme",
+  "gyuEStrw19gHQvaJbSnY",
+  "",
+  "Tiam Vitamin Blending Powder: INCI 'Pure Vitamin C (Ascorbic Acid) 100%' — eşleşme için 'Ascorbic Acid' olmalı.",
+  "Kullanıcı: kaynaktaki gibi kalsın"
+ ],
+ [
+  "inci_esleme",
+  "NVAo7kNH8bCSGFob9F4M",
+  "",
+  "Tiam: 'HA-6' kompleksi 5 ayrı INCI maddesine açıldı (kelime değişmedi) — gözden geçir.",
+  "Kullanıcı: kaynaktaki gibi kalsın"
+ ],
+ [
+  "fiyat",
+  "SkinCeuticals (19 ürün)",
+  "",
+  "Fiyatlar Dermoeczanem (yetkili satıcı); '.92' kampanyalı olabilir, sayfada indirim görünmüyor.",
+  "Bilgi notu; olduğu gibi"
+ ],
+ [
+  "fiyat",
+  "J7mj9zmBL5RuYdk97S60, YENI-cerave-05",
+  "",
+  "Fiyat sayfasındaki barkod resmi barkoddan farklı.",
+  "Bilgi notu; olduğu gibi"
+ ],
+ [
+  "durum",
+  "9fn0IzeUf8cvw5BOcC2F",
+  "",
+  "Clinique All About Eyes Serum De-Puffing: tek dayanak Sevil'deki açık ama stoksuz, fiyatsız ilan; diğer TR satıcılarda yok. Kozmela/Trendyol'daki 'Aydınlatmaya Yardımcı Göz Serumu' farklı ürün (Brightening Serum Concentrate).",
+  "Kullanıcı 31.10: SATISTA kalsın, not eklendi"
+ ],
+ [
+  "durum",
+  "XxeuTpjmgvG428thM6EY, jV65TxJdc7kry6JMTmyI",
+  "",
+  "Heliocare 360 Fluid Cream ve Vichy Pureté Thermale Fresh Gel: SATISTA'nın tek dayanağı Mondy Shop (fiyatları şişkin); diğer TR satıcılarda tükenmiş.",
+  "Gözden geçir"
+ ],
+ [
+  "fiyat",
+  "9GKrvKIWa3oOgSl7tRCe",
+  "",
+  "La Mer The Renewal Oil Exfoliator: Hepsiburada fiyatı 45.789 TL — büyük ihtimalle satıcı hatası.",
+  "Gözden geçir"
+ ],
+ [
+  "fiyat",
+  "Mary&May (Vionine, Beymen)",
+  "",
+  "Liste fiyatı indirimli fiyatın iki katı; indirimsiz fiyat yazıldı, şişirilmiş olabilir.",
+  "Bilgi notu"
+ ],
+ [
+  "fotograf",
+  "5tA95xmt79Jc6peAEl56",
+  "",
+  "Isntree Aloe Soothing Gel (Fresh): fotoğraf Moisture tipini gösteriyor (o ayrı kimlikte var).",
+  "Doğru fotoğraf bulunacak"
+ ],
+ [
+  "fotograf",
+  "SeB7CWRWpYT4OrE2rDhj",
+  "",
+  "LRP Hydraphase Intense Yeux: fotoğraf yeni 'Hydraphase HA Yeux' ambalajı.",
+  "Gözden geçir"
+ ],
+ [
+  "kaynak",
+  "incidecoder.com",
+  "",
+  "incidecoder.com kendi sunucusundan inkeedecoder.com'a 301 yönlendiriyor; aynı varlık depoları — sitenin yeni adresi, güvenilir.",
+  "Kontrol edildi (31.10)"
+ ],
+ [
+  "fiyat",
+  "Clinique (Sevil/Altuğ/Dermokozmedikal ilanları)",
+  "",
+  "Ürün sayfası açık ama stokta yok; fiyat görünmüyor ya da yıllar önceki fiyat. fiyat_tl BULUNAMADI, görünen eski fiyat not'ta.",
+  "Bilgi notu"
+ ],
+ [
+  "inci_esleme",
+  "vyEoKaumQvYj8gmcPm70",
+  "",
+  "LRP Redermic R göz: kaynakta 'T, Butyl Alcohol' (muhtemelen T-Butyl Alcohol).",
+  "Kaynaktaki gibi bırakıldı"
+ ],
+ [
+  "inci_kaynak",
+  "BhC1SNwcGIREH7xa4HQ2, rSgLDyDHnQVAefFeOmzw, POKIcB7B8XxlFKCPKlke",
+  "",
+  "B-loved Retinol ve 2 Mia Klinika kil maskesi: INCI skinsort kullanıcı kaydından (resmi kaynak yok).",
+  "Gözden geçir"
+ ],
+ [
+  "inci_eksik",
+  "Barulab",
+  "",
+  "Resmi tam liste yalnız Korece (not'ta); TR sitelerindeki liste hatalı makine çevirisi.",
+  "Gözden geçir"
+ ],
+ [
+  "satis",
+  "Hepsiburada / Watsons",
+  "",
+  "İki site de oturum boyunca bot engeli/bağlantı hatası verdi; kalan 'Türkiye'de yok' ürünler bu iki sitede kontrol edilemedi.",
+  "Elle bakılabilir"
+ ]
+]

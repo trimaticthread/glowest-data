@@ -1,0 +1,98 @@
+9qqlUqxjZ0H9H9IVQkac|duzelt:icerik+fiyat|Medik8 Crystal Retinal: 6 güç tek içerik listesi ve tek sayfa; güce özel liste ve fiyat yok
+3AnywdUQAfD8yC57kwQF|duzelt:icerik+fiyat|Medik8 Crystal Retinal: güce özel veri yok
+r4c7rhRYW8FXaXaP9MTS|duzelt:icerik+fiyat|Medik8 Crystal Retinal 6: INCIDecoder CR6 listesi farklı
+6VHZFybdMtJMFY9dujMH|duzelt:icerik+fiyat|Medik8 Crystal Retinal 10: INCIDecoder CR10 farklı
+GOK3g3PVqZTQoZC8bejA|duzelt:icerik+fiyat|Medik8 Crystal Retinal 20: kayıtta 8785 TL, sayfada 6125 TL
+bLYvoGyiNNnfwBbcxEiZ|duzelt:icerik+fiyat|Medik8 Crystal Retinal 24: ortak sayfa güce özel fiyatı ayırmıyor
+VXM1q7OWd9Y8QPlGU1fG|duzelt:icerik+fiyat|Medik8 Crystal Retinal Ceramide Eye 3: 3 güç ortak sayfa
+MYaPxuvgbPfb6YEy2tb6|duzelt:icerik+fiyat|Medik8 Crystal Retinal Ceramide Eye 6: 3 güç ortak sayfa
+4BuWUJZb34FXxwshTwaR|duzelt:icerik+fiyat|Medik8 Crystal Retinal Ceramide Eye 10: fiyat hangi güce ait belli değil
+B2tlAsaIFdPo3fYbKIws|duzelt:ad|Clinique Liquid Facial Soap Extra Mild: 3 varyant aynı ada inmiş
+JVhjULqCMCQTShSeY6Dv|duzelt:ad|Clinique Liquid Facial Soap Mild: 3 varyant aynı ada inmiş
+mw9RkwOjS8XXsKuHV3dJ|duzelt:ad+icerik|Clinique Liquid Facial Soap Oily: aynı ad; INCIDecoder Oily listesinde SLS ve mentol var, kayıtta yok
+PGKJRJUyL3azi1BBpkjf|duzelt:ad|Clinique Superdefense Night (Dry): 2 cilt tipi aynı ada inmiş
+L5q0kf0fCoXdI1CkJ1Xo|duzelt:ad+icerik|Clinique Superdefense Night 3/4: aynı ad; içerik doğrulanamadı
+CHFUKKqO38MDzb2Es9uu|duzelt:karar|Clinique SPF 30 Mineral Lotion For Body: Broad Spectrum SPF 30 kaydıyla aynı ürün olabilir; kanıtla yaz, karar kullanıcının
+cGSdU81YI7ttyq6W4uQS|duzelt:icerik|Clinique Dark Spot Clearing Serum: içerik listesi Even Better Clinical ile aynı (ayrı ürün)
+U3pvaTBzJzrXovjqpXHu|duzelt:icerik+fiyat|Vichy Liftactiv H.A. göz kremi: veri Liftactiv Supreme sayfasından; doğrusunu bul
+pvi8UfF7nCURNpGCKs0I|duzelt:hepsi|BoJ Relief Sun: fotoğrafta Rice + Probiotics, veride Rice + Niacinamide
+rbG8ne4xulYrPOtCqbJ8|duzelt:hepsi|L'Oréal Yaş Uzmanı: fotoğrafta 55+ Gündüz, veride 50+
+NoHy9WtF8pDC71dvPlMn|duzelt:hepsi|SHE VEC peeling: fotoğrafta %30 AHA ve %2 BHA, veride %22 ve %1,5
+h84GYHz4vxUNlgFkDVTl|duzelt:hepsi|Yves Rocher gece serumu: fotoğrafta Anti-Âge Global iki fazlı gece konsantresi, veride başka serum
+DsSaWJiocgVAvhfmnWpS|duzelt:icerik|Rovectin Vita Double Toning Cream: INCIDecoder listesi farklı, glutathione var
+ggPiePAFl7ZHbPYG1DOs|duzelt:icerik|SHE VEC Hi Girls Bye Pores: satıcılardaki formül farklı (alfa arbutinli)
+7cJjLdFBatsJFoPXXieJ|duzelt:icerik+fiyat|BoJ Green Plum Refreshing Toner: INCIDecoder çok farklı; fiyat adresi "bubble toner"
+gyuEStrw19gHQvaJbSnY|duzelt:icerik|Tiam Vitamin Blending Powder: içerik listesi eksik görünüyor
+YENI-calliel-07|duzelt:ad|Calliel: yeni ad bozuk ("20 Spf 90")
+1pm4DBqym9sj6LiRcAQi|duzelt:ad+icerik|Heliocare Ultra Cream: yeni ad "hafif renkli"; varyant belirsiz
+z4QFbo22cld6QN6HMhgr|duzelt:ad+icerik|Klairs Vitamin Mask Cleanser: yeni ad başka ürün olabilir
+YENI-mamonde-05|duzelt:ad|Mamonde Charcoal-ate: yeni ad farklı biçim (pack cleanser ve mask to foam)
+cWTIPP1nJ1nZU9bG57Bu|duzelt:ad+icerik|Yves Rocher C serum: fotoğrafta Glow Energie C+, yeni ad belirsiz
+wZfEQa0e7WZqtztyq13Z|duzelt:ad+icerik|Yves Rocher Bright Botanical: yeni ad "E Vitamini", başka ürün olabilir
+0kWAqHOvRQBJSTmNbCNn|duzelt:ad|La Mer Cleansing Lotion: yeni ad "Calming Lotion Cleanser", ad değişimi doğrulanmalı
+0qDnpGQgQTbLNNOC5Qe8|duzelt:ad|La Mer The Mist: yeni ad "Revitalizing Mist", ad değişimi doğrulanmalı
+YENI-clasy-care-08|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-mizon-03|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-nivea-42|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-nivea-29|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-the-ceel-20|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-theceel-23|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-the-ceel-15|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-the-ceel-22|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-the-ceel-16|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-the-ceel-18|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-the-ceel-12|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+YENI-the-ceel-10|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+a1oyqpmXtjcE5eeYfeh4|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+mY18NESoGMeVQeNDlQFh|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+lPFbRg1vo5AVicL3yBZd|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+wWmFvqbpzv28SCCCIphq|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+m8QD1KsKHYBAEsFEcdzE|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+BZPsLVd0vhGJAnqBJov9|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+ykBB6tZjywJRlJbQKdTr|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+vc2u79AIRS1JVmVhWNHY|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+NGOFXcb6dxolFWc62FJl|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+OIMR5yJJu8JJEmg2N6xC|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+0LYbCRBBieHk9DP6lpys|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+sNm48UIvCXieg9KpntwV|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+phkDarPf0WQzkTrvBM0C|eksik:icerik|içerik listesi hiçbir kaynakta bulunamadı
+D6cklojcz1zZEkQ0ZVGv|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+9fn0IzeUf8cvw5BOcC2F|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan). DİKKAT: Kozmela/Trendyol "Aydınlatmaya Yardımcı Göz Serumu" (Brightening Serum Concentrate) FARKLI ürün, onun fiyatı yazılmaz
+0C4EXuAsLOiyF289o12u|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+oBlCpIMbs6SaPWDlexAD|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+vc2u79AIRS1JVmVhWNHY|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+jNHEZ4hbzLMGZWlmDZMX|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+JNj9y6hmgVuBqupyldPD|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+HjEJhNlkxhOzs53MIPNc|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+NGOFXcb6dxolFWc62FJl|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+UNosCKDd9wz6lg0Kc4g6|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+jlxkb1jN8GZd2kW0dUhN|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+uuIa8EhjzMx0JU8ki7Xs|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+Oc1S2hhHggvQ2dboD0dX|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+uf1gnpKmF7JuEJYgEnj5|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+OIMR5yJJu8JJEmg2N6xC|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+JHVc8OFKv66v3FEVn9Ba|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+vpcvZcA34V5ac0FRdRFV|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+rVmg0Hc6hTBST28bYZUa|eksik:fiyat|fiyat bulunamadı (stok yok / fiyatsız ilan)
+XTaxTgykJLAbnKzsUPUJ|duzelt:fiyat|255 TL tek 2 ml ampulün KDV hariç fiyatı; 7x2 ml kutunun Türkiye fiyatını bul
+mxQeDHLPZTDfOq7k2euJ|duzelt:fiyat|aynı sorun: tek ampul, KDV hariç 255 TL; kutu fiyatı lazım
+9GKrvKIWa3oOgSl7tRCe|duzelt:fiyat+icerik|45.789 TL büyük ihtimalle satıcı hatası (UK £115-120); içerik eski Replenishing formülü olabilir, güncel Renewal Oil Exfoliator listesini al
+i8gkFlGsij50clkMhMRI|duzelt:icerik|kayıtta 16 madde, kamelya yok; INCIDecoder'da 43 madde (Purified Water, Glycerin, BG, Squalane, Camellia Japonica…). Başka ürünün listesi
+1gRp0MaZIe6WXgoHPgms|duzelt:icerik|kayıttaki liste sayfadaki hediye göz maskesinin (Carrageenan, Konjac); serumun 36 maddelik listesi (Aqua, Butylene Glycol, Glycerin, Hexyldecanol…) lazım
+Busl8ORApYNhRa2auZZc|duzelt:icerik|liste kesik: sayfada 91 madde, kayıtta ilk 75 ("Hydroxyethylcellulose, A" ile bitiyor)
+07lgzNAGDzwKgWYp5sbJ|duzelt:icerik|kayıtta PEG-60 Hydrogenated Castor Oil ve Salicylic Acid eksik; güncel resmi listeyi al
+FB6640UUTfBZcnIcUM8v|duzelt:icerik|INCIDecoder SPF50+ listesine göre Ocimum Indicum Fruit Extract ve Croton Lechleri eksik
+Qt5FWYioBj246eFIOti2|duzelt:icerik|kayıt Türkçe ve şeftali suyuyla başlıyor, niasinamid iki kez; INCIDecoder Aqua ile başlayan 29 madde. Resmi listeyi doğrula
+YENI-frudia-25|duzelt:fiyat+icerik|39,95 TL hiçbir sayfada teyit edilemedi; AB satıcısındaki liste farklı
+7wgKfSUNXH13qbGxCZpi|duzelt:icerik|satıcılarda 19 maddelik glutatyon/EGCG formülü; kayıttaki baobab, Chondrus, 8 HA yok. Güncel Türkiye formülünü doğrula
+NaWJJ0Gmc9c709yHymyB|duzelt:icerik|satıcılarda %4 C + %0,5 ferulik sürüm; kayıttaki sürüm doğrulanamadı
+xmZyb8ApLH6xWBqOXUy1|duzelt:fiyat|fiyat Duo+M SPF30 sayfasından (başka formül); Duo(+) SPF30'un fiyatını bul
+EVtlTaZgFCakj7dE1ScV|duzelt:icerik|kayıtta Calamine iki kez ve yarım "Ethylhexyl" var
+3dHzI1qGS8IuU84XJywQ|duzelt:icerik|"Sochifolia" yazım hatası (Sonchifolia); son madde "Citric" kesik (Citric Acid)
+iv0b5t8fFAv3MDId7jWB|duzelt:icerik|"Benzoate" Sodium Benzoate olmalı; sondaki "Sodium" kesik (Sodium DNA)
+GFgcujb5MVNoqHFfhU3K|duzelt:icerik|"Debhydroacetic" yazım hatası
+CEjodwIVeXiQMEfCtQaR|duzelt:ad|guncel_ad The Purest Solutions'ın ürün adıyla aynı, karışmış olabilir
+VabxmhffsygcLaNrEkep|duzelt:fiyat|2365 TL şüpheli; diğer 30 ml La Mer serumlar 14.620–25.935 TL
+Ksq0mwG3pXhrAgg522AX|duzelt:icerik|dermoeczanem listesinde Kaolin ve Vinegar yok, Citral var; resmi güncel formülü doğrula
+dODTFMQRgF0kch12dIWL|duzelt:fiyat|2150 TL düşük olabilir (UK £75-85); teyit et
+nBN58PmFqYjs4sq1vlfS|duzelt:fiyat|içerik listesi doğru (Hydro formülü), ama fiyat sayfası eski formülü gösteriyor; doğru varyantın fiyatını bul

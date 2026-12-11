@@ -1,0 +1,97 @@
+# marka|parca|sira(1-tabanli, sorgudaki urun sirasi)|AI durumu|yeni ad / not|TR magaza
+The Ordinary|0|5|Satışta|100% Plant-Derived Hemi-Squalane aynen devam|Sephora, Trendyol, eczaneler
+The Ordinary|0|7|Satışta|Ascorbic Acid 8% + Alpha Arbutin 2% aynen devam|Sephora, Trendyol, Dermoeczanem
+The Ordinary|0|10|Satışta|Loopha Chalk Hand & Body Wash (LOoPHA alt markası)|Trendyol, Sephora
+The Ordinary|0|12|Satışta|Mandelic Acid 10% + HA aynen devam|Sephora (635 TL), Trendyol, Dermoeczanem
+The Ordinary|0|17|Sahte|Whitening Cream SPF 35 diye resmi ürün hiç olmamış|-
+Clinique|0|12|Adı değişti|Even Better Clinical Radical Dark Spot Corrector + Interrupter|Sephora, Trendyol, Watsons
+Clinique|2|5|Satışta|Moisture Surge Hydrating Lotion aynı adla (TR: Nemlendirici Etkili Losyon)|Sephora, Trendyol, clinique.com.tr
+Clinique|2|6|Adı değişti|Moisture Surge Lip Hydro-Plump Treatment|Sephora, Trendyol, Gratis
+L'Oréal Paris|4|1|Adı değişti|Age Perfect Cell Renew Illuminating Eye Cream|Trendyol, Watsons, Gratis
+L'Oréal Paris|4|2|Satışta|Age Perfect Cell Renew Midnight Eye Cream|Trendyol, Watsons, Gratis
+L'Oréal Paris|4|3|Adı değişti?|Age Perfect Intense Gündüz Kremi (benzer ürün, aynı değil olabilir)|Watsons, Trendyol, Gratis
+L'Oréal Paris|4|4|Adı değişti?|Age Perfect Intense Gece Kremi (benzer ürün)|Watsons, Trendyol, Gratis
+L'Oréal Paris|4|11|Satışta (yurt dışı)|Glycolic Bright Gündüz Kremi FPS 30|?
+L'Oréal Paris|4|12|Satışta (yurt dışı)|UV Defender Anti-Brillo renkli|?
+L'Oréal Paris|4|13|Satışta (yurt dışı)|UV Defender Hidratasyon|?
+L'Oréal Paris|4|14|Satışta (yurt dışı)|Glycolic Bright Gece Kremi|?
+L'Oréal Paris|4|15|Satışta (yurt dışı)|Glycolic Bright temizleme jeli|?
+L'Oréal Paris|5|1|Satışta|Glycolic Bright Günlük Temizleme Köpüğü|Watsons?
+L'Oréal Paris|5|2|Satışta|Glycolic Bright Anti-Dark Spot Serum 8%|Trendyol (ithalat)
+L'Oréal Paris|5|4|Benzer|Nem Terapisi Matlaştırıcı (aynı ürün değil)|-
+L'Oréal Paris|5|5|Benzer|Nem Terapisi Matlaştırıcı (aynı ürün değil)|-
+L'Oréal Paris|5|6|Satışta|Hyaluron Uzmanı Gece Kremi Maskesi|Watsons
+L'Oréal Paris|5|7|Satışta|Hyaluron Uzmanı Kağıt Yüz Maskesi|Gratis, Watsons, Rossmann
+L'Oréal Paris|5|8|Satışta|Men Expert Hydra Energetic SPF 50+ Invisible Fluid|Trendyol, Gratis, Watsons
+L'Oréal Paris|5|9|Benzer|Nem Terapisi (aynı ürün değil)|-
+Isntree|12|12|Satışta|GIM PDRN Boosting Glow Pad|Trendyol
+Isntree|13|2|Satışta|Hyper Vitamin C 30 Cream|Trendyol
+Isntree|13|7|Adı değişti|Mugwort Calming Ampoule = eski Spot Saver Mugwort Ampoule|Trendyol, eczaneler
+Isntree|13|8|Satışta|Onion Newpair Sunscreen|Trendyol, eczaneler
+Isntree|13|11|Adı değişti|Real Mugwort Clay Mask -> Mugwort Calming Clay Mask|Trendyol, eczaneler
+Isntree|14|5|Adı değişti|Spot Saver Mugwort Gauze Mask -> Mugwort Calming Gauze Mask|Trendyol, Korendy
+Isntree|14|6|Adı değişti|Spot Saver Mugwort Powder Wash -> Mugwort Calming Powder Wash|Trendyol, Korendy
+Isntree|14|7|Adı değişti|Spot Saver Mugwort Toner Pads -> Mugwort Calming Toner Pads|Trendyol, Korendy
+Isntree|14|8|Satışta|Yam Root Milk Tone Up Sun Cream|Trendyol, Flavus
+Isntree|14|9|Satışta|Yam Root Milk Tone Up Sun Cream SPF50+ (8 ile aynı)|Trendyol, Flavus
+Isntree|14|10|Satışta|Yam Root Vegan Milk Toner|Trendyol, Korendy
+JUMISO|15|2|Satışta|All Day Vitamin Glow Boost Facial Toner|Trendyol, Korendy
+JUMISO|15|4|Satışta|All Day Vitamin Pure C 5.5 Glow Serum|Trendyol, Korendy
+JUMISO|15|5|Satışta|Blackhead Melting Softener|Trendyol, Korendy
+JUMISO|15|14|Satışta|Snail Ex Ultimate Boost Facial Essence|Trendyol, Korendy
+JUMISO|15|16|Satışta|Super Soothing Cica & Aloe Essence Toner|Trendyol, Korendy
+JUMISO|16|4|Satışta|Urea 5 Intensive Moisture Cream|Trendyol
+Yves Rocher|17|*|Benzer (güvenilmez)|AI Fransızca/genel adları Riche Crème, Glow Energie, Bright Botanical, Lift Pro-Collagene serilerine benzetti; birebir eşleşme değil|YR mağazaları
+Avène|21|4|Satışta|Antirougeurs DAY Redness Relief SPF25|Eczaneler, Trendyol
+Avène|21|5|Satışta|Antirougeurs Fort Relief Concentrate|Eczaneler, Trendyol
+Avène|21|7|Satışta|Cold Cream Lip Balm|Eczaneler, Trendyol
+Avène|21|8|Adı değişti|Cold Cream Moisturizing Body Lotion -> Cold Cream Lotion Corporelle (Vücut Sütü)|Eczaneler, Trendyol
+Avène|21|9|Satışta|Gentle Hair and Body Wash|Eczaneler, Trendyol
+Avène|21|10|Satışta|Pediatrics Lotion SPF50+|Eczaneler, Trendyol
+Avène|21|15|Benzer|Very High Protection Emulsion -> Cleanance Solaire / Ultra-Fluid (kesin değil)|Eczaneler
+Janssen Cosmetics|22|1|Satışta|Azelaic Acid Serum|Trendyol, eczaneler
+Janssen Cosmetics|22|2|Adı değişti|Clarifying Cleansing Gel -> Purifying Cleansing Gel|Gratis, Trendyol
+Janssen Cosmetics|22|3|Adı değişti|Crema Lifting -> Lifting & Recovery Cream|Gratis, Trendyol
+Janssen Cosmetics|22|4|Satışta|Dry Skin Radiant Firming Tonic|Gratis, Trendyol
+Janssen Cosmetics|22|5|Satışta|Microsilver Serum|Trendyol, eczaneler
+Janssen Cosmetics|22|6|Adı değişti|Purifying Mask -> Intense Clearing Mask|Gratis, Trendyol
+Janssen Cosmetics|22|7|Satışta|Rich Eye Contour Cream|Gratis, Trendyol
+Janssen Cosmetics|22|8|Satışta|Skin Contour Cream|Trendyol, eczaneler
+Janssen Cosmetics|22|9|Satışta|Skin Refining Enzyme Peel|Trendyol, eczaneler
+KARISIK|37|1|Satışta|Barulab Expert Repair Salve Cream|Korendy, Flavus
+KARISIK|37|2|Adı değişti|Bioderma Photoderm Bronz Dry Oil SPF30 -> Photoderm Bronz Huile Sèche|Watsons, Gratis
+KARISIK|37|3|Satışta|By Wishtrend Blue Oasis Aloe Hydrating Serum|Korendy, Trendyol
+KARISIK|37|4|Satışta|Dr.Ceuracle Pro Balance Biotics Cleansing Pad|Korendy, Trendyol
+KARISIK|37|5|Satışta|Dr.Ceuracle Tea Tree Purifine 70 Toner|Korendy, Trendyol
+KARISIK|37|6|Satışta|Dr.Ceuracle Tea Tree Purifine Essence|Korendy, Trendyol
+KARISIK|37|7|Satışta|Dr.Ceuracle Vegan Aquarizing Hand Cream|Korendy, Trendyol
+KARISIK|37|8|Satışta|Frankly Closer Rice Jelly Toner Pads|Trendyol
+KARISIK|37|10|Satışta|Frankly Pore Cleansing Oil|Trendyol
+KARISIK|37|11|Satışta|Heliocare Advanced Cream SPF 50|Eczaneler, Trendyol
+KARISIK|37|14|Satışta|I'm From Honey Lip Balm|Korendy, Trendyol
+KARISIK|37|15|Satışta|I'm From Pear Serum|Korendy, Trendyol
+KARISIK|37|16|Satışta|I'm From Pear Soothing Pad|Korendy, Trendyol
+KARISIK|37|17|Satışta|La Mer Hydrating Illuminator|Sephora, Beymen
+KARISIK|37|18|Adı değişti|La Mer La Lotion Exfoliante -> The Resurfacing Treatment|Sephora, Beymen
+KARISIK|37|19|Satışta|La Mer Supreme Natural Lift|Amazon TR
+KARISIK|37|21|Satışta|mixsoon Pore Tory Clay Pack|Watsons, Trendyol
+KARISIK|37|24|Adı değişti?|Murad SPF Resurgence -> Resurgence Retinol Youth Renewal (kesin değil)|Trendyol
+KARISIK|37|25|Satışta|Pure Beauty Cica Soothe Cream|Watsons
+KARISIK|37|26|Adı değişti?|Rovectin Intense Panthenol Body Cream -> Biome Trend Intensive Cream (kesin değil)|Watsons, Trendyol
+KARISIK|37|27|Adı değişti|Tiam Vita C Source -> My Signature C Source|Trendyol
+Yves Rocher|18|1|Adı değişti?|Oleo Serum -> Riche Crème Oleo-Infusion (kesin değil)|YR
+Yves Rocher|18|2|Adı değişti?|Soin Regard Anti-Cernes -> Glow Énergie Capucine + Caféine Soin Regard (kesin değil)|YR
+La Roche Posay|19|1|Muadil|Effaclar Clay Mask -> Effaclar Mask (Sebo-Controlling)|Trendyol, eczaneler
+La Roche Posay|19|2|Satışta (yurt dışı)|Effaclar Adapalene Gel (yalnız ABD)|ithalat
+La Roche Posay|19|3|Satışta (yurt dışı)|Effaclar Adapalene Gel (yalnız ABD)|ithalat
+La Roche Posay|19|4|Muadil|Effaclar Mask (Arındırıcı Kil Maskesi)|Gratis, Watsons
+La Roche Posay|19|5|Muadil|Effaclar Mikro-Soyucu Tonik (Astringent)|Gratis, Watsons
+La Roche Posay|19|7|Satışta (yurt dışı)|Effaclar Dual Action BPO 4% (yalnız ABD)|-
+La Roche Posay|19|8|Muadil|Effaclar Duo+M|Gratis, Watsons
+La Roche Posay|19|9|Muadil|Effaclar Purifying Foaming Gel|Gratis, Watsons
+La Roche Posay|19|10|Satışta (yurt dışı)|Effaclar Medicated Acne Face Wash (yalnız ABD)|ithalat
+La Roche Posay|19|11|Satışta (yurt dışı)|Effaclar Medicated Gel Cleanser (yalnız ABD)|ithalat
+La Roche Posay|19|13|Muadil|Effaclar Serum (Peeling Etkili Akne Serumu)|Gratis, Watsons
+La Roche Posay|19|15|Muadil|Effaclar Ultra Konsantre Serum|Gratis, Watsons
+La Roche Posay|20|1|Muadil|Effaclar Purifying Clay Mask|Trendyol, Watsons
+La Roche Posay|20|2|Adı değişti|Hydraphase Intense Eyes -> Hydraphase HA Eyes|Trendyol

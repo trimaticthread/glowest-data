@@ -1,0 +1,17 @@
+# Google AI Modu, 25.10.2026 — "CeraVe Türkiye'de satılan yüz bakım ürünleri" (ad|tür|hacim|mağazalar)
+CeraVe Nemlendiren Temizleyici|Temizleyici|88 ml, 236 ml, 473 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada
+CeraVe Köpüren Temizleyici|Temizleyici|88 ml, 236 ml, 473 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada
+CeraVe Salisilik Asit Pürüzsüzleştirici Temizleyici|Temizleyici|236 ml, 473 ml|Gratis, Watsons, Rossmann, Trendyol
+CeraVe Airfoam Temizleyici Köpük|Temizleyici|150 ml, 250 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada
+CeraVe Nemlendirici Yüz Kremi|Nemlendirici|52 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada, Boyner
+CeraVe Nemlendirici Krem (Yüz & Vücut)|Nemlendirici|50 ml, 177 ml, 340 g, 454 g|Gratis, Watsons, Rossmann
+CeraVe Nemlendirici Losyon (Yüz & Vücut)|Nemlendirici|88 ml, 236 ml, 473 ml|Gratis, Watsons, Rossmann, Trendyol
+CeraVe Yağlanma Karşıtı Nemlendirici Yüz Kremi|Nemlendirici|52 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada
+CeraVe Gelişmiş Onarıcı Bakım Kremi|Nemlendirici|50 ml, 88 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada
+CeraVe Nemlendirici Yüz Kremi SPF 25|Güneş Kremi / Nemlendirici|52 ml|Gratis, Watsons, Rossmann, Trendyol
+CeraVe Nemlendirici Yüz Kremi SPF 30|Güneş Kremi / Nemlendirici|52 ml|Gratis, Watsons, Rossmann, Trendyol
+CeraVe Yüz Kremi SPF 50|Güneş Kremi|52 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada, Boyner, Beymen
+CeraVe Nemlendiren Hyalüronik Asit Serum|Serum|30 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada, Boyner
+CeraVe Yenileyici Retinol Serum|Serum|30 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada, Boyner, Beymen
+CeraVe Onarıcı ve Nemlendirici Göz Kremi|Göz Kremi|14 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada
+CeraVe Cilt Yenileyici Göz Kremi (Yeni Adı)|Göz Kremi|14 ml|Gratis, Watsons, Rossmann, Trendyol, Hepsiburada

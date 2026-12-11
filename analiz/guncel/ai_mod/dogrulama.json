@@ -1,0 +1,201 @@
+{
+ "eEi5fuS17BS4XbGBlrBm": {
+  "kategori": "uretimden_kalkti",
+  "neden": "Üretimden kalktı: The Ordinary resmi sitesinde artık yok; Türkiye mağazalarında da bulunamadı (Google AI Modu 'satışta' dedi ama doğrulanamadı)",
+  "gereken": "Uygulamada tutulsun mu?"
+ },
+ "RQKCD1BKwHYPKi38YaNE": {
+  "kategori": "uretimden_kalkti",
+  "neden": "Üretimden kalktı: The Ordinary resmi sitesinde artık yok; Türkiye mağazalarında da bulunamadı (Google AI Modu 'satışta' dedi ama doğrulanamadı)",
+  "gereken": "Uygulamada tutulsun mu?"
+ },
+ "HYIN9s4CuWVH2stccVtY": {
+  "kategori": "karar",
+  "neden": "Böyle bir The Ordinary ürünü hiç olmamış (resmi ürün listesinde yok, Google AI Modu da doğruluyor); kayıt hatalı olabilir",
+  "gereken": "Uygulamadan silinsin mi?"
+ },
+ "DaaPlQuxoPX8KLEKT0s5": {
+  "kategori": "kutulu",
+  "neden": "Satışta (Isntree resmi sitesi, Trendyol) ama bulunan fotoğraflarda ürün kutusunun önünde / kutuyla birlikte",
+  "gereken": "Kutusuz temiz fotoğraf"
+ },
+ "ccm9XSXDqjxUdvVaAyJR": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Spot Saver serisi 'Mugwort Calming' adını aldı (Google AI Modu + Isntree'nin diğer ürünleri); yeni adıyla da Türkiye'de ve resmi sitede temiz fotoğraf bulunamadı",
+  "gereken": "Yeni adıyla fotoğraf",
+  "eski_ad": "Isntree Spot Saver Mugwort Gauze Mask",
+  "yeni_ad": "Isntree Mugwort Calming Gauze Mask"
+ },
+ "9fQNM9cedYHrq1Y9QlrO": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Spot Saver serisi 'Mugwort Calming' adını aldı (Google AI Modu + Isntree'nin diğer ürünleri); yeni adıyla da Türkiye'de ve resmi sitede temiz fotoğraf bulunamadı",
+  "gereken": "Yeni adıyla fotoğraf",
+  "eski_ad": "Isntree Spot Saver Mugwort Toner Pads",
+  "yeni_ad": "Isntree Mugwort Calming Toner Pads"
+ },
+ "d2YAtSDDestr6WzNex83": {
+  "kategori": "suslu",
+  "neden": "Satışta (Trendyol JUMISO mağazası) ama bulunan fotoğrafların hepsi süslü (renkli zemin, sahne, birden çok ürün)",
+  "gereken": "Süssüz, beyaz zeminli fotoğraf"
+ },
+ "I4lEwN9jtM0gGyGSObpl": {
+  "kategori": "suslu",
+  "neden": "Satışta (Trendyol JUMISO mağazası) ama bulunan fotoğrafların hepsi süslü (renkli zemin, sahne, birden çok ürün)",
+  "gereken": "Süssüz, beyaz zeminli fotoğraf"
+ },
+ "zoDEAyOwFC82I8aAx0RB": {
+  "kategori": "diger",
+  "neden": "Satışta (JUMISO ABD resmi sitesi) ama tek temiz fotoğrafta ped şişenin önünü kapatıyor; Türkiye mağazalarında bulunamadı",
+  "gereken": "Ürünü tek başına gösteren fotoğraf"
+ },
+ "X1cF8b2CA7nulsP4yViu": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: yeni adı 'Urea 5% Face Cream' (JUMISO ABD resmi sitesi); orada yalnız tanıtım görselleri var, Türkiye'de satılmıyor",
+  "gereken": "Yeni adıyla temiz fotoğraf",
+  "eski_ad": "JUMISO Urea 5 Intensive Moisture Cream",
+  "yeni_ad": "JUMISO Urea 5% Face Cream"
+ },
+ "tCk8GUsnJFLeLz0tc0NO": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Avène Cold Cream vücut losyonu Avrupa'da 'Lotion Corporelle' (Vücut Sütü) adıyla satılıyor (Google AI Modu); Türkiye mağazalarında temiz fotoğrafı bulunamadı",
+  "gereken": "Yeni adıyla fotoğraf",
+  "eski_ad": "Avène Cold Cream Moisturizing Body Lotion",
+  "yeni_ad": "Avène Cold Cream Lotion Corporelle (Vücut Sütü)"
+ },
+ "fUwOZsx53wnCovq3gag6": {
+  "kategori": "zemin",
+  "neden": "Satışta (Janssen Cosmetics resmi sitesi, Almanya) ama Türkiye mağazalarında bulunamadı; resmi fotoğraflar gri zeminli",
+  "gereken": "Beyaz zeminli fotoğraf"
+ },
+ "JXpm45EPaDm2xZagXjGc": {
+  "kategori": "zemin",
+  "neden": "Satışta (Janssen Cosmetics resmi sitesi, Almanya) ama Türkiye mağazalarında bulunamadı; resmi fotoğraflar gri zeminli",
+  "gereken": "Beyaz zeminli fotoğraf"
+ },
+ "VQqql1jHT4ZnMjtW2rDm": {
+  "kategori": "zemin",
+  "neden": "Satışta (Janssen Cosmetics resmi sitesi, Almanya) ama Türkiye mağazalarında bulunamadı; resmi fotoğraflar gri zeminli",
+  "gereken": "Beyaz zeminli fotoğraf"
+ },
+ "za4OUZjy3zEVzxk98pJI": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: yeni adı 'Purifying Cleansing Gel'; Trendyol'da satışta ama fotoğraflarda ürün kutusunun önünde",
+  "gereken": "Yeni adıyla kutusuz fotoğraf",
+  "eski_ad": "Janssen Cosmetics Clarifying Cleansing Gel",
+  "yeni_ad": "Janssen Cosmetics Purifying Cleansing Gel"
+ },
+ "8Cd4mdjsDEwUW4FYPaPt": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: yeni adı 'Intense Clearing Mask'; Trendyol'da satışta ama fotoğraflarda ürün kutusunun önünde",
+  "gereken": "Yeni adıyla kutusuz fotoğraf",
+  "eski_ad": "Janssen Cosmetics Purifying Mask",
+  "yeni_ad": "Janssen Cosmetics Intense Clearing Mask"
+ },
+ "ibXXeUygmE2b0gYCv7TB": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Google AI Modu'na göre yeni adı 'Lifting & Recovery Cream'; yeni adıyla Türkiye mağazalarında bulunamadı",
+  "gereken": "Yeni adıyla fotoğraf",
+  "eski_ad": "Janssen Cosmetics Crema Lifting",
+  "yeni_ad": "Janssen Cosmetics Lifting & Recovery Cream"
+ },
+ "GIZfIkjCEbS6dmwHTKXh": {
+  "kategori": "kutulu",
+  "neden": "Satışta (Trendyol) ama bulunan fotoğraflarda ürün kutusunun önünde / kutuyla birlikte",
+  "gereken": "Kutusuz temiz fotoğraf"
+ },
+ "5Y4iVriGPgbrkmUHiW5b": {
+  "kategori": "kutulu",
+  "neden": "Satışta (Trendyol) ama bulunan fotoğraflarda ürün kutusunun önünde / kutuyla birlikte",
+  "gereken": "Kutusuz temiz fotoğraf"
+ },
+ "CCSYUVP3eB7dpHAlhrjJ": {
+  "kategori": "kutulu",
+  "neden": "Satışta (Trendyol) ama bulunan fotoğraflarda ürün kutusunun önünde / kutuyla birlikte",
+  "gereken": "Kutusuz temiz fotoğraf"
+ },
+ "bdW4F0uspgc08K2ZHgc4": {
+  "kategori": "suslu",
+  "neden": "Korendy'de listeli (şu an stokta yok) ama fotoğrafların hepsi süslü (sahne, birden çok ürün)",
+  "gereken": "Süssüz, beyaz zeminli fotoğraf"
+ },
+ "duHe68cpEW5OZgiGLd5p": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Fransa'da 'Photoderm Bronz Huile Sèche' adıyla satılıyor (Google AI Modu); Türkiye mağazalarında bulunamadı",
+  "gereken": "Yeni adıyla fotoğraf",
+  "eski_ad": "Bioderma Photoderm Bronz Dry Oil SPF30",
+  "yeni_ad": "Bioderma Photoderm Bronz Huile Sèche SPF30"
+ },
+ "oACqF9izTSFxIqHRO1qz": {
+  "kategori": "kopya",
+  "neden": "Aynı ürün uygulamada iki kez var: 'By Wishtrend Blue Oasis Aloe Hydrating Serum' kaydının fotoğrafı hazır (Trendyol'da satışta)",
+  "gereken": "Asıl kayıtla birleştirilebilir"
+ },
+ "dBDOnwfs3bwz1OpoopLY": {
+  "kategori": "yurt_disi",
+  "neden": "Türkiye'de Sevil'de listeli ama stokta yok ve ilanda ürün fotoğrafı yok; La Mer resmi siteleri otomatik erişime kapalı",
+  "gereken": "Yurt dışı resmi siteden"
+ },
+ "qg4PCZXzD7HRUKMz0M6B": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Cream Co. bütün serisini İngilizce adlarla yeniledi; markanın sitesinde (creamco.com.tr) bugünkü adı 'Moisturizer'. Bulunan bütün fotoğraflar süslü (krem lekesi, damla, yazı) — Gratis, Trendyol ve markanın sitesi kontrol edildi",
+  "gereken": "Yeni adıyla süssüz fotoğraf",
+  "eski_ad": "Cream Co. Cilt Tonu Eşitleyici Aydınlatıcı Su Bazlı Nemlendirici",
+  "yeni_ad": "Cream Co. Moisturizer"
+ },
+ "tjbSZOFBQKfBI3hdyD3u": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Cream Co. bütün serisini İngilizce adlarla yeniledi; markanın sitesinde (creamco.com.tr) bugünkü adı 'Cloud Moisturizer'. Bulunan bütün fotoğraflar süslü (krem lekesi, damla, yazı) — Gratis, Trendyol ve markanın sitesi kontrol edildi",
+  "gereken": "Yeni adıyla süssüz fotoğraf",
+  "eski_ad": "Cream Co. Hassas Ciltler İçin Yatıştırıcı Onarıcı Su Bazlı Nemlendirici",
+  "yeni_ad": "Cream Co. Cloud Moisturizer"
+ },
+ "ezkQZWKeTmuNHpBTBY4z": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Cream Co. bütün serisini İngilizce adlarla yeniledi; markanın sitesinde (creamco.com.tr) bugünkü adı 'Cloud Milk Serum'. Bulunan bütün fotoğraflar süslü (krem lekesi, damla, yazı) — Gratis, Trendyol ve markanın sitesi kontrol edildi",
+  "gereken": "Yeni adıyla süssüz fotoğraf",
+  "eski_ad": "Cream Co. Hassas Ciltler İçin Yatıştırıcı Onarıcı Bariyer Serum",
+  "yeni_ad": "Cream Co. Cloud Milk Serum"
+ },
+ "IMslmHnIC2Atw7QNsC9p": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Cream Co. bütün serisini İngilizce adlarla yeniledi; markanın sitesinde (creamco.com.tr) bugünkü adı 'Hyaluronic Acid & Peptide Serum'. Bulunan bütün fotoğraflar süslü (krem lekesi, damla, yazı) — Gratis, Trendyol ve markanın sitesi kontrol edildi",
+  "gereken": "Yeni adıyla süssüz fotoğraf",
+  "eski_ad": "Cream Co. Nemlendirici Dolgunlaştırıcı Canlandırıcı Serum (Peptit + HA)",
+  "yeni_ad": "Cream Co. Hyaluronic Acid & Peptide Serum"
+ },
+ "gyJYSPrbQar0H1OoL8j4": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Cream Co. bütün serisini İngilizce adlarla yeniledi; markanın sitesinde (creamco.com.tr) bugünkü adı 'Peptide Glow Eye Cream'. Bulunan bütün fotoğraflar süslü (krem lekesi, damla, yazı) — Gratis, Trendyol ve markanın sitesi kontrol edildi",
+  "gereken": "Yeni adıyla süssüz fotoğraf",
+  "eski_ad": "Cream Co. Koyu Halka Karşıtı Nemlendirici Canlandırıcı Göz Kremi",
+  "yeni_ad": "Cream Co. Peptide Glow Eye Cream"
+ },
+ "ktlYhEqJyMWf7VHvNNuo": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Cream Co. bütün serisini İngilizce adlarla yeniledi; markanın sitesinde (creamco.com.tr) bugünkü adı 'Hyaluronic Acid Glow Jelly Cleanser'. Bulunan bütün fotoğraflar süslü (krem lekesi, damla, yazı) — Gratis, Trendyol ve markanın sitesi kontrol edildi",
+  "gereken": "Yeni adıyla süssüz fotoğraf",
+  "eski_ad": "Cream Co. Canlandırıcı Nemlendirici Aydınlatıcı Jel Temizleyici",
+  "yeni_ad": "Cream Co. Hyaluronic Acid Glow Jelly Cleanser"
+ },
+ "4eQxRw17t9YWuvFb4pPQ": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Cream Co. bütün serisini İngilizce adlarla yeniledi; markanın sitesinde (creamco.com.tr) bugünkü adı 'Balm Cleanser'. Bulunan bütün fotoğraflar süslü (krem lekesi, damla, yazı) — Gratis, Trendyol ve markanın sitesi kontrol edildi",
+  "gereken": "Yeni adıyla süssüz fotoğraf",
+  "eski_ad": "Cream Co. Nemlendirici Canlandırıcı Aydınlatıcı Balm Temizleyici",
+  "yeni_ad": "Cream Co. Balm Cleanser"
+ },
+ "n5S3nQCuA3MsCBXS8BiZ": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Cream Co. bütün serisini İngilizce adlarla yeniledi; markanın sitesinde (creamco.com.tr) bugünkü adı 'Cream Cleanser'. Bulunan bütün fotoğraflar süslü (krem lekesi, damla, yazı) — Gratis, Trendyol ve markanın sitesi kontrol edildi",
+  "gereken": "Yeni adıyla süssüz fotoğraf",
+  "eski_ad": "Cream Co. Tek Adımda Çift Aşamalı Temizlik Sağlayan Krem Temizleyici",
+  "yeni_ad": "Cream Co. Cream Cleanser"
+ },
+ "WYFtuH2pz9WhMYkU0ut0": {
+  "kategori": "adi_degisti",
+  "neden": "Adı değişti: Cream Co. bütün serisini İngilizce adlarla yeniledi; markanın sitesinde (creamco.com.tr) bugünkü adı 'SOS Serum'. Bulunan bütün fotoğraflar süslü (krem lekesi, damla, yazı) — Gratis, Trendyol ve markanın sitesi kontrol edildi",
+  "gereken": "Yeni adıyla süssüz fotoğraf",
+  "eski_ad": "Cream Co. Akne & Leke Karşıtı Bariyer Onarıcı Yenileyici Serum (SOS Serum)",
+  "yeni_ad": "Cream Co. SOS Serum"
+ }
+}

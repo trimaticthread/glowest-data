@@ -1,0 +1,204 @@
+## charcoal 3
+  quickliner-for-eyes-intense-05-charcoal
+  take-the-day-off-charcoal-cleansing-balm-komur-temizleme-balsam-125ml
+  take-the-day-off-charcoal-cleansing-balm-komur-temizleme-balsam-30ml
+## komur 6
+  take-the-day-off-charcoal-cleansing-balm-komur-temizleme-balsam-125ml
+  take-the-day-off-charcoal-cleansing-balm-komur-temizleme-balsam-30ml
+  take-the-day-off-komur-makyaj-temizleme-balm-125-ml
+  take-the-day-off-komur-makyaj-temizleme-balm-30-ml
+  take-the-day-off-komur-makyaj-temizleme-balmi-125-ml
+  take-the-day-off-komur-makyaj-temizleme-balmi-30-ml
+## jelly 1
+  id-dramatically-dramatically-different-yagsiz-nemlendirici-jelly.html
+## booster 0
+  
+## fresh-press 0
+  
+## c-vitamin 0
+  
+## pep 2
+  pep-start-goz-kremi
+  pepstart-double-bubble-maske
+## pore 2
+  blackhead-solutions-7-day-deep-pore-cleanse-scrub-125-ml
+  blackhead-solutions-7-day-deep-pore-cleanse-scrub-peeling-125ml
+## smart-night 0
+  
+## night 16
+  cliniquesuper-rescue-antioxidant-night-moisturizer-oily-yagl-cilt-50ml
+  moisture-surge-overnight-mask-100-ml
+  moisture-surge-overnight-nem-maskesi-100-ml
+  quickliner-for-eyes-intense-midnight
+  repairwear-laser-focustm-night-line-smoothing-cream-gece-kremi
+  smart-clinical-repair-overnight-recovery-cream-mask-50ml-gece-kremi
+  super-rescue-antioxidant-night-moisturizer-nd-kuru-karma-cilt-50ml
+  super-rescue-antioxidant-night-moisturizer-vd-cok-kuru-cilt-50ml
+  superdefense-night-gece-kremi-cilt-tipi-1-2
+  superdefense-night-gece-kremi-cilt-tipi-3-4
+  superdefense-night-recovery-moisturizer-gece-kremi-50ml
+  superdefense-night-recovery-moisturizer-oily-gece-kremi-50ml
+  turnaround-overnight-radiance-moisturizer
+  youth-surge-night-combination-oily-50ml
+  youth-surge-night-dry-combination-50ml
+  youth-surge-night-very-dry-50ml
+## eye-cream-spf|goz.*spf|age-defense 5
+  age-defense-bb-cream-spf-30-02-40-ml
+  age-defense-bb-cream-spf-30-03-40-ml
+  age-defense-bb-cream-spf-30-04-40-ml
+  skin-supplies-age-defense-hydrator-30ml
+  superdefense-yaslanmay-onleyici-goz-bakm-kremi-spf-20-15-ml
+## cleansing-oil|temizleme-yag 0
+  
+## touch-base|primer 6
+  all-about-shadowtm-primer-for-eyes-goz-far
+  lash-building-primer-mascara-baz
+  superprimer-makyaj-baz-discolouration
+  superprimer-makyaj-baz-dullness
+  superprimer-makyaj-baz-redness
+  superprimer-makyaj-baz-universal-fa
+## turnaround 4
+  total-turnaround-instant-facial-5-minute-mask
+  turnaround-extra-radiance-renewer-serum-30ml
+  turnaround-extra-radiance-renewer-serum-50ml
+  turnaround-overnight-radiance-moisturizer
+## sculpt|revolum|resculpt 4
+  sculptwear-sklastrc-bakm-seti
+  sculptwear-sklastrc-ve-sekillendirici-maske-50ml
+  sculptwear-sklastrc-ve-sekillendirici-serum-30ml
+  sculptwear-sklastrc-ve-sekillendirici-serum-50ml
+## rich 8
+  all-about-eyes-rich-15ml-goz-cevresi-bakm
+  all-about-eyes-rich-yogun-goz-cevresi-bakim-kremi-15-ml
+  all-about-eyes-rich-yogun-goz-cevresi-bakim-kremi-30-ml-116322
+  all-about-eyes-rich-yogun-goz-cevresi-bakm-kremi-15-ml
+  all-about-eyes-rich-yogun-goz-cevresi-bakm-kremi-30-ml
+  all-about-eyes-riche-reduces-puffs-circles-goz-cevresi-bakm-kremi-15ml
+  all-about-eyes-riche-reduces-puffs-circles-goz-cevresi-bakm-kremi-30ml
+  smart-clinical-repair-krsklk-gorunumu-karst-rich-krem-50-ml
+## custom 0
+  
+## daily-defense|spf-20 5
+  even-better-moisturizer-spf-20-50ml
+  superdefense-spf-20-75-ml
+  superdefense-spf-20-dd-1-2-50-ml-kuru-karma-cilt
+  superdefense-spf-20-dd-3-4-50-ml-karma-yagl-cilt
+  superdefense-yaslanmay-onleyici-goz-bakm-kremi-spf-20-15-ml
+## lip 44
+  all-about-lips-12ml
+  all-about-shadow-single-glass-slipper
+  high-impact-lip-spf-15-after-party-27
+  high-impact-lip-spf-15-cider-berry-14
+  high-impact-lip-spf-15-citrus-rose-09
+  high-impact-lip-spf-15-coral-crush-10
+  high-impact-lip-spf-15-extreme-pink-19
+  high-impact-lip-spf-15-flamenco-13
+  high-impact-lip-spf-15-go-fig-05
+  high-impact-lip-spf-15-honey-blush-16
+  high-impact-lip-spf-15-in-a-nutshell-01
+  high-impact-lip-spf-15-magenta-rose-18
+  high-impact-lip-spf-15-metallic-sand-03
+  high-impact-lip-spf-15-nearly-violet-24
+  high-impact-lip-spf-15-nude-beach-02
+  high-impact-lip-spf-15-orange-burst-15
+  high-impact-lip-spf-15-pink-style-22
+  high-impact-lip-spf-15-plum-nude-28
+  high-impact-lip-spf-15-pure-posh-04
+  high-impact-lip-spf-15-red-y-to-wear-12
+  high-impact-lip-spf-15-rose-spectrum-20
+  high-impact-lip-spf-15-rosette-17
+  high-impact-lip-spf-15-rsvpink-23
+  high-impact-lip-spf-15-sassy-spice-07
+  high-impact-lip-spf-15-very-currant-25
+## body 6
+  body-tinted-lotion-125-ml
+  miraderm-clinique-juniper-body-lotion-100-ml
+  moisture-surge-body-hydrator-200-ml
+  moisture-surge-body-hydrator-nemlendirici-vucut-kremi-200ml
+  sparkle-skin-body-exfoliating-cream-250ml
+  sun-body-cream-spf-50-150ml
+## foam|kopuk 6
+  anti-blemish-cleansing-foam-125ml
+  anti-blemish-solutions-cleansing-foam-temizleyici-kopuk-125ml
+  anti-blemish-solutions-temizleyici-kopuk-125-ml
+  extra-gentle-cleansing-foam-hassas-yuz-temizleme-kopugu
+  foaming-facial-soap-yuz-temizleme-kopugu
+  rinse-off-foaming-cleanser-150ml
+## tonic|tonik 26
+  anti-blemish-solutions-arindirici-tonik-losyon-200-ml
+  anti-blemish-solutions-arndrc-tonik-losyon-200-ml
+  anti-blemish-solutions-arndrc-tonik-losyon-200ml
+  clarifying-lotion-2-487ml-tonik
+  clarifying-lotion-3-487ml-tonik
+  clarifying-lotion-arindirici-losyon-tonik-1-200-ml
+  clarifying-lotion-arindirici-losyon-tonik-1-400-ml-116321
+  clarifying-lotion-arindirici-losyon-tonik-10-400-ml
+  clarifying-lotion-arindirici-losyon-tonik-2-400-ml
+  clarifying-lotion-arindirici-losyon-tonik-3-200-ml-116320
+  clarifying-lotion-arindirici-losyon-tonik-3-400-ml
+  clarifying-lotion-arindirici-losyon-tonik-4-200-ml
+  clarifying-lotion-arindirici-losyon-tonik-4-400-ml-116319
+  clarifying-lotion-arndrc-losyon-tonik-1-0-200-ml
+  clarifying-lotion-arndrc-losyon-tonik-1-0-400-ml
+  clarifying-lotion-arndrc-losyon-tonik-1-200-ml
+  clarifying-lotion-arndrc-losyon-tonik-1-200ml
+  clarifying-lotion-arndrc-losyon-tonik-1-400-ml
+  clarifying-lotion-arndrc-losyon-tonik-2-200ml
+  clarifying-lotion-arndrc-losyon-tonik-2-400-ml
+  clarifying-lotion-arndrc-losyon-tonik-3-200-ml
+  clarifying-lotion-arndrc-losyon-tonik-3-200ml
+  clarifying-lotion-arndrc-losyon-tonik-3-400-ml
+  clarifying-lotion-arndrc-losyon-tonik-4-200-ml
+  clarifying-lotion-arndrc-losyon-tonik-4-200ml
+## scrub 4
+  7-day-scrub-arndrc-krem-peeling-100-ml
+  7-day-scrub-cream-arndrc-krem-peeling-100ml
+  blackhead-solutions-7-day-deep-pore-cleanse-scrub-125-ml
+  blackhead-solutions-7-day-deep-pore-cleanse-scrub-peeling-125ml
+## shave|tras|tiras 3
+  for-men-aloe-vera-ozlu-tiras-jeli-125-ml-119860
+  for-men-aloe-vera-ozlu-tras-jeli-125-ml
+  happy-for-men-tras-sonras-losyonu-100ml
+## hydro|lotion 60
+  anti-blemish-clarifying-lotion-200ml
+  body-tinted-lotion-125-ml
+  clarifying-lotion-1-0-200ml-arndrc-losyon
+  clarifying-lotion-1-0-400ml-arndrc-losyon
+  clarifying-lotion-1-200-ml
+  clarifying-lotion-1-400ml
+  clarifying-lotion-2-200ml
+  clarifying-lotion-2-400ml
+  clarifying-lotion-2-487ml-tonik
+  clarifying-lotion-3-200ml
+  clarifying-lotion-3-400ml
+  clarifying-lotion-3-487ml-tonik
+  clarifying-lotion-4-200ml
+  clarifying-lotion-4-400ml
+  clarifying-lotion-arindirici-losyon-tonik-1-200-ml
+  clarifying-lotion-arindirici-losyon-tonik-1-400-ml-116321
+  clarifying-lotion-arindirici-losyon-tonik-10-400-ml
+  clarifying-lotion-arindirici-losyon-tonik-2-400-ml
+  clarifying-lotion-arindirici-losyon-tonik-3-200-ml-116320
+  clarifying-lotion-arindirici-losyon-tonik-3-400-ml
+  clarifying-lotion-arindirici-losyon-tonik-4-200-ml
+  clarifying-lotion-arindirici-losyon-tonik-4-400-ml-116319
+  clarifying-lotion-arndrc-losyon-tonik-1-0-200-ml
+  clarifying-lotion-arndrc-losyon-tonik-1-0-400-ml
+  clarifying-lotion-arndrc-losyon-tonik-1-200-ml
+## powder|pudra-temiz 16
+  blushing-blushtm-powder-blush-allk
+  even-better-powder-makeup-spf-25-bare
+  even-better-powder-makeup-spf-25-coffee
+  even-better-powder-makeup-spf-25-honey-wheat
+  even-better-powder-makeup-spf-25-light-cream
+  even-better-powder-makeup-spf-25-tea
+  even-better-powder-makeup-spf-25-toasted-almon
+  stay-matte-sheer-pressed-powder-invisible
+  stay-matte-sheer-pressed-powder-stay-beige
+  stay-matte-sheer-pressed-powder-stay-buff
+  stay-matte-sheer-pressed-powder-stay-honey
+  stay-matte-sheer-pressed-powder-stay-neutral
+  super-powder-beige
+  super-powder-matte-beige
+  super-powder-matte-cream
+  super-powder-matte-honey

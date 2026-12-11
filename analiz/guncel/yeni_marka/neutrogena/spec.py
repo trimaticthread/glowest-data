@@ -1,0 +1,38 @@
+# -*- coding: utf-8 -*-
+# Neutrogena — 25.10.2026. Kaynak: Gratis / Rossmann stok (75), Watsons (uygulama tarayicisi), Trendyol Neutrogena ilanlari, AI Modu.
+MARKA = 'Neutrogena'
+MAGAZA = 'Gratis, Rossmann, Watsons, Trendyol'
+TY = {'kaynak': 'Trendyol (Neutrogena ilanı)'}
+KUTU = 'Satışta; Gratis, Rossmann, Watsons, Trendyol, Hepsiburada, Cosmetica ve resmi sitedeki bütün fotoğraflarda ürün kutusunun önünde ya da yanında yazı/şerit var'
+U = [
+    ('Neutrogena Hydro Boost Water Gel Nemlendirici', 'Nemlendirici', 'teslim', 'ec/Neu01_1_0.jpg', 'Yeni cam kavanoz ambalajı; yandaki şerit ve "50ml" etiketi kesildi', {'kaynak': 'Gratis', 'sayfa': 'https://www.gratis.com/gunluk-nemlendirici-kremler-spreyler/neutrogena-hydro-boost-water-gel-nemlendirici-normal-ciltler-icin-50-ml-p-10033574', 'kirp': 'orta+oto'}),
+    ('Neutrogena Hydro Boost Gel Cream Nemlendirici (Kuru Ciltler)', 'Nemlendirici', 'teslim', 'hb/Neu02_1_3.jpg', 'Ambalajda Türkçe "Jel Krem" yazıyor', {'kaynak': 'Hepsiburada', 'raf': 'Neutrogena Hydro Boost Gel Cream Kuru Ciltler İçin Nemlendirici 50 ml', 'sayfa': 'https://www.hepsiburada.com/neutrogena-hydro-boost-gel-cream-kuru-ciltler-icin-nemlendirici-50-ml-pm-HBC00005XK3HI'}),
+    ('Neutrogena Hydro Boost Jel Temizleyici', 'Temizleyici', 'teslim', 'a028', ''),
+    ('Neutrogena Hydro Boost Parfümsüz Jel Temizleyici', 'Temizleyici', 'teslim', 'a040', ''),
+    ('Neutrogena Hydro Boost Ultra Nemlendirici Serum', 'Serum', 'teslim', 'a020', ''),
+    ('Neutrogena Hydro Boost %10 Niasinamid Serum', 'Serum', 'teslim', 'a047', ''),
+    ('Neutrogena Hydro Boost SPF50 Güneş Koruyucu Nemlendirici', 'Güneş Kremi', 'teslim', 'a043', '', {'kirp': '0,0,1400,1350'}),
+    ('Neutrogena Hydro Boost Yorgunluk Karşıtı Göz Kremi', 'Göz Kremi', 'teslim', 'ty2/Neu08_1_1.jpg', 'Ambalajda Türkçe "Göz Kremi" yazıyor', {'kaynak': 'Trendyol', 'sayfa': 'https://www.trendyol.com/neutrogena/hydro-boost-yorgunluk-karsiti-goz-kremi-15-ml-p-2421885'}),
+    ('Neutrogena Hydro Boost Konsantre Nemlendirici Krem', 'Nemlendirici', 'teslim', 'ty2/Neu09_0_3.jpg', 'Kavanozda Almanca "Aqua Intensivpflege" yazıyor; Türkiye\'de (Trendyol Neutrogena ilanı, Watsons) bu ambalajla satılıyor', {'kaynak': 'Trendyol', 'sayfa': 'https://www.trendyol.com/neutrogena/hydro-boost-konsantre-nemlendirici-krem-50-ml-yogun-yuz-kremi-p-755177481'}),
+    ('Neutrogena Hydro Boost Hyaluronik Konsantre Serum', 'Serum', 'teslim', 'watsons/Neu10.png', 'Ambalajda Türkçe "Hiyalüronik Konsantre Serum" yazıyor', {'kaynak': 'Watsons', 'sayfa': 'https://www.watsons.com.tr/neutrogena-hydro-boost-hyaluronik-konsantre-serum-15-ml/p/BP_1314985'}),
+    ('Neutrogena Collagen Bank Nemlendirici Gece Kremi', 'Nemlendirici', 'teslim', 'rembg/Neu11.png', 'Kaynak görselde arkasındaki kutu yapay zekâyla (SAM) ayrıldı (beyaz zemin, kare)', {'kaynak': 'Gratis (yapay zekâyla temizlendi)'}),
+    ('Neutrogena Collagen Bank SPF30 Nemlendirici Gündüz Kremi', 'Nemlendirici', 'teslim', 'rembg/Neu12.png', 'Kaynak görselde arkasındaki kutu yapay zekâyla (SAM) ayrıldı (beyaz zemin, kare)', {'kaynak': 'Rossmann (yapay zekâyla temizlendi)'}),
+    ('Neutrogena Collagen Bank Canlandırıcı Jel Göz Kremi', 'Göz Kremi', 'teslim', 'rembg/Neu13.png', 'Kaynak görselde arkasındaki kutu yapay zekâyla (SAM) ayrıldı (beyaz zemin, kare)', {'kaynak': 'Rossmann (yapay zekâyla temizlendi)'}),
+    ('Neutrogena Ultra Sheer SPF50 Nemlendirici Yüz Güneş Kremi', 'Güneş Kremi', 'teslim', 'ty_i00.jpg', 'Ambalaj İngilizce/Fransızca etiketli (Invisible Cream Hydration)', dict(TY, raf='Neutrogena Ultra Sheer SPF50 Nemlendirici Yüz Güneş Kremi 50 ml', sayfa='https://www.watsons.com.tr/neutrogena-ultra-sheer-spf50-nemlendirici-yuz-gunes-kremi-50-ml/p/BP_1492064', magaza='Watsons, Trendyol')),
+    ('Neutrogena Ultra Sheer Yağlanma Karşıtı SPF50 Fluid Güneş Koruyucu', 'Güneş Kremi', 'teslim', 'a015', ''),
+    ('Neutrogena Ultra Sheer Yaşlanma Karşıtı SPF50 Yüz Güneş Kremi', 'Güneş Kremi', 'teslim', 'watsons/Neu16.png', 'Ambalaj İngilizce/Fransızca ("Age Shield"); Watsons Türkiye\'de bu ambalajla satılıyor', {'kaynak': 'Watsons', 'sayfa': 'https://www.watsons.com.tr/neutrogena-ultra-sheer-yaslanma-karsiti-spf50-yuz-gunes-kremi-50-ml/p/BP_1492078'}),
+    ('Neutrogena Retinol Boost Yaşlanma Karşıtı Serum', 'Serum', 'teslim', 'a038', 'Rossmann\'da "Retinal Boost" yazılmış'),
+    ('Neutrogena Retinol Boost Yaşlanma Karşıtı Gündüz Kremi SPF15', 'Nemlendirici', 'teslim', 'hb/Neu18_1_3.jpg', "Gündüz + gece kremi fotoğrafından yalnız gündüz kremi kesildi. Rossmann'da şu an stokta yok; Google AI Modu: satışta", {'kaynak': 'Hepsiburada', 'raf': 'Neutrogena Retinol Boost Gündüz Kremi SPF15 50 ml', 'sayfa': 'https://www.hepsiburada.com/neutrogena-retinol-boost-gunduz-kremi-antiaging-50-ml-neutrogena-retinol-boost-gece-kremi-antiaging-50-ml-pm-HBC00002WJE6V', 'kirp': '330,220,749,1280'}),
+    ('Neutrogena Retinol Boost Yaşlanma Karşıtı Göz Kremi', 'Göz Kremi', 'teslim', 'ty2/Neu19_1_1.jpg', '', {'kaynak': 'Trendyol', 'sayfa': 'https://www.trendyol.com/neutrogena/retinol-boost-yaslanma-karsiti-goz-kremi-p-364062904'}),
+    ('Neutrogena Skin Detox Serinletici Peeling Jel', 'Peeling', 'teslim', 'ty_k01.jpg', '', dict(TY, raf='Neutrogena Skin Detox Serinletici Peeling Jel 150 ml', sayfa='https://www.gratis.com/neutrogena-skin-detox-serinletici-peeling-jel-150-ml-p-10167525', magaza='Gratis, Watsons, Trendyol')),
+    ('Neutrogena Skin Detox Arındırıcı Kil Maskesi', 'Maske', 'teslim', 'hb/Neu21_0_1.jpg', 'Fotoğraf orta çözünürlükte (ürün ~570 px), yazılar okunuyor', {'kaynak': 'Hepsiburada', 'raf': 'Neutrogena Skin Detox Arındırıcı Kil Maskesi 150 ml', 'sayfa': 'https://www.hepsiburada.com/neutrogena-skin-detox-arindirici-kil-maskesi-150-ml-pm-HB00000IGM48'}),
+    ('Neutrogena Deep Clean Arındırıcı Yüz Temizleme Jeli', 'Temizleyici', 'teslim', 'a025', 'Yeni ambalajda adı "Arındırıcı Yüz Temizleme Jeli"'),
+    ('Neutrogena Deep Clean Arındırıcı Peeling Jel', 'Peeling', 'teslim', 'a010', 'Mağazada "Deep Clean Ferahlatıcı Peeling Jel"; yeni ambalajda "Arındırıcı Peeling Jel"'),
+    ('Neutrogena Soothing Clear Yatıştırıcı Yüz Temizleme Köpüğü', 'Temizleyici', 'teslim', 'a004', ''),
+    ('Neutrogena Canlandırıcı Yüz Temizleme Jeli (Pembe Greyfurt)', 'Temizleyici', 'teslim', 'hb/Neu25_0_1.jpg', 'SINIRDA: %0,5 salisilik asit, "lekelenmeye yatkın ciltler için" (Visibly Clear serisi). Yeni formül ambalajı', {'kaynak': 'Hepsiburada', 'raf': 'Neutrogena Canlandırıcı Yüz Temizleme Jeli 200 ml', 'sayfa': 'https://www.hepsiburada.com/neutrogena-canlandirici-yuz-temizleme-jeli-200-ml-pm-HBC0000AHGJXL'}),
+    ('Neutrogena Canlandırıcı Günlük Peeling Jel (Pembe Greyfurt)', 'Peeling', 'teslim', 'ty2/Neu26_0_0.jpg', 'SINIRDA: Visibly Clear serisi ("lekelenmeye eğilimli ciltler"). Yandaki şerit ve "150ml" etiketi kesildi', {'kaynak': 'Trendyol', 'sayfa': 'https://www.trendyol.com/neutrogena/pembe-greyfurt-canlandirici-gunluk-peeling-jel-150-ml-p-743783770', 'kirp': 'orta+oto'}),
+    ('Neutrogena Hydro Boost Gece Kremi', 'Nemlendirici', 'elendi', '', 'Satıştan kalkmış: Watsons sayfası kaldırılmış, Gratis/Rossmann\'da yok'),
+    ('Neutrogena Bright Boost serisi (jel krem, gece kremi, serum, SPF30 krem, peeling)', 'Nemlendirici', 'elendi', '', 'Satıştan kalkmış: zincir mağazalarda yok (yalnız eczane artığı); Google AI Modu da kalktı diyor'),
+    ('Neutrogena Hydro Boost / Skin Detox / Soothing Clear misel su ve makyaj temizleme ürünleri', 'Temizleyici', 'elendi', '', 'Kapsam dışı: makyaj temizleme suyu / misel su / mendil (Şeyma kuralı)'),
+    ('Neutrogena Sivilce Karşıtı / Visibly Clear siyah nokta ürünleri, sivilce bandı', 'Diğer', 'elendi', '', 'Kapsam dışı: akne ürünü (Şeyma kuralı)'),
+]

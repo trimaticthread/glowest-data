@@ -1,0 +1,803 @@
+[
+ {
+  "id": "eEi5fuS17BS4XbGBlrBm",
+  "marka": "The Ordinary",
+  "ad": "The Ordinary 100% Plant-Derived Hemi-Squalane",
+  "ai": "Satışta",
+  "yeni": "100% Plant-Derived Hemi-Squalane aynen devam",
+  "magaza": "Sephora, Trendyol, eczaneler",
+  "aranan": "The Ordinary 100% Plant-Derived Hemi-Squalane",
+  "yerel": []
+ },
+ {
+  "id": "RQKCD1BKwHYPKi38YaNE",
+  "marka": "The Ordinary",
+  "ad": "The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2%",
+  "ai": "Satışta",
+  "yeni": "Ascorbic Acid 8% + Alpha Arbutin 2% aynen devam",
+  "magaza": "Sephora, Trendyol, Dermoeczanem",
+  "aranan": "The Ordinary Ascorbic Acid 8% + Alpha Arbutin 2%",
+  "yerel": []
+ },
+ {
+  "id": "OEPf2Nu7ePf5tN2u3bDK",
+  "marka": "The Ordinary",
+  "ad": "The Ordinary Loopha Chalk Hand & Body Wash",
+  "ai": "Satışta",
+  "yeni": "Loopha Chalk Hand & Body Wash (LOoPHA alt markası)",
+  "magaza": "Trendyol, Sephora",
+  "aranan": "The Ordinary Loopha Chalk Hand & Body Wash",
+  "yerel": []
+ },
+ {
+  "id": "jAUkdAOCCXnm62rX9NCc",
+  "marka": "The Ordinary",
+  "ad": "The Ordinary Mandelic Acid 10% + Ha",
+  "ai": "Satışta",
+  "yeni": "Mandelic Acid 10% + HA aynen devam",
+  "magaza": "Sephora (635 TL), Trendyol, Dermoeczanem",
+  "aranan": "The Ordinary Mandelic Acid 10% + Ha",
+  "yerel": []
+ },
+ {
+  "id": "HYIN9s4CuWVH2stccVtY",
+  "marka": "The Ordinary",
+  "ad": "The Ordinary Whitening Cream SPF 35",
+  "ai": "Sahte",
+  "yeni": "Whitening Cream SPF 35 diye resmi ürün hiç olmamış",
+  "magaza": "-",
+  "aranan": "The Ordinary Whitening Cream SPF 35",
+  "yerel": [
+   "dermolist"
+  ]
+ },
+ {
+  "id": "3wJ0uPnoQf7AxWDyd4HF",
+  "marka": "Clinique",
+  "ad": "Clinique Even Better Clinical Dark Spot Corrector",
+  "ai": "Adı değişti",
+  "yeni": "Even Better Clinical Radical Dark Spot Corrector + Interrupter",
+  "magaza": "Sephora, Trendyol, Watsons",
+  "aranan": "Even Better Clinical Radical Dark Spot Corrector + Interrupter",
+  "yerel": []
+ },
+ {
+  "id": "G1Rr6fkPztXdAuSRfTXT",
+  "marka": "Clinique",
+  "ad": "Clinique Moisture Surge Hydrating Lotion",
+  "ai": "Satışta",
+  "yeni": "Moisture Surge Hydrating Lotion aynı adla (TR: Nemlendirici Etkili Losyon)",
+  "magaza": "Sephora, Trendyol, clinique.com.tr",
+  "aranan": "Clinique Moisture Surge Hydrating Lotion",
+  "yerel": []
+ },
+ {
+  "id": "uIBuKKSVwZHKOzmIW3mP",
+  "marka": "Clinique",
+  "ad": "Clinique Moisture Surge Lip",
+  "ai": "Adı değişti",
+  "yeni": "Moisture Surge Lip Hydro-Plump Treatment",
+  "magaza": "Sephora, Trendyol, Gratis",
+  "aranan": "Moisture Surge Lip Hydro-Plump Treatment",
+  "yerel": []
+ },
+ {
+  "id": "elEdNucNx3M0kszVNssy",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Age Perfect Cell Renewal Anti-aging Eye Cream Treatment",
+  "ai": "Adı değişti",
+  "yeni": "Age Perfect Cell Renew Illuminating Eye Cream",
+  "magaza": "Trendyol, Watsons, Gratis",
+  "aranan": "Age Perfect Cell Renew Illuminating Eye Cream",
+  "yerel": []
+ },
+ {
+  "id": "Q98zTpkZ26N8ui6EI2Eu",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Age Perfect Cell Renewal Midnight Eye Cream",
+  "ai": "Satışta",
+  "yeni": "Age Perfect Cell Renew Midnight Eye Cream",
+  "magaza": "Trendyol, Watsons, Gratis",
+  "aranan": "L'Oreal Age Perfect Cell Renewal Midnight Eye Cream",
+  "yerel": []
+ },
+ {
+  "id": "SRRlUiubKVkj505CEBNu",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Age Perfect Golden Age Day Cream",
+  "ai": "Adı değişti?",
+  "yeni": "Age Perfect Intense Gündüz Kremi (benzer ürün, aynı değil olabilir)",
+  "magaza": "Watsons, Trendyol, Gratis",
+  "aranan": "Age Perfect Intense Gündüz Kremi",
+  "yerel": []
+ },
+ {
+  "id": "2H04XQBzjHrw9UBRZr0h",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Age Perfect Golden Age Night Cream",
+  "ai": "Adı değişti?",
+  "yeni": "Age Perfect Intense Gece Kremi (benzer ürün)",
+  "magaza": "Watsons, Trendyol, Gratis",
+  "aranan": "Age Perfect Intense Gece Kremi",
+  "yerel": []
+ },
+ {
+  "id": "YQsftRC08ZMppoAVutee",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Crema Día FPS 30 Anti-manchas",
+  "ai": "Satışta (yurt dışı)",
+  "yeni": "Glycolic Bright Gündüz Kremi FPS 30",
+  "magaza": "?",
+  "aranan": "L'Oreal Crema Día FPS 30 Anti-manchas",
+  "yerel": []
+ },
+ {
+  "id": "9zt19DFwS0Rb4h6FJNBo",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Cuidado Diario Anti-fotoenvejecimiento Anti-brillo Tono Medio FPS 50+",
+  "ai": "Satışta (yurt dışı)",
+  "yeni": "UV Defender Anti-Brillo renkli",
+  "magaza": "?",
+  "aranan": "L'Oreal Cuidado Diario Anti-fotoenvejecimiento Anti-brillo Tono Medio FPS 50+",
+  "yerel": []
+ },
+ {
+  "id": "WRJQhXmJjzufrOGq2YBE",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Cuidado Diario Anti-fotoenvejecimiento Hidratación Intensa FPS 50+",
+  "ai": "Satışta (yurt dışı)",
+  "yeni": "UV Defender Hidratasyon",
+  "magaza": "?",
+  "aranan": "L'Oreal Cuidado Diario Anti-fotoenvejecimiento Hidratación Intensa FPS 50+",
+  "yerel": []
+ },
+ {
+  "id": "mk9XRxgjo3s95aIfrThi",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Gel Crema Anti-manchas Noche",
+  "ai": "Satışta (yurt dışı)",
+  "yeni": "Glycolic Bright Gece Kremi",
+  "magaza": "?",
+  "aranan": "L'Oreal Gel Crema Anti-manchas Noche",
+  "yerel": []
+ },
+ {
+  "id": "pWNjzBDCiyqW5S3qOB2I",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Gel De Limpieza Anti-manchas",
+  "ai": "Satışta (yurt dışı)",
+  "yeni": "Glycolic Bright temizleme jeli",
+  "magaza": "?",
+  "aranan": "L'Oreal Gel De Limpieza Anti-manchas",
+  "yerel": []
+ },
+ {
+  "id": "7XaV55CkUl54x4CXVprR",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Glycolic Bright Daily Face Wash",
+  "ai": "Satışta",
+  "yeni": "Glycolic Bright Günlük Temizleme Köpüğü",
+  "magaza": "Watsons?",
+  "aranan": "L'Oreal Glycolic Bright Daily Face Wash",
+  "yerel": []
+ },
+ {
+  "id": "HdlNUdhmNEQmhWaNYEVF",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Glycolic-bright 8% [melasyl+glycolic+niacinamide] Serum",
+  "ai": "Satışta",
+  "yeni": "Glycolic Bright Anti-Dark Spot Serum 8%",
+  "magaza": "Trendyol (ithalat)",
+  "aranan": "L'Oreal Glycolic-bright 8% [melasyl+glycolic+niacinamide] Serum",
+  "yerel": []
+ },
+ {
+  "id": "OzblzPQYhzL1WUD8pske",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Hidra Total 5 Cuidado Día Matificante",
+  "ai": "Benzer",
+  "yeni": "Nem Terapisi Matlaştırıcı (aynı ürün değil)",
+  "magaza": "-",
+  "aranan": "L'Oreal Hidra Total 5 Cuidado Día Matificante",
+  "yerel": []
+ },
+ {
+  "id": "6dms24p4xuiy3o7NnAh4",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Hidra5total Matificante",
+  "ai": "Benzer",
+  "yeni": "Nem Terapisi Matlaştırıcı (aynı ürün değil)",
+  "magaza": "-",
+  "aranan": "L'Oreal Hidra5total Matificante",
+  "yerel": []
+ },
+ {
+  "id": "jKydhPvnlyBf6g6IZzWH",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Hyaluron Expert Replumping Night Cream Mask",
+  "ai": "Satışta",
+  "yeni": "Hyaluron Uzmanı Gece Kremi Maskesi",
+  "magaza": "Watsons",
+  "aranan": "L'Oreal Hyaluron Expert Replumping Night Cream Mask",
+  "yerel": []
+ },
+ {
+  "id": "L1v0ckXLpcRLISLndbp5",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Hyaluron Expert Replumping Tissue Mark",
+  "ai": "Satışta",
+  "yeni": "Hyaluron Uzmanı Kağıt Yüz Maskesi",
+  "magaza": "Gratis, Watsons, Rossmann",
+  "aranan": "L'Oreal Hyaluron Expert Replumping Tissue Mark",
+  "yerel": []
+ },
+ {
+  "id": "IJxyna0gtgZIa7RmyyWB",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Hydra Energetic SPF 50",
+  "ai": "Satışta",
+  "yeni": "Men Expert Hydra Energetic SPF 50+ Invisible Fluid",
+  "magaza": "Trendyol, Gratis, Watsons",
+  "aranan": "L'Oreal Hydra Energetic SPF 50",
+  "yerel": [
+   "cosmetica"
+  ]
+ },
+ {
+  "id": "DvsJQAjaJvOINT09Kcj7",
+  "marka": "L'Oréal Paris",
+  "ad": "L'Oreal Hydra Total 5 Cuidado Día Humectante",
+  "ai": "Benzer",
+  "yeni": "Nem Terapisi (aynı ürün değil)",
+  "magaza": "-",
+  "aranan": "L'Oreal Hydra Total 5 Cuidado Día Humectante",
+  "yerel": []
+ },
+ {
+  "id": "DaaPlQuxoPX8KLEKT0s5",
+  "marka": "Isntree",
+  "ad": "Isntree Gim Pdrn Boosting Glow Pad",
+  "ai": "Satışta",
+  "yeni": "GIM PDRN Boosting Glow Pad",
+  "magaza": "Trendyol",
+  "aranan": "Isntree Gim Pdrn Boosting Glow Pad",
+  "yerel": []
+ },
+ {
+  "id": "n7eYFgvubXR0GKhf4zW1",
+  "marka": "Isntree",
+  "ad": "Isntree Hyper Vitamin C 30 Cream",
+  "ai": "Satışta",
+  "yeni": "Hyper Vitamin C 30 Cream",
+  "magaza": "Trendyol",
+  "aranan": "Isntree Hyper Vitamin C 30 Cream",
+  "yerel": []
+ },
+ {
+  "id": "09VZpQ8MXbLKXlHky6oQ",
+  "marka": "Isntree",
+  "ad": "Isntree Mugwort Calming Ampoule",
+  "ai": "Adı değişti",
+  "yeni": "Mugwort Calming Ampoule = eski Spot Saver Mugwort Ampoule",
+  "magaza": "Trendyol, eczaneler",
+  "aranan": "Mugwort Calming Ampoule = eski Spot Saver Mugwort Ampoule",
+  "yerel": []
+ },
+ {
+  "id": "uKQDCB33ItUVP4U6Vcco",
+  "marka": "Isntree",
+  "ad": "Isntree Onion Newpair Sunscreen",
+  "ai": "Satışta",
+  "yeni": "Onion Newpair Sunscreen",
+  "magaza": "Trendyol, eczaneler",
+  "aranan": "Isntree Onion Newpair Sunscreen",
+  "yerel": []
+ },
+ {
+  "id": "jFSMbOjsC34yB9nucPNm",
+  "marka": "Isntree",
+  "ad": "Isntree Real Mugwort Clay Mask",
+  "ai": "Adı değişti",
+  "yeni": "Real Mugwort Clay Mask -> Mugwort Calming Clay Mask",
+  "magaza": "Trendyol, eczaneler",
+  "aranan": "Mugwort Calming Clay Mask",
+  "yerel": []
+ },
+ {
+  "id": "ccm9XSXDqjxUdvVaAyJR",
+  "marka": "Isntree",
+  "ad": "Isntree Spot Saver Mugwort Gauze Mask",
+  "ai": "Adı değişti",
+  "yeni": "Spot Saver Mugwort Gauze Mask -> Mugwort Calming Gauze Mask",
+  "magaza": "Trendyol, Korendy",
+  "aranan": "Mugwort Calming Gauze Mask",
+  "yerel": []
+ },
+ {
+  "id": "DQgOA2PeDQ3BpQxIqonV",
+  "marka": "Isntree",
+  "ad": "Isntree Spot Saver Mugwort Powder Wash",
+  "ai": "Adı değişti",
+  "yeni": "Spot Saver Mugwort Powder Wash -> Mugwort Calming Powder Wash",
+  "magaza": "Trendyol, Korendy",
+  "aranan": "Mugwort Calming Powder Wash",
+  "yerel": []
+ },
+ {
+  "id": "9fQNM9cedYHrq1Y9QlrO",
+  "marka": "Isntree",
+  "ad": "Isntree Spot Saver Mugwort Toner Pads",
+  "ai": "Adı değişti",
+  "yeni": "Spot Saver Mugwort Toner Pads -> Mugwort Calming Toner Pads",
+  "magaza": "Trendyol, Korendy",
+  "aranan": "Mugwort Calming Toner Pads",
+  "yerel": []
+ },
+ {
+  "id": "CI8ime4XmqDc9vI1b3ZD",
+  "marka": "Isntree",
+  "ad": "Isntree Yam Root Milk Tone Up Sun Cream",
+  "ai": "Satışta",
+  "yeni": "Yam Root Milk Tone Up Sun Cream",
+  "magaza": "Trendyol, Flavus",
+  "aranan": "Isntree Yam Root Milk Tone Up Sun Cream",
+  "yerel": []
+ },
+ {
+  "id": "k7ASDgAEnvImtqW5CbAi",
+  "marka": "Isntree",
+  "ad": "Isntree Yam Root Milk Tone Up Sun Cream SPF 50+ Pa ++++",
+  "ai": "Satışta",
+  "yeni": "Yam Root Milk Tone Up Sun Cream SPF50+ (8 ile aynı)",
+  "magaza": "Trendyol, Flavus",
+  "aranan": "Isntree Yam Root Milk Tone Up Sun Cream SPF 50+ Pa ++++",
+  "yerel": []
+ },
+ {
+  "id": "3qaeKPLQMrdfvpVc8b3p",
+  "marka": "Isntree",
+  "ad": "Isntree Yam Root Vegan Milk Toner",
+  "ai": "Satışta",
+  "yeni": "Yam Root Vegan Milk Toner",
+  "magaza": "Trendyol, Korendy",
+  "aranan": "Isntree Yam Root Vegan Milk Toner",
+  "yerel": []
+ },
+ {
+  "id": "d2YAtSDDestr6WzNex83",
+  "marka": "JUMISO",
+  "ad": "JUMISO All Day Vitamin Glow Boost Facial Toner",
+  "ai": "Satışta",
+  "yeni": "All Day Vitamin Glow Boost Facial Toner",
+  "magaza": "Trendyol, Korendy",
+  "aranan": "JUMISO All Day Vitamin Glow Boost Facial Toner",
+  "yerel": []
+ },
+ {
+  "id": "wIPm9U9yuKXVmbWSBtKT",
+  "marka": "JUMISO",
+  "ad": "JUMISO All Day Vitamin Pure C 5.5 Glow Serum",
+  "ai": "Satışta",
+  "yeni": "All Day Vitamin Pure C 5.5 Glow Serum",
+  "magaza": "Trendyol, Korendy",
+  "aranan": "JUMISO All Day Vitamin Pure C 5.5 Glow Serum",
+  "yerel": []
+ },
+ {
+  "id": "zoDEAyOwFC82I8aAx0RB",
+  "marka": "JUMISO",
+  "ad": "JUMISO Blackhead Melting Softener",
+  "ai": "Satışta",
+  "yeni": "Blackhead Melting Softener",
+  "magaza": "Trendyol, Korendy",
+  "aranan": "JUMISO Blackhead Melting Softener",
+  "yerel": []
+ },
+ {
+  "id": "hRh7oRFaNvK06kl7m4lh",
+  "marka": "JUMISO",
+  "ad": "JUMISO Snail Ex Ultimate Boost Facial Essence",
+  "ai": "Satışta",
+  "yeni": "Snail Ex Ultimate Boost Facial Essence",
+  "magaza": "Trendyol, Korendy",
+  "aranan": "JUMISO Snail Ex Ultimate Boost Facial Essence",
+  "yerel": []
+ },
+ {
+  "id": "I4lEwN9jtM0gGyGSObpl",
+  "marka": "JUMISO",
+  "ad": "JUMISO Super Soothing Cica & Aloe Essence Toner",
+  "ai": "Satışta",
+  "yeni": "Super Soothing Cica & Aloe Essence Toner",
+  "magaza": "Trendyol, Korendy",
+  "aranan": "JUMISO Super Soothing Cica & Aloe Essence Toner",
+  "yerel": []
+ },
+ {
+  "id": "X1cF8b2CA7nulsP4yViu",
+  "marka": "JUMISO",
+  "ad": "JUMISO Urea 5 Intensive Moisture Cream",
+  "ai": "Satışta",
+  "yeni": "Urea 5 Intensive Moisture Cream",
+  "magaza": "Trendyol",
+  "aranan": "JUMISO Urea 5 Intensive Moisture Cream",
+  "yerel": []
+ },
+ {
+  "id": "Zbq1BFa0RVSWY6r4F1kj",
+  "marka": "Avène",
+  "ad": "Antirougeurs DAY Redness Relief Soothing Cream SPF25",
+  "ai": "Satışta",
+  "yeni": "Antirougeurs DAY Redness Relief SPF25",
+  "magaza": "Eczaneler, Trendyol",
+  "aranan": "Antirougeurs DAY Redness Relief Soothing Cream SPF25",
+  "yerel": []
+ },
+ {
+  "id": "WeHgA5gZnAxiOsmd0mFn",
+  "marka": "Avène",
+  "ad": "Antirougeurs Fort Relief Concentrate",
+  "ai": "Satışta",
+  "yeni": "Antirougeurs Fort Relief Concentrate",
+  "magaza": "Eczaneler, Trendyol",
+  "aranan": "Antirougeurs Fort Relief Concentrate",
+  "yerel": []
+ },
+ {
+  "id": "ZQRlO8rgUdeB6BL8ciuT",
+  "marka": "Avène",
+  "ad": "Cold Cream Lip Balm",
+  "ai": "Satışta",
+  "yeni": "Cold Cream Lip Balm",
+  "magaza": "Eczaneler, Trendyol",
+  "aranan": "Cold Cream Lip Balm",
+  "yerel": []
+ },
+ {
+  "id": "tCk8GUsnJFLeLz0tc0NO",
+  "marka": "Avène",
+  "ad": "Cold Cream Moisturizing Body Lotion",
+  "ai": "Adı değişti",
+  "yeni": "Cold Cream Moisturizing Body Lotion -> Cold Cream Lotion Corporelle (Vücut Sütü)",
+  "magaza": "Eczaneler, Trendyol",
+  "aranan": "Cold Cream Lotion Corporelle",
+  "yerel": []
+ },
+ {
+  "id": "5N4Ypuiw88KNfjJmYvC1",
+  "marka": "Avène",
+  "ad": "Gentle Hair and Body Wash",
+  "ai": "Satışta",
+  "yeni": "Gentle Hair and Body Wash",
+  "magaza": "Eczaneler, Trendyol",
+  "aranan": "Gentle Hair and Body Wash",
+  "yerel": []
+ },
+ {
+  "id": "HdPrfkfxPmHOEx13CxLe",
+  "marka": "Avène",
+  "ad": "Pediatrics Lotion SPF50+",
+  "ai": "Satışta",
+  "yeni": "Pediatrics Lotion SPF50+",
+  "magaza": "Eczaneler, Trendyol",
+  "aranan": "Pediatrics Lotion SPF50+",
+  "yerel": []
+ },
+ {
+  "id": "ifW92UL1c2vDDpiq9lUs",
+  "marka": "Avène",
+  "ad": "Very High Protection Emulsion SPF50+",
+  "ai": "Benzer",
+  "yeni": "Very High Protection Emulsion -> Cleanance Solaire / Ultra-Fluid (kesin değil)",
+  "magaza": "Eczaneler",
+  "aranan": "Very High Protection Emulsion SPF50+",
+  "yerel": []
+ },
+ {
+  "id": "fUwOZsx53wnCovq3gag6",
+  "marka": "Janssen Cosmetics",
+  "ad": "Janssen Cosmetics Azelaic Acid Serum",
+  "ai": "Satışta",
+  "yeni": "Azelaic Acid Serum",
+  "magaza": "Trendyol, eczaneler",
+  "aranan": "Janssen Cosmetics Azelaic Acid Serum",
+  "yerel": []
+ },
+ {
+  "id": "za4OUZjy3zEVzxk98pJI",
+  "marka": "Janssen Cosmetics",
+  "ad": "Janssen Cosmetics Clarifying Cleansing Gel",
+  "ai": "Adı değişti",
+  "yeni": "Clarifying Cleansing Gel -> Purifying Cleansing Gel",
+  "magaza": "Gratis, Trendyol",
+  "aranan": "Purifying Cleansing Gel",
+  "yerel": []
+ },
+ {
+  "id": "ibXXeUygmE2b0gYCv7TB",
+  "marka": "Janssen Cosmetics",
+  "ad": "Janssen Cosmetics Crema Lifting",
+  "ai": "Adı değişti",
+  "yeni": "Crema Lifting -> Lifting & Recovery Cream",
+  "magaza": "Gratis, Trendyol",
+  "aranan": "Lifting & Recovery Cream",
+  "yerel": []
+ },
+ {
+  "id": "GIZfIkjCEbS6dmwHTKXh",
+  "marka": "Janssen Cosmetics",
+  "ad": "Janssen Cosmetics Dry Skin Radiant Firming Tonic",
+  "ai": "Satışta",
+  "yeni": "Dry Skin Radiant Firming Tonic",
+  "magaza": "Gratis, Trendyol",
+  "aranan": "Janssen Cosmetics Dry Skin Radiant Firming Tonic",
+  "yerel": []
+ },
+ {
+  "id": "5Y4iVriGPgbrkmUHiW5b",
+  "marka": "Janssen Cosmetics",
+  "ad": "Janssen Cosmetics Microsilver Serum",
+  "ai": "Satışta",
+  "yeni": "Microsilver Serum",
+  "magaza": "Trendyol, eczaneler",
+  "aranan": "Janssen Cosmetics Microsilver Serum",
+  "yerel": []
+ },
+ {
+  "id": "8Cd4mdjsDEwUW4FYPaPt",
+  "marka": "Janssen Cosmetics",
+  "ad": "Janssen Cosmetics Purifying Mask",
+  "ai": "Adı değişti",
+  "yeni": "Purifying Mask -> Intense Clearing Mask",
+  "magaza": "Gratis, Trendyol",
+  "aranan": "Intense Clearing Mask",
+  "yerel": []
+ },
+ {
+  "id": "CCSYUVP3eB7dpHAlhrjJ",
+  "marka": "Janssen Cosmetics",
+  "ad": "Janssen Cosmetics Rich Eye Contour Cream",
+  "ai": "Satışta",
+  "yeni": "Rich Eye Contour Cream",
+  "magaza": "Gratis, Trendyol",
+  "aranan": "Janssen Cosmetics Rich Eye Contour Cream",
+  "yerel": []
+ },
+ {
+  "id": "JXpm45EPaDm2xZagXjGc",
+  "marka": "Janssen Cosmetics",
+  "ad": "Janssen Cosmetics Skin Contour Cream",
+  "ai": "Satışta",
+  "yeni": "Skin Contour Cream",
+  "magaza": "Trendyol, eczaneler",
+  "aranan": "Janssen Cosmetics Skin Contour Cream",
+  "yerel": []
+ },
+ {
+  "id": "VQqql1jHT4ZnMjtW2rDm",
+  "marka": "Janssen Cosmetics",
+  "ad": "Janssen Cosmetics Skin Refining Enzyme Peel",
+  "ai": "Satışta",
+  "yeni": "Skin Refining Enzyme Peel",
+  "magaza": "Trendyol, eczaneler",
+  "aranan": "Janssen Cosmetics Skin Refining Enzyme Peel",
+  "yerel": []
+ },
+ {
+  "id": "bdW4F0uspgc08K2ZHgc4",
+  "marka": "Barulab",
+  "ad": "Expert Repair Salve Cream",
+  "ai": "Satışta",
+  "yeni": "Barulab Expert Repair Salve Cream",
+  "magaza": "Korendy, Flavus",
+  "aranan": "Expert Repair Salve Cream",
+  "yerel": [
+   "Korendy:barulab-expert-repair-salve-cream-30ml"
+  ]
+ },
+ {
+  "id": "duHe68cpEW5OZgiGLd5p",
+  "marka": "Bioderma",
+  "ad": "Photoderm Bronz Dry Oil SPF30",
+  "ai": "Adı değişti",
+  "yeni": "Bioderma Photoderm Bronz Dry Oil SPF30 -> Photoderm Bronz Huile Sèche",
+  "magaza": "Watsons, Gratis",
+  "aranan": "Photoderm Bronz Huile Sèche",
+  "yerel": []
+ },
+ {
+  "id": "GH41gD2kdJF6LrMXei8u",
+  "marka": "By Wishtrend",
+  "ad": "Blue Oasis Aloe Hydrating Serum",
+  "ai": "Satışta",
+  "yeni": "By Wishtrend Blue Oasis Aloe Hydrating Serum",
+  "magaza": "Korendy, Trendyol",
+  "aranan": "Blue Oasis Aloe Hydrating Serum",
+  "yerel": []
+ },
+ {
+  "id": "O9V1q7tiV2NgzT811BjQ",
+  "marka": "Dr.Ceuracle",
+  "ad": "Pro Balance Biotics Cleansing Pad",
+  "ai": "Satışta",
+  "yeni": "Dr.Ceuracle Pro Balance Biotics Cleansing Pad",
+  "magaza": "Korendy, Trendyol",
+  "aranan": "Pro Balance Biotics Cleansing Pad",
+  "yerel": []
+ },
+ {
+  "id": "sQMzSFdqHwR7iWTlgXH5",
+  "marka": "Dr.Ceuracle",
+  "ad": "Tea Tree Purifine 70 Toner",
+  "ai": "Satışta",
+  "yeni": "Dr.Ceuracle Tea Tree Purifine 70 Toner",
+  "magaza": "Korendy, Trendyol",
+  "aranan": "Tea Tree Purifine 70 Toner",
+  "yerel": []
+ },
+ {
+  "id": "p1cOsmKm7iJrsNDOn7GS",
+  "marka": "Dr.Ceuracle",
+  "ad": "Tea Tree Purifine Essence",
+  "ai": "Satışta",
+  "yeni": "Dr.Ceuracle Tea Tree Purifine Essence",
+  "magaza": "Korendy, Trendyol",
+  "aranan": "Tea Tree Purifine Essence",
+  "yerel": []
+ },
+ {
+  "id": "9P1vbMgi6GucXDWA04Cb",
+  "marka": "Dr.Ceuracle",
+  "ad": "Vegan Aquarizing Hand Cream",
+  "ai": "Satışta",
+  "yeni": "Dr.Ceuracle Vegan Aquarizing Hand Cream",
+  "magaza": "Korendy, Trendyol",
+  "aranan": "Vegan Aquarizing Hand Cream",
+  "yerel": []
+ },
+ {
+  "id": "nEllp79K33UARo29vXpz",
+  "marka": "Frankly",
+  "ad": "Closer Rice Jelly Toner Pads",
+  "ai": "Satışta",
+  "yeni": "Frankly Closer Rice Jelly Toner Pads",
+  "magaza": "Trendyol",
+  "aranan": "Closer Rice Jelly Toner Pads",
+  "yerel": []
+ },
+ {
+  "id": "phE3JULRHL9U1Th6tzPz",
+  "marka": "Frankly",
+  "ad": "Pore Cleansing Oil",
+  "ai": "Satışta",
+  "yeni": "Frankly Pore Cleansing Oil",
+  "magaza": "Trendyol",
+  "aranan": "Pore Cleansing Oil",
+  "yerel": []
+ },
+ {
+  "id": "jklw9stpZ4YEPUxjdajn",
+  "marka": "Heliocare",
+  "ad": "Heliocare Advanced Cream SPF 50",
+  "ai": "Satışta",
+  "yeni": "Heliocare Advanced Cream SPF 50",
+  "magaza": "Eczaneler, Trendyol",
+  "aranan": "Heliocare Advanced Cream SPF 50",
+  "yerel": []
+ },
+ {
+  "id": "ImMTnOK8eyVnnVvImB04",
+  "marka": "I'm From",
+  "ad": "Honey Lip Balm",
+  "ai": "Satışta",
+  "yeni": "I'm From Honey Lip Balm",
+  "magaza": "Korendy, Trendyol",
+  "aranan": "Honey Lip Balm",
+  "yerel": [
+   "dermokozmetika",
+   "sevil"
+  ]
+ },
+ {
+  "id": "jfmxYCO9JSThClibNI5b",
+  "marka": "I'm From",
+  "ad": "Pear Serum",
+  "ai": "Satışta",
+  "yeni": "I'm From Pear Serum",
+  "magaza": "Korendy, Trendyol",
+  "aranan": "Pear Serum",
+  "yerel": []
+ },
+ {
+  "id": "sl9xADTVCiL04RqvvmqX",
+  "marka": "I'm From",
+  "ad": "Pear Soothing Pad",
+  "ai": "Satışta",
+  "yeni": "I'm From Pear Soothing Pad",
+  "magaza": "Korendy, Trendyol",
+  "aranan": "Pear Soothing Pad",
+  "yerel": []
+ },
+ {
+  "id": "dBDOnwfs3bwz1OpoopLY",
+  "marka": "La Mer",
+  "ad": "La Mer Hydrating Illuminator",
+  "ai": "Satışta",
+  "yeni": "La Mer Hydrating Illuminator",
+  "magaza": "Sephora, Beymen",
+  "aranan": "La Mer Hydrating Illuminator",
+  "yerel": [
+   "sevil"
+  ]
+ },
+ {
+  "id": "sHKwSf1PFY5c2eDiJ7Aj",
+  "marka": "La Mer",
+  "ad": "La Mer La Lotion Exfoliante",
+  "ai": "Adı değişti",
+  "yeni": "La Mer La Lotion Exfoliante -> The Resurfacing Treatment",
+  "magaza": "Sephora, Beymen",
+  "aranan": "The Resurfacing Treatment",
+  "yerel": []
+ },
+ {
+  "id": "PyWFOn0MtjeV3bpipNVS",
+  "marka": "La Mer",
+  "ad": "La Mer Supreme Natural Lift",
+  "ai": "Satışta",
+  "yeni": "La Mer Supreme Natural Lift",
+  "magaza": "Amazon TR",
+  "aranan": "La Mer Supreme Natural Lift",
+  "yerel": []
+ },
+ {
+  "id": "QJjvIiv3uIb2grxRVz7I",
+  "marka": "mixsoon",
+  "ad": "Pore Tory Clay Pack",
+  "ai": "Satışta",
+  "yeni": "mixsoon Pore Tory Clay Pack",
+  "magaza": "Watsons, Trendyol",
+  "aranan": "Pore Tory Clay Pack",
+  "yerel": []
+ },
+ {
+  "id": "MOO4FLFJMSAWVorCsOA8",
+  "marka": "Murad",
+  "ad": "Murad SPF Resurgence: Anti-ageing Moisture Broad Spectrum SPF30",
+  "ai": "Adı değişti?",
+  "yeni": "Murad SPF Resurgence -> Resurgence Retinol Youth Renewal (kesin değil)",
+  "magaza": "Trendyol",
+  "aranan": "Resurgence Retinol Youth Renewal",
+  "yerel": []
+ },
+ {
+  "id": "shNlRBhxg76jAabpJB7j",
+  "marka": "Pure Beauty",
+  "ad": "Cica Soothe Cream",
+  "ai": "Satışta",
+  "yeni": "Pure Beauty Cica Soothe Cream",
+  "magaza": "Watsons",
+  "aranan": "Cica Soothe Cream",
+  "yerel": []
+ },
+ {
+  "id": "yPHwMFfl8PrQjEZIFpG8",
+  "marka": "Rovectin",
+  "ad": "Intense Panthenol Body Cream",
+  "ai": "Adı değişti?",
+  "yeni": "Rovectin Intense Panthenol Body Cream -> Biome Trend Intensive Cream (kesin değil)",
+  "magaza": "Watsons, Trendyol",
+  "aranan": "Biome Trend Intensive Cream",
+  "yerel": []
+ },
+ {
+  "id": "sXKlmHFZzU8PnyELL3lX",
+  "marka": "Tiam",
+  "ad": "Vita C Source",
+  "ai": "Adı değişti",
+  "yeni": "Tiam Vita C Source -> My Signature C Source",
+  "magaza": "Trendyol",
+  "aranan": "My Signature C Source",
+  "yerel": []
+ }
+]

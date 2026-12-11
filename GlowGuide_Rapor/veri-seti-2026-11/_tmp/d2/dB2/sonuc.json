@@ -1,0 +1,357 @@
+[
+ {
+  "kimlik": "XTaxTgykJLAbnKzsUPUJ",
+  "is": "duzelt:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "janssen-cosmetics.com.tr, Trendyol (2 arama), Hepsiburada, Dermoeczanem, web araması",
+  "not": "TR'de 7x2 ml kutu ilanı bulunamadı. Distribütör sitesinde (product_id=298) 'ANTI-WRINKLE BOOSTER OLGUN CİLTLER 2ML' tek ampul 255,00 TL (Ex Tax 255,00 TL, asgari 3 adet) — kayıttaki fiyat tek ampul. TR'de görülen paketler: Hepsiburada 'Janssen Cosmetic Lifting Effect Instant Anti Wrinkle Booster' 3x2 ml 775 TL, 6x2 ml 1.499 TL, 10x2 ml 2.650 TL, 25x2 ml 6.250 TL; 'Anti-Wrinkle Booster Ampul 3'lü Set' 755 TL; MUJGAN 5x2 ml 2.050,47 TL; Trendyol 25x2 ml 6.750 TL. 7'li yok. Not: katalog fotoğrafı tek 2 ml ampul gösteriyor; hacim tek ampule ya da başka pakete çevrilirse yukarıdaki fiyatlardan biri kullanılabilir (karar koordinatörde)."
+ },
+ {
+  "kimlik": "mxQeDHLPZTDfOq7k2euJ",
+  "is": "duzelt:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Trendyol (2 arama), Hepsiburada, Dermoeczanem, web araması",
+  "not": "TR'de Hyaluron Fluid 7x2 ml kutu ilanı bulunamadı. Görülen paketler: Hepsiburada 'Janssen Hyaluron Fluid Ampul 2Ml' 300 TL; 'Hyaluron Fluid Demanding Skin' 3x2 ml 775 TL, 6x2 ml 1.499 TL, 10x2 ml 2.650 TL, 25x2 ml 5.999 TL; Trendyol 3'lü set 749 TL, tekli 2 ml 345 TL. 7'li yok; kayıttaki 255 TL distribütör tek ampul (KDV hariç). Hacim değişirse bu fiyatlardan biri kullanılabilir (karar koordinatörde)."
+ },
+ {
+  "kimlik": "9GKrvKIWa3oOgSl7tRCe",
+  "is": "duzelt:fiyat+icerik",
+  "durum": "KISMEN",
+  "degisiklikler": [
+   {
+    "alan": "inci",
+    "eski": "Caprylic/Capric Triglyceride, Fructose, Peg-7 Glyceryl Cocoate, Limnanthes Alba (Meadowfoam) Seed Oil, ... (eski Replenishing listesi, Phenoxyethanol yok)",
+    "yeni": "Caprylic/Capric Triglyceride, Fructose, Peg-7 Glyceryl Cocoate, Stearalkonium Hectorite, Limnanthes Alba (Meadowfoam) Seed Oil, Propylene Glycol Dicaprylate/Dicaprate, Euphorbia Cerifera (Candelilla) Wax\\Candelilla Cera\\Cire De Candelilla, Jojoba Esters, Propylene Carbonate, Mangifera Indica (Mango) Seed Butter, Theobroma Grandiflorum Seed Butter, Tocopherol, Algae (Seaweed) Extract, Sesamum Indicum (Sesame) Seed Oil, Medicago Sativa (Alfalfa) Seed Powder, Helianthus Annuus (Sunflower) Seedcake, Prunus Amygdalus Dulcis (Sweet Almond) Seed Meal, Eucalyptus Globulus (Eucalyptus) Leaf Oil, Sodium Gluconate, Copper Gluconate, Calcium Gluconate, Magnesium Gluconate, Zinc Gluconate, Tocopheryl Succinate, Niacin, Sesamum Indicum (Sesame) Seed Powder, Water\\Aqua\\Eau, Honey\\Mel\\Miel, Diamond Powder, Camelina Sativa Seed Oil, Macrocystis Pyrifera (Kelp) Extract, Spirulina Platensis (Algae) Powder, Glycerin, Mineral Oil\\Paraffinum Liquidum\\Huile Minerale, Sea Salt\\Maris Sal\\Sel Marin, Salicornia Herbacea Extract, Hydrogenated Vegetable Oil, Molasses Extract\\Saccharum Officinarum\\Extrait De Melasse, Olea Europaea (Olive) Fruit Oil, Hippophae Rhamnoides Oil, Beta-Carotene, Acetyl Glucosamine, Yeast Extract\\Faex\\Extrait De Levure, Vegetable Oil\\Olus\\Huile Vegetale, Tetrahexyldecyl Ascorbate, Butylene Glycol, Silica, Fragrance (Parfum), Bht, Benzyl Benzoate, Linalool, Limonene, Phenoxyethanol",
+    "kaynak_url": "https://www.mecca.com/en-au/la-mer/the-renewal-oilexfoliator-I-065636/",
+    "not": "MECCA (Avustralya, yetkili La Mer satıcısı) 'The Renewal Oil Exfoliator 100mL' sayfasının Ingredients bölümünden. Resmi cremedelamer.com/.co.uk tarayıcıda ve WebFetch'te açılmadı (403); incidecoder'da Renewal Oil Exfoliator yok. Kayıttaki liste Phenoxyethanol, Acetyl Glucosamine, Molasses, Benzyl Benzoate içermiyor, sıralaması farklı — eski formül."
+   },
+   {
+    "alan": "inci_url",
+    "eski": "https://www.cremedelamer.com/product/20180/52336/face/cleansers-and-toners/the-renewal-oil-exfoliator",
+    "yeni": "https://www.mecca.com/en-au/la-mer/the-renewal-oilexfoliator-I-065636/",
+    "kaynak_url": "https://www.mecca.com/en-au/la-mer/the-renewal-oilexfoliator-I-065636/",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "Hepsiburada (ilan + arama), Trendyol, Beymen, web araması (TL), cremedelamer.com/.co.uk (açılmadı), Sephora UK/John Lewis (açılmadı), lookfantastic (liste yok), faces.sa (liste yok), incidecoder, MECCA",
+  "not": "Fiyat değiştirilmedi: TR'de tek aktif ilan Hepsiburada PASSİONİS GROUP 'La Mer Renewal Oil Exfoliator 100ML Jel Peeling' (https://www.hepsiburada.com/x-pm-HBC000082JFW6), bugün de 45.789 TL liste (sepette 41.210,10 TL), stokta (20 adetten az); Hepsiburada aramasında başka satıcı yok. Trendyol ve Beymen'de ürün yok. Fiyat UK £110-120 düzeyine göre çok yüksek, muhtemelen satıcı hatası ama sayfadaki fiyat bu; başka TR ilanı bulunamadı. Fotoğraf 'The Renewal Oil Exfoliator' tüpü ile aynı."
+ },
+ {
+  "kimlik": "VabxmhffsygcLaNrEkep",
+  "is": "duzelt:fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "2365",
+    "yeni": "BULUNAMADI",
+    "kaynak_url": "https://www.sevil.com.tr/la-mer-the-brilliance-serum-30ml.html",
+    "not": "Sevil sayfası bugün 'Stokta yok / stoğa gelince beni bilgilendir', görünür fiyat yok; 2365 yalnız sayfanın JSON-LD'sinde (eski). Stoksuz ilan fiyatı sayılmaz (talimat kural 3)."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "Sevil Parfümeri",
+    "yeni": "Sevil Parfümeri",
+    "kaynak_url": "https://www.sevil.com.tr/la-mer-the-brilliance-serum-30ml.html",
+    "not": "ilan sayfası (stoksuz)"
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://www.sevil.com.tr/la-mer-the-brilliance-serum-30ml.html",
+    "yeni": "https://www.sevil.com.tr/la-mer-the-brilliance-serum-30ml.html",
+    "kaynak_url": "https://www.sevil.com.tr/la-mer-the-brilliance-serum-30ml.html",
+    "not": "değişmedi"
+   }
+  ],
+  "aranan_yerler": "Sevil, Trendyol, Hepsiburada, Beymen (La Mer listesi)",
+  "not": "TR'de aktif fiyatlı ilan yok; Trendyol 'bulunamadı', Hepsiburada aramasında La Mer Brilliance yok, Beymen La Mer listesinde yok. Durum COZULDU = şüpheli 2365 TL kaldırıldı; gerçek fiyat bulunamadı."
+ },
+ {
+  "kimlik": "dODTFMQRgF0kch12dIWL",
+  "is": "duzelt:fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "2150",
+    "yeni": "BULUNAMADI",
+    "kaynak_url": "https://www.sevil.com.tr/la-mer-the-cleansing-oil-200ml-temizleyici.html",
+    "not": "Sevil sayfası bugün 'Stokta yok', görünür fiyat yok (2150 eski yapısal veri). Altuğ (https://www.altug.com.tr/the-cleansing-oil-200ml-5260, stok kodu 747930040323) ₺1.880,00 / ₺1.692,00 ama 'Ürün stoklarımızda kalmamıştır' — o da stoksuz/eski fiyat."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "Sevil Parfümeri",
+    "yeni": "Sevil Parfümeri",
+    "kaynak_url": "https://www.sevil.com.tr/la-mer-the-cleansing-oil-200ml-temizleyici.html",
+    "not": "ilan sayfası (stoksuz)"
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://www.sevil.com.tr/la-mer-the-cleansing-oil-200ml-temizleyici.html",
+    "yeni": "https://www.sevil.com.tr/la-mer-the-cleansing-oil-200ml-temizleyici.html",
+    "kaynak_url": "https://www.sevil.com.tr/la-mer-the-cleansing-oil-200ml-temizleyici.html",
+    "not": "değişmedi"
+   }
+  ],
+  "aranan_yerler": "Sevil, Altuğ, Trendyol, Hepsiburada, Beymen (La Mer listesi: yalnız Cleansing Foam ve Micellar Water)",
+  "not": "TR'de aktif fiyatlı ilan yok; şüpheli 2150 TL kaldırıldı, gerçek fiyat bulunamadı."
+ },
+ {
+  "kimlik": "xmZyb8ApLH6xWBqOXUy1",
+  "is": "duzelt:fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "1499.90",
+    "yeni": "1649",
+    "kaynak_url": "https://www.trendyol.com/la-roche-posay/effaclar-duo-spf30-nemlendirici-krem-40-ml-p-888171557",
+    "not": "Trendyol 'La Roche Posay Effaclar Duo (+) SPF30 Nemlendirici Krem 40 ml', satıcı SA&SA, liste 1.649 TL (sepette %1 indirimle 1.632,51 TL), Sepete Ekle aktif. laroche-posay.com.tr Duo+ SPF30 sayfasında fiyat yok (satış yok)."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "Dermoeczanem",
+    "yeni": "Trendyol (SA&SA)",
+    "kaynak_url": "https://www.trendyol.com/la-roche-posay/effaclar-duo-spf30-nemlendirici-krem-40-ml-p-888171557",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://www.dermoeczanem.com/la-roche-posay-effaclar-duo-m-spf30-yagli-ve-akneye-egilimli-ciltler-icin-yuz-bakim-kremi-40-ml",
+    "yeni": "https://www.trendyol.com/la-roche-posay/effaclar-duo-spf30-nemlendirici-krem-40-ml-p-888171557",
+    "kaynak_url": "https://www.trendyol.com/la-roche-posay/effaclar-duo-spf30-nemlendirici-krem-40-ml-p-888171557",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "laroche-posay.com.tr (fiyat yok), Trendyol, Dermoeczanem (arama sonuç vermedi)",
+  "not": "Eski fiyat Duo+M sayfasındandı (farklı formül). Trendyol'da Duo(+) SPF30 40 ml ilanları 1.649-2.650 TL arası değişiyor (ör. 1.756,95; 1.799; 2.053,95; 2.650 TL); en düşük liste fiyatlı aktif ilan alındı."
+ },
+ {
+  "kimlik": "nBN58PmFqYjs4sq1vlfS",
+  "is": "duzelt:fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "500.00",
+    "yeni": "599",
+    "kaynak_url": "https://www.trendyol.com/holika-holika/96-aloe-nemlendirici-jel-250-ml-p-949379285",
+    "not": "Trendyol 'Holika Holika %96 Aloe Nemlendirici Jel 250 ml', satıcı Recete (Hedef Dağıtım Kozmetik), 599 TL, Sepete Ekle aktif. İlan görselinde '96' yazılı yeni (Hydro Formula) şişe, setteki fotoğrafla aynı."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "Korendy",
+    "yeni": "Trendyol (Recete)",
+    "kaynak_url": "https://www.trendyol.com/holika-holika/96-aloe-nemlendirici-jel-250-ml-p-949379285",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://www.korendy.com.tr/products/holika-holika-aloe-96-soothing-gel",
+    "yeni": "https://www.trendyol.com/holika-holika/96-aloe-nemlendirici-jel-250-ml-p-949379285",
+    "kaynak_url": "https://www.trendyol.com/holika-holika/96-aloe-nemlendirici-jel-250-ml-p-949379285",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "Trendyol",
+  "not": "Trendyol aramasında 250 ml %96 ilanı tek; diğerleri 55 ml (299 TL) ve 23 ml jelly mask. İlan açıklamasında 'Hydro Formula' sözcüğü yok, ama ad %96 ve görsel 96% şişe; eski 99% ürün değil."
+ },
+ {
+  "kimlik": "YENI-frudia-25",
+  "is": "duzelt:fiyat+icerik",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "39.95",
+    "yeni": "299",
+    "kaynak_url": "https://www.trendyol.com/frudia/my-orchard-temizleme-kopugu-acai-uzum-120-ml-p-871188466",
+    "not": "Trendyol 'Frudia My Orchard Temizleme Köpüğü Acai Üzüm 120 ml', satıcı Beyaz Natural, 299 TL, Sepete Ekle aktif ('Son 1 Ürün'). Görsel: mor 'My Orchard Mochi Cleansing Foam Acai Berry' tüpü, fotoğrafla aynı. Watsons sayfası bugün 'STOKTA YOK / Gelince Haber Ver' (39,95 TL), stoksuz ilan fiyat sayılmaz. Diğer ilan: Trendyol 'My Orchard Mochi Temizleme Köpüğü #acai Berry 120 ml' 345 TL (https://www.trendyol.com/frudia/my-orchard-mochi-temizleme-kopugu-acai-berry-frudia-120-ml-p-729981766)."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "Watsons",
+    "yeni": "Trendyol (Beyaz Natural)",
+    "kaynak_url": "https://www.trendyol.com/frudia/my-orchard-temizleme-kopugu-acai-uzum-120-ml-p-871188466",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "https://www.watsons.com.tr/frudia-my-orchard-temizleme-kopugu-acai-uzum-120-ml/p/BP_1390676",
+    "yeni": "https://www.trendyol.com/frudia/my-orchard-temizleme-kopugu-acai-uzum-120-ml-p-871188466",
+    "kaynak_url": "https://www.trendyol.com/frudia/my-orchard-temizleme-kopugu-acai-uzum-120-ml-p-871188466",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "Watsons (ilan, INCI), Trendyol, skinsort (karşılaştırma), web araması (resmi INCI)",
+  "not": "INCI değiştirilmedi: kayıttaki liste Watsons Açai Üzüm 120 ml sayfasındaki 'Ürün İçerik Bilgisi' ile bugün harfiyen aynı (sayfada yeniden okundu). Frudia resmi sitesinde ürün yok; INCI kaynak sırasında büyük TR satıcı sayfası (Watsons) incidecoder/skinsort'tan önce gelir. Skinsort Acai Berry sayfası 41 bileşen gösteriyor ve sıralaması biraz farklı (Palmitic, Stearic, Myristic, Glycerin) — AB/başka parti farkı olabilir; emin değilim."
+ },
+ {
+  "kimlik": "vpcvZcA34V5ac0FRdRFV",
+  "is": "eksik:fiyat",
+  "durum": "COZULDU",
+  "degisiklikler": [
+   {
+    "alan": "fiyat_tl",
+    "eski": "",
+    "yeni": "179",
+    "kaynak_url": "https://www.trendyol.com/l-oreal-paris/men-expert-total-clean-dus-jeli-300-ml-p-127664859",
+    "not": "Trendyol 'L'Oreal Paris Men Expert Total Clean Duş Jeli 300 ml', satıcı L'Oreal (resmi mağaza, SALDOS Ticaret A.Ş.), 179 TL, Sepete Ekle aktif. İlan görseli fotoğraftakiyle aynı: XL Boy 300 ml, 'Total Clean Karbon İçeren Komple Etkili Duş Jeli 5'i 1 Arada'."
+   },
+   {
+    "alan": "fiyat_satici",
+    "eski": "",
+    "yeni": "Trendyol (L'Oreal resmi mağaza)",
+    "kaynak_url": "https://www.trendyol.com/l-oreal-paris/men-expert-total-clean-dus-jeli-300-ml-p-127664859",
+    "not": ""
+   },
+   {
+    "alan": "fiyat_url",
+    "eski": "",
+    "yeni": "https://www.trendyol.com/l-oreal-paris/men-expert-total-clean-dus-jeli-300-ml-p-127664859",
+    "kaynak_url": "https://www.trendyol.com/l-oreal-paris/men-expert-total-clean-dus-jeli-300-ml-p-127664859",
+    "not": ""
+   }
+  ],
+  "aranan_yerler": "Trendyol",
+  "not": "Ayrıca 3'lü set ilanı var (p-107055215). Tekli 300 ml ilan alındı."
+ },
+ {
+  "kimlik": "rVmg0Hc6hTBST28bYZUa",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Trendyol (bulunamadı, SkinCeuticals listesinde yok), Hepsiburada (eşleşme yok), web araması (yalnız yurt dışı satıcılar)",
+  "not": "TR'de Mineral Radiance UV Defense SPF 50 için aktif fiyatlı ilan bulunamadı; TR'de SkinCeuticals'tan yalnız Advanced Brightening SPF50, Ultra Facial UV Defense SPF50 vb. var (farklı ürünler). Not: fotoğraftaki ambalajda hacim '50 ml / 1.7 fl oz' yazıyor; kayıtta hacim boş."
+ },
+ {
+  "kimlik": "D6cklojcz1zZEkQ0ZVGv",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil after-sun 150 ml: OutOfStock, 'Stokta yok' (JSON-LD eski 84,55 TL). Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "9fn0IzeUf8cvw5BOcC2F",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil clinique-all-about-eyes-serum-15ml: OutOfStock (JSON-LD eski 103,55 TL). Trendyol/Hepsiburada'da yalnız 'Aydınlatmaya Yardımcı Göz Serumu 10 ml' (Brightening Serum Concentrate, FARKLI ürün) ve göz kremleri var — kullanılmadı. Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "0C4EXuAsLOiyF289o12u",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil SPF 30 30 ml: OutOfStock (JSON-LD 399 TL). Trendyol/Hepsiburada'da yalnız Mineral Sunscreen Fluid SPF 50 (farklı ürün). Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "oBlCpIMbs6SaPWDlexAD",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil clinique-even-better-eyes: OutOfStock (JSON-LD 249 TL). Trendyol/Hepsiburada aramasında Even Better Eyes yok. Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "vc2u79AIRS1JVmVhWNHY",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil Facial Soap Extra Mild 100 gr: OutOfStock (JSON-LD 129 TL). Trendyol'da yalnız Liquid Facial Soap Extra-Mild 200 ml (likit, farklı ürün). Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "jNHEZ4hbzLMGZWlmDZMX",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil pepstart double bubble: OutOfStock (JSON-LD 230 TL). Trendyol/Hepsiburada'da Pep-Start yok. Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "JNj9y6hmgVuBqupyldPD",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil clinique-pep-start-goz-kremi: OutOfStock (JSON-LD 1270 TL); Altuğ ilanı önceki turda stoksuz. Trendyol/Hepsiburada'da yok. Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "HjEJhNlkxhOzs53MIPNc",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil redness protective base 40 ml: OutOfStock (JSON-LD 99,75 TL). Trendyol/Hepsiburada'da yalnız Redness Solutions Daily Relief Cream (farklı ürün). Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "NGOFXcb6dxolFWc62FJl",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil laser focus serum 30 ml: OutOfStock (JSON-LD 200,45 TL). Trendyol/Hepsiburada'da yalnız Laser Focus göz kremi ve Smart Clinical Repair serum (farklı ürünler). Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "UNosCKDd9wz6lg0Kc4g6",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Trendyol/Hepsiburada aramasında Repairwear Sculpting Night Cream yok; Altuğ ilanı önceki turda stoksuz. Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "jlxkb1jN8GZd2kW0dUhN",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Trendyol/Hepsiburada aramasında Repairwear Uplifting Firming Cream yok; Dermokozmedikal/Altuğ ilanları önceki turda stoksuz. Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "uuIa8EhjzMx0JU8ki7Xs",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil sun face tinted lotion 50 ml: OutOfStock (JSON-LD 84,55 TL). Trendyol/Hepsiburada'da yok. Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "Oc1S2hhHggvQ2dboD0dX",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil sun body cream SPF 50 150 ml: OutOfStock (JSON-LD 113,05 TL). Trendyol/Hepsiburada'da yok. Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "uf1gnpKmF7JuEJYgEnj5",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil sun face cream SPF 50 50 ml: OutOfStock (JSON-LD 84,55 TL). Trendyol/Hepsiburada'da yok. Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "OIMR5yJJu8JJEmg2N6xC",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Sevil Superdefense SPF 20 DD 1/2 50 ml: OutOfStock (JSON-LD 309 TL). Trendyol'da yalnız Superdefense SPF25 / SPF40 (farklı ürünler). Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ },
+ {
+  "kimlik": "JHVc8OFKv66v3FEVn9Ba",
+  "is": "eksik:fiyat",
+  "durum": "COZULEMEDI",
+  "degisiklikler": [],
+  "aranan_yerler": "Hepsiburada (arama, bu turda açıldı), Trendyol (arama), Sevil (ürün sayfaları, JSON-LD stok durumu)",
+  "not": "01.11 yeniden kontrol: aktif fiyatlı TR ilanı bulunamadı. Trendyol p-2088338 bugün de 'Tükendi!' (2.150 TL). Trendyol/Hepsiburada'da yalnız Turnaround Overnight Revitalizing Nemlendirici (farklı ürün). Önceki turlarda Amazon TR, n11, Akakçe, Altuğ, Dermokozmedikal vb. de bakılmıştı."
+ }
+]

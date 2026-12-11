@@ -1,0 +1,33 @@
+﻿GlowGuide guncelleme - 18.10.2026 23:22
+
+  kopya tespiti            1.2 sn
+  gozle red listesi        0.2 sn
+  gozle red (2. tur)       0.3 sn
+  elle eslesmeler          1.0 sn
+  gorsel adaylari         42.4 sn
+  eslestirme             137.6 sn
+  ek adaylari kat          0.2 sn
+  adres dogrulama         37.3 sn
+  eslestirme (temiz)     136.7 sn
+  ek adaylari kat (2)      0.2 sn
+  fotograf indirme         9.7 sn
+  kopya birlestirme        0.4 sn
+  detay cikarma            1.5 sn
+  INCI (incidecoder)       0.2 sn
+  sayfa detaylari        139.6 sn
+  icerik uyarilari         0.9 sn
+  panel verisi             0.5 sn
+  panel kurulumu           0.1 sn
+  arama kuyrugu            0.2 sn
+
+PANEL GUNCEL
+  essiz urun        : 1897  (69 kopya birlestirildi)
+  fotografi VAR     : 1878
+  fotografi YOK     : 19
+  kapsam            : %99
+  detay metni olan  : 1594
+  gomulu fotograf   : 1878
+  capraz teyit      : 172
+
+-> foto-paneli.html  (6.0 MB)
+   Yayinlamak icin panel dosyasini yeniden yayinla.

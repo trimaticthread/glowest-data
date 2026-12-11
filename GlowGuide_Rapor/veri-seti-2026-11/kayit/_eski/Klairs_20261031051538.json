@@ -1,0 +1,11 @@
+{
+ "marka": "Klairs",
+ "vegan": "TUM_URUNLER",
+ "vegan_kaynak": "https://www.klairscosmetics.com/about-klairs/ | https://crueltyfree.peta.org/company/dear-klairs/ | https://www.vegansociety.com/search/products/d",
+ "hayvan_deneyi": "YOK_SERTIFIKALI",
+ "hayvan_deneyi_kaynak": "https://crueltyfree.peta.org/company/dear-klairs/ | https://www.klairscosmetics.com/about-klairs/",
+ "cin_satis": "BULUNAMADI",
+ "cin_kaynak": "",
+ "erisim_tarihi": "2026-10-31",
+ "not": "PETA: 'Dear Klairs is Cruelty-Free' (web: klairscosmetics.com). Leaping Bunny'de yok. Resmi About sayfası: 2010'dan beri cruelty-free, hayvan testine karşı; vegan formül esaslı; bazı ürünler The Vegan Society ve Korea Agency of Vegan Certification and Services kayıtlı (liste ürün bazında, bu yüzden BAZI_URUNLER). Çin bilgisi yok. [2. tur 2026-10-31] PETA 'Dear, Klairs' sayfasında 'All products are vegan' rozeti var → TUM_URUNLER (markanın kendi sayfası ürün bazında kayıt diyordu; PETA rozeti esas alındı). Vegan Society tescilli ürünler listesinde 'Klairs' altında Fundamental Water Gel Cream, Midnight Blue Calming Sheet Mask, Gentle Black cleansing oil vb. ürünler var."
+}
